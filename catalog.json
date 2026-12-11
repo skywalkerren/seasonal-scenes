@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-11T23:25:41Z",
+  "generatedUtc": "2026-12-11T23:39:11Z",
   "scenes": [
     {
       "id": "fjord",
@@ -131,11 +131,11 @@
       "id": "amalfi",
       "season": "summer",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 5887987,
-      "sha256": "7a5fd7f5efb3e92b7d54716774c92e8b8e36a6f84e79e0cc33642e7699425f83",
-      "updatedUtc": "2026-12-11T05:09:59Z",
+      "sizeBytes": 5889180,
+      "sha256": "e8ccc0f64eeac0af4ff41b6c91859299a4ea4b215b7a4891c65353de0a82e35c",
+      "updatedUtc": "2026-12-11T23:39:11Z",
       "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/amalfi.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_amalfi.jpg",
       "defaultPrecipitation": "none",
