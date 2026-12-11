@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-11T14:14:48Z",
+  "generatedUtc": "2026-12-11T16:01:34Z",
   "scenes": [
     {
       "id": "fjord",
@@ -56,11 +56,11 @@
       "id": "dongbei_lunar_new_year",
       "season": "winter",
       "holidayId": "lunar_new_year",
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 8297001,
-      "sha256": "c6e3f7f5d3f805033c8ce0d45c64ff7d32be2c5cdc7de07c080b83fc03e6b3db",
-      "updatedUtc": "2026-12-11T08:46:50Z",
+      "sizeBytes": 8299716,
+      "sha256": "97e6cb8f5b108b0de076e2ba537dd7c53b3429b4c49bd0b38634fdbb4decc409",
+      "updatedUtc": "2026-12-11T16:01:34Z",
       "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/dongbei_lunar_new_year.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_dongbei_lunar_new_year.jpg",
       "defaultPrecipitation": "snow",
@@ -493,6 +493,33 @@
         "ko": "굽이치는 아마존 강과 거대한 수련, 마코앵무, 투칸, 분홍돌고래",
         "zh": "蜿蜒的亚马孙支流、巨树与王莲，伴随金刚鹦鹉、巨嘴鸟与粉红河豚",
         "zh-hant": "蜿蜒的亞馬遜支流、巨樹與王蓮，伴隨金剛鸚鵡、巨嘴鳥與粉紅河豚"
+      }
+    },
+    {
+      "id": "town",
+      "season": "winter",
+      "holidayId": "christmas",
+      "version": 2,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 14665159,
+      "sha256": "fe153e2f9a54dcc810a8f59e7b9f78e80a4b2073e51aabcd7e57fb0faebe7bb4",
+      "updatedUtc": "2026-12-11T16:01:34Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/town.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_town.jpg",
+      "defaultPrecipitation": "snow",
+      "dryDesktop": false,
+      "supportsSnow": true,
+      "supportsRain": false,
+      "pageOwnsAudio": true,
+      "title": {
+        "en": "Town square",
+        "zh": "圣诞小镇广场",
+        "zh-hant": "聖誕小鎮廣場"
+      },
+      "description": {
+        "en": "Strolling villagers, glowing market stalls, festive garlands, and snowfall",
+        "zh": "漫步的行人、温暖市集灯火、摇曳花环与圣诞飞雪",
+        "zh-hant": "漫步的行人、溫暖市集燈火、搖曳花環與聖誕飛雪"
       }
     }
   ]
