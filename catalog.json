@@ -1,7 +1,132 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-11T08:39:23Z",
+  "generatedUtc": "2026-12-11T08:50:44Z",
   "scenes": [
+    {
+      "id": "fjord",
+      "season": "winter",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 607251,
+      "sha256": "cec4ffd6766636719fc008a9be5e7aedbda47deb3ebaa58f2c986d3e04aeff4c",
+      "updatedUtc": "2026-12-11T08:46:49Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/fjord.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_fjord.jpg",
+      "defaultPrecipitation": "snow",
+      "dryDesktop": false,
+      "supportsSnow": true,
+      "supportsRain": false,
+      "pageOwnsAudio": false,
+      "title": {
+        "en": "Nordic Aurora Fjord",
+        "zh": "北欧极光峡湾"
+      },
+      "description": {
+        "en": "Lofoten stilt cabins, dancing northern lights, and fjord water",
+        "zh": "罗弗敦红木屋、舞动极光与静谧峡湾夜雪"
+      }
+    },
+    {
+      "id": "alpine",
+      "season": "winter",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 10276160,
+      "sha256": "12bc430715b9f8159fee9a865f52a4afe3f5ee06fd5bc972bd8baec1311e8efa",
+      "updatedUtc": "2026-12-11T08:46:50Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/alpine.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_alpine.jpg",
+      "defaultPrecipitation": "snow",
+      "dryDesktop": false,
+      "supportsSnow": true,
+      "supportsRain": false,
+      "pageOwnsAudio": false,
+      "title": {
+        "en": "Night train",
+        "zh": "夜行列车"
+      },
+      "description": {
+        "en": "Inspired by a night train on an Alpine viaduct",
+        "zh": "灵感来自阿尔卑斯高架桥上的夜行列车"
+      }
+    },
+    {
+      "id": "dongbei_lunar_new_year",
+      "season": "winter",
+      "holidayId": "lunar_new_year",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 8297001,
+      "sha256": "c6e3f7f5d3f805033c8ce0d45c64ff7d32be2c5cdc7de07c080b83fc03e6b3db",
+      "updatedUtc": "2026-12-11T08:46:50Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/dongbei_lunar_new_year.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_dongbei_lunar_new_year.jpg",
+      "defaultPrecipitation": "snow",
+      "dryDesktop": false,
+      "supportsSnow": true,
+      "supportsRain": false,
+      "pageOwnsAudio": true,
+      "title": {
+        "en": "Dongbei New Year",
+        "zh": "东北过年"
+      },
+      "description": {
+        "en": "Snow courtyard, spring couplets, and red lanterns",
+        "zh": "雪院、春联、红灯笼与福字"
+      }
+    },
+    {
+      "id": "kyoto",
+      "season": "spring",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 6642836,
+      "sha256": "cb1ab0c7a94728835e60fa3e76b083cd707921d450e1e1a4eae07938276596f4",
+      "updatedUtc": "2026-12-11T08:46:51Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/kyoto.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kyoto.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
+      "title": {
+        "en": "Kyoto",
+        "zh": "京都"
+      },
+      "description": {
+        "en": "Inspired by a cherry-blossom canal in Kyoto",
+        "zh": "灵感来自京都的樱花运河"
+      }
+    },
+    {
+      "id": "watermill",
+      "season": "spring",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 9540596,
+      "sha256": "adce8f919cedd92b2c45671a705eb525f635594ea63c601e237128c3032bd8f2",
+      "updatedUtc": "2026-12-11T08:46:52Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/watermill.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_watermill.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
+      "title": {
+        "en": "Watermill",
+        "zh": "水车"
+      },
+      "description": {
+        "en": "Inspired by a meadow watermill and its creek",
+        "zh": "灵感来自草地上的水车与溪流"
+      }
+    },
     {
       "id": "amalfi",
       "season": "summer",

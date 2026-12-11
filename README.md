@@ -8,7 +8,18 @@ Scan the code to open Seasonal Desktop in the Microsoft Store.
 
 扫描二维码，在 Microsoft Store 中打开 Seasonal Desktop。
 
-The app reads [catalog.json](catalog.json). Summer and autumn packs are in [scenes](scenes) and on the [latest release](https://github.com/skywalkerren/seasonal-scenes/releases/latest).
+The app reads [catalog.json](catalog.json). Packs are in [scenes](scenes) and on the [latest release](https://github.com/skywalkerren/seasonal-scenes/releases/latest).
+
+## Winter
+
+- **Nordic Aurora Fjord** (北欧极光峡湾) — [fjord.scene](https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/fjord.scene)
+- **Night train** (夜行列车) — [alpine.scene](https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/alpine.scene)
+- **Dongbei New Year** (东北过年) — [dongbei_lunar_new_year.scene](https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/dongbei_lunar_new_year.scene)
+
+## Spring
+
+- **Kyoto** (京都) — [kyoto.scene](https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/kyoto.scene)
+- **Watermill** (水车) — [watermill.scene](https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/watermill.scene)
 
 ## Summer
 
