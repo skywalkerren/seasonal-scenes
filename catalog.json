@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "generatedUtc": "2026-12-11T08:39:23Z",
+  "scenes": [
+    {
+      "id": "amalfi",
+      "season": "summer",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 5887987,
+      "sha256": "7a5fd7f5efb3e92b7d54716774c92e8b8e36a6f84e79e0cc33642e7699425f83",
+      "updatedUtc": "2026-12-11T05:09:59Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/amalfi.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_amalfi.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
+      "title": {
+        "en": "Amalfi terrace",
+        "zh": "阿马尔菲露台"
+      },
+      "description": {
+        "en": "Lemon boughs, sunlit coast, and sea",
+        "zh": "柠檬枝桠、阳光海岸与碧海"
+      }
+    },
+    {
+      "id": "engawa",
+      "season": "summer",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 5994425,
+      "sha256": "3433ac550539ac0848205fd2e449689305ce89ea8614639c2f0be169dad97154",
+      "updatedUtc": "2026-12-11T05:10:00Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/engawa.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_engawa.jpg",
+      "defaultPrecipitation": "rain",
+      "dryDesktop": true,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
+      "title": {
+        "en": "Engawa shower",
+        "zh": "缘侧夏雨"
+      },
+      "description": {
+        "en": "Bamboo garden, summer rain, and wind chime",
+        "zh": "竹林庭院、夏日骤雨与风铃"
+      }
+    },
+    {
+      "id": "sunflower",
+      "season": "summer",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 10475226,
+      "sha256": "33837563d5e51e556a275b28086dab1fe4ea88ba017284cb120b7f4cf59c22c6",
+      "updatedUtc": "2026-12-11T05:10:00Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/sunflower.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_sunflower.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
+      "title": {
+        "en": "Sunflower crossing",
+        "zh": "向日葵道口"
+      },
+      "description": {
+        "en": "Sunset field and a passing coastal train",
+        "zh": "日落花田与驶过的海滨列车"
+      }
+    },
+    {
+      "id": "cove",
+      "season": "summer",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 4362786,
+      "sha256": "566010d9a440cb135cf0e9f7f59a7b1ac3e0baadff7acf2212a0186dd8de7a7c",
+      "updatedUtc": "2026-12-11T05:10:01Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/cove.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cove.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
+      "title": {
+        "en": "Starlit cove",
+        "zh": "星空荧光湾"
+      },
+      "description": {
+        "en": "Milky Way, lighthouse, and glowing tide",
+        "zh": "银河、灯塔与荧光海浪"
+      }
+    },
+    {
+      "id": "vermont",
+      "season": "autumn",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 6040242,
+      "sha256": "059692924436d74704d12facd1891a5461d34cb6d60b6cca9a0ad588f0a00ab3",
+      "updatedUtc": "2026-12-11T05:10:01Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/vermont.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_vermont.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
+      "title": {
+        "en": "Covered bridge",
+        "zh": "红木廊桥"
+      },
+      "description": {
+        "en": "Autumn maples, red bridge, and creek",
+        "zh": "秋日红枫、红木廊桥与溪流"
+      }
+    },
+    {
+      "id": "study",
+      "season": "autumn",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 6052579,
+      "sha256": "634568c8a5ebb01d64836bd6c6a5f8f9c41bb386eb324299b7e3b7728d085b53",
+      "updatedUtc": "2026-12-11T05:10:01Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/study.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_study.jpg",
+      "defaultPrecipitation": "rain",
+      "dryDesktop": true,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
+      "title": {
+        "en": "Attic bookshop",
+        "zh": "秋雨阁楼书房"
+      },
+      "description": {
+        "en": "Rainy dormer window, lamp, and warm cider",
+        "zh": "雨窗、绿罩台灯与热苹果酒"
+      }
+    },
+    {
+      "id": "arashiyama",
+      "season": "autumn",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 6067836,
+      "sha256": "ad9592401c2e22aea09e67023226fba05cd9ff2f16871c1ad3808eab4e877fc6",
+      "updatedUtc": "2026-12-11T05:10:01Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/arashiyama.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_arashiyama.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
+      "title": {
+        "en": "Crimson temple",
+        "zh": "红叶古寺小径"
+      },
+      "description": {
+        "en": "Maple path, stone lanterns, and water basin",
+        "zh": "枫叶石阶、石灯笼与竹筒水钵"
+      }
+    },
+    {
+      "id": "harvest",
+      "season": "autumn",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 7482911,
+      "sha256": "4e57b010a0672a3ad8f831bdd322528ea695a3c9720ef944c179b6d5a6f858f9",
+      "updatedUtc": "2026-12-11T05:10:02Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/harvest.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_harvest.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
+      "title": {
+        "en": "Harvest lake",
+        "zh": "秋月雾湖"
+      },
+      "description": {
+        "en": "Golden moon, misty pier, and sky lanterns",
+        "zh": "金色满月、雾气栈桥与天灯"
+      }
+    }
+  ]
+}
