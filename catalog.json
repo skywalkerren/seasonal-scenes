@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-11T23:39:11Z",
+  "generatedUtc": "2026-12-12T00:26:36Z",
   "scenes": [
     {
       "id": "fjord",
@@ -520,6 +520,131 @@
         "en": "Strolling villagers, glowing market stalls, festive garlands, and snowfall",
         "zh": "漫步的行人、温暖市集灯火、摇曳花环与圣诞飞雪",
         "zh-hant": "漫步的行人、溫暖市集燈火、搖曳花環與聖誕飛雪"
+      }
+    },
+    {
+      "id": "cabin",
+      "season": "winter",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 5983362,
+      "sha256": "3f5236ade12987e2818d47b93ff75a517c0590c817fd3a6ce0fb0ce9530fc6df",
+      "updatedUtc": "2026-12-12T00:26:36Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/cabin.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cabin.jpg",
+      "defaultPrecipitation": "snow",
+      "dryDesktop": false,
+      "supportsSnow": true,
+      "supportsRain": false,
+      "pageOwnsAudio": false,
+      "title": {
+        "en": "Cabin",
+        "zh": "小屋"
+      },
+      "description": {
+        "en": "Inspired by a snowbound cabin in the mountains",
+        "zh": "灵感来自山中被雪覆盖的小屋"
+      }
+    },
+    {
+      "id": "fireside",
+      "season": "winter",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 9519256,
+      "sha256": "a6307e111dce4990533db65a08dc25a7299f876cca1761f55fa9e5ecbf26c12e",
+      "updatedUtc": "2026-12-12T00:26:36Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/fireside.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_fireside.jpg",
+      "defaultPrecipitation": "snow",
+      "dryDesktop": true,
+      "supportsSnow": true,
+      "supportsRain": false,
+      "pageOwnsAudio": false,
+      "title": {
+        "en": "Fireside",
+        "zh": "壁炉"
+      },
+      "description": {
+        "en": "Inspired by a cottage hearth, with snow beyond the window",
+        "zh": "灵感来自小屋壁炉，雪只落在窗外"
+      }
+    },
+    {
+      "id": "newyear",
+      "season": "winter",
+      "holidayId": "new_year",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 3256677,
+      "sha256": "ed2dde30ab148b6d1c0b3fa0b8ef88db1f2f4d260540c530cb8364affa42e198",
+      "updatedUtc": "2026-12-12T00:26:36Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/newyear.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_newyear.jpg",
+      "defaultPrecipitation": "snow",
+      "dryDesktop": false,
+      "supportsSnow": true,
+      "supportsRain": false,
+      "pageOwnsAudio": true,
+      "title": {
+        "en": "New Year's Eve 2026→2027",
+        "zh": "跨年之夜 2026→2027"
+      },
+      "description": {
+        "en": "Midnight rooftop stage, 3D drone show, balloons & live countdown",
+        "zh": "午夜屋顶舞台、3D无人机光影秀、气球与实时倒计时"
+      }
+    },
+    {
+      "id": "conservatory",
+      "season": "spring",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 10207868,
+      "sha256": "1e6da04900f9ab8080f06879157e90b77c84f401896831d644cc26e3d957eb53",
+      "updatedUtc": "2026-12-12T00:26:36Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/conservatory.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_conservatory.jpg",
+      "defaultPrecipitation": "rain",
+      "dryDesktop": true,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
+      "title": {
+        "en": "Conservatory",
+        "zh": "温室"
+      },
+      "description": {
+        "en": "Inspired by a glass conservatory and a rainy garden",
+        "zh": "灵感来自玻璃温室和雨中的花园"
+      }
+    },
+    {
+      "id": "wisteria",
+      "season": "spring",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 4575659,
+      "sha256": "ee9c889c8892c875bd26b65c68e4e6fa10db23d5a6fef572d89349a29e58a111",
+      "updatedUtc": "2026-12-12T00:26:36Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/wisteria.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_wisteria.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
+      "title": {
+        "en": "Wisteria pond",
+        "zh": "紫藤池"
+      },
+      "description": {
+        "en": "Inspired by a wisteria pond at blue hour",
+        "zh": "灵感来自蓝调时分的紫藤池"
       }
     }
   ]
