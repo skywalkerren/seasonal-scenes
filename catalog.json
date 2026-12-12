@@ -702,6 +702,62 @@
         "zh": "金黄色的塔兰吉雷草原，猴面包树、憩息的狮群、穿行斑马与琥珀色午后余晖",
         "zh-hant": "金黃色的塔蘭吉雷草原，猴麵包樹、憩息的獅群、穿行斑馬與琥珀色午後餘暉"
       }
+    },
+    {
+      "id": "zhangjiajie",
+      "season": "spring",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 1529072,
+      "sha256": "60e1e9cec0c68e686bd6d66ab8ceaed18ba85d318a1c9a1231eb551ff7b56f61",
+      "updatedUtc": "2026-12-12T15:13:42Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/zhangjiajie.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_zhangjiajie.jpg",
+      "fallbackImageEntry": "assets/zhangjiajie.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": true,
+      "supportsSnow": false,
+      "supportsRain": false,
+      "pageOwnsAudio": true,
+      "title": {
+        "en": "Zhangjiajie",
+        "en-gb": "Zhangjiajie",
+        "fr": "Zhangjiajie",
+        "de": "Zhangjiajie",
+        "es": "Zhangjiajie",
+        "pt": "Zhangjiajie",
+        "pt-br": "Zhangjiajie",
+        "it": "Zhangjiajie",
+        "nl": "Zhangjiajie",
+        "pl": "Zhangjiajie",
+        "ru": "Чжанцзяцзе",
+        "tr": "Zhangjiajie",
+        "ar": "تشانغجياجيه",
+        "ja": "張家界",
+        "ko": "장가계",
+        "zh": "张家界",
+        "zh-hant": "張家界"
+      },
+      "description": {
+        "en": "Sandstone pillars rising from morning mist with waterfall, cliff pines, macaques, and a gliding hawk",
+        "en-gb": "Sandstone pillars rising from morning mist with waterfall, cliff pines, macaques, and a gliding hawk",
+        "fr": "Piliers de grès dans la brume matinale, cascade, pins de falaise, macaques et buse en vol plané",
+        "de": "Sandsteinpfeiler im Morgennebel mit Wasserfall, Klippenkiefern, Makaken und gleitendem Falken",
+        "es": "Pilares de arenisca entre la niebla matinal con cascada, pinos de acantilado, macacos y halcón planeando",
+        "pt": "Pilares de arenito na névoa da manhã com cascata, pinheiros no penhasco, macacos e falcão planando",
+        "pt-br": "Pilares de arenito na névoa da manhã com cascata, pinheiros no penhasco, macacos e falcão planando",
+        "it": "Pilastri di arenaria nella nebbia del mattino con cascata, pini sulla rupe, macachi e falco in volo",
+        "nl": "Zandsteenpilaren in de ochtendmist met waterval, klipdennen, makaken en een zwevende havik",
+        "pl": "Piaskowcowe filary w porannej mgle z wodospadem, sosnami na klifie, makakami i szybującym jastrzębiem",
+        "ru": "Песчаниковые столбы в утреннем тумане с водопадом, скальными соснами, макаками и парящим ястребом",
+        "tr": "Sabah sisinde kumtaşı sütunlar, şelale, uçurum çamları, makaklar ve süzülen şahin",
+        "ar": "أعمدة الحجر الرملي في ضباب الصباح مع شلال وصنوبر الجرف وقرود المكاك وصقر محلق",
+        "ja": "朝霧からそびえる砂岩の石柱と滝、崖の松、サル、谷を舞う鷹",
+        "ko": "아침 안개 속 사암 기둥과 폭포, 절벽 소나무, 원숭이, 활공하는 매",
+        "zh": "晨雾云海中的石英砂岩石柱，飞瀑、崖松、猕猴与盘旋山鹰",
+        "zh-hant": "晨霧雲海中的石英砂岩石柱，飛瀑、崖松、獼猴與盤旋山鷹"
+      }
     }
   ]
 }
