@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-12T16:25:09Z",
+  "generatedUtc": "2026-12-12T16:59:15Z",
   "scenes": [
     {
       "id": "fjord",
@@ -1250,6 +1250,62 @@
       "sizeBytes": 1831794,
       "sha256": "341fcaf1e9b89779f395bfcc291437d7191d6e23685cce8b1a942794d9f41655",
       "updatedUtc": "2026-12-12T16:25:09Z"
+    },
+    {
+      "id": "deep_ocean",
+      "season": "summer",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 2225376,
+      "sha256": "7480bd59f15cf4dfe7370b49f14f759ca2924b2ac2dd256c0784cf6e4599dc8c",
+      "updatedUtc": "2026-12-12T16:59:15Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/deep_ocean.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_deep_ocean.jpg",
+      "fallbackImageEntry": "assets/deep_ocean.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": true,
+      "supportsSnow": false,
+      "supportsRain": false,
+      "pageOwnsAudio": true,
+      "title": {
+        "en": "Deep Ocean",
+        "en-gb": "Deep Ocean",
+        "fr": "Océan Profond",
+        "de": "Tiefsee",
+        "es": "Océano Profundo",
+        "pt": "Oceano Profundo",
+        "pt-br": "Oceano Profundo",
+        "it": "Oceano Profondo",
+        "nl": "Diepe Oceaan",
+        "pl": "Głęboki Ocean",
+        "ru": "Глубокий океан",
+        "tr": "Derin Okyanus",
+        "ar": "المحيط العميق",
+        "ja": "深海オーシャン",
+        "ko": "깊은 바다",
+        "zh": "深海蔚蓝",
+        "zh-hant": "深海蔚藍"
+      },
+      "description": {
+        "en": "Sunlit cobalt pelagic depths with drifting caustic rays, gliding dolphins, a patrolling reef shark, and shimmering schools of small fish",
+        "en-gb": "Sunlit cobalt pelagic depths with drifting caustic rays, gliding dolphins, a patrolling reef shark, and shimmering schools of small fish",
+        "fr": "Profondeurs pélagiques baignées de rayons marins, dauphins en glisse, requin de récif et bancs de petits poissons scintillants",
+        "de": "Sonnendurchflutete kobaltblaue Tiefsee mit tanzenden Lichtstrahlen, gleitenden Delfinen, Riffhai und glitzernden Fischschwärmen",
+        "es": "Profundidades pelágicas azul cobalto con rayos de sol, delfines, un tiburón de arrecife y bancos de pequeños peces brillantes",
+        "pt": "Profundezas oceânicas azul-cobalto com raios de sol, golfinhos, tubarão-de-recife e cardumes cintilantes de pequenos peixes",
+        "pt-br": "Profundezas oceânicas azul-cobalto com raios de sol, golfinhos, tubarão-de-recife e cardumes cintilantes de pequenos peixes",
+        "it": "Profondità pelagiche blu cobalto con raggi di luce, delfini, uno squalo di barriera e banchi scintillanti di piccoli pesci",
+        "nl": "Zonverlichte kobaltblauwe oceaandiepten met lichtstralen, glijdende dolfijnen, een rifhaai en glinsterende scholen kleine vissen",
+        "pl": "Słoneczne kobaltowe głębiny oceanu ze smugami światła, płynącymi delfinami, rekinem rafowym i ławicami małych ryb",
+        "ru": "Солнечные кобальтовые глубины океана с лучами света, плывущими дельфинами, рифовой акулой и стайками мелких рыб",
+        "tr": "Güneş ışınlarıyla aydınlanan derin okyanus, süzülen yunuslar, resif köpekbalığı ve parıldayan küçük balık sürüleri",
+        "ar": "أعماق المحيط الزرقاء المضاءة بأشعة الشمس مع الدلافين السابحة وقرش الشعاب وأسراب الأسماك الصغيرة المتلألئة",
+        "ja": "光のカーテンが差し込むコバルトブルーの海原、優雅に泳ぐイルカ、回遊するサメ、きらめく小魚の群れ",
+        "ko": "햇살이 쏟아지는 코발트빛 깊은 바다, 유영하는 돌고래와 암초 상어, 반짝이는 작은 물고기 떼",
+        "zh": "阳光穿透湛蓝深海，波光粼粼间海豚优雅游弋、礁鲨从容巡游、成群银色小鱼灵动穿梭",
+        "zh-hant": "陽光穿透湛藍深海，波光粼粼間海豚優雅游弋、礁鯊從容巡游、成群銀色小魚靈動穿梭"
+      }
     }
   ]
 }
