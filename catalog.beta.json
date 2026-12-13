@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-13T01:10:20Z",
+  "generatedUtc": "2026-12-13T01:21:18Z",
   "scenes": [
     {
       "id": "fjord",
@@ -759,13 +759,8 @@
       "id": "cappadocia",
       "season": "autumn",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 1684119,
-      "sha256": "eec18094dc38cfae61ed100e3c3d312aa8cc50b12fb521e5c2e1e4c4af54e182",
-      "updatedUtc": "2026-12-12T15:45:37Z",
-      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/cappadocia.scene",
-      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cappadocia.jpg",
       "fallbackImageEntry": "assets/cappadocia.jpg",
       "defaultPrecipitation": "none",
       "dryDesktop": true,
@@ -809,19 +804,17 @@
         "ko": "새벽 첫빛의 요정 굴뚝과 떠다니는 열기구, 버너 불빛, 선회하는 비둘기",
         "zh": "晨曦初照的精灵烟囱山谷，飘浮热气球、燃烧器微光与盘旋白鸽",
         "zh-hant": "晨曦初照的精靈煙囪山谷，飄浮熱氣球、燃燒器微光與盤旋白鴿"
-      }
+      },
+      "sizeBytes": 1684785,
+      "sha256": "ede02cae1276794b7ce10a4c80907029257e581ae2213ff3c24e02795c1fd55e",
+      "updatedUtc": "2026-12-13T01:21:18Z"
     },
     {
       "id": "ha_long_bay",
       "season": "summer",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 1405928,
-      "sha256": "899d3ffcc1b6ef7e16cdb39ab0f0d6603bc069c808856ab6f159b8b696624a77",
-      "updatedUtc": "2026-12-12T15:45:44Z",
-      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/ha_long_bay.scene",
-      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_ha_long_bay.jpg",
       "fallbackImageEntry": "assets/ha_long_bay.jpg",
       "defaultPrecipitation": "none",
       "dryDesktop": true,
@@ -865,19 +858,17 @@
         "ko": "잔잔한 아침 안개 속 석회암 섬과 유유히 지나는 목조 정크선, 잔물결과 수상 마을",
         "zh": "晨雾碧水间的喀斯特峰林、缓行木质帆船、微漾水波与静谧水上渔村",
         "zh-hant": "晨霧碧水間的喀斯特峰林、緩行木質帆船、微漾水波與靜謐水上漁村"
-      }
+      },
+      "sizeBytes": 1406345,
+      "sha256": "f0bf79028a1d32711ec25bb88eea049ee45250e012e61b0b6f6bdf92a86da760",
+      "updatedUtc": "2026-12-13T01:21:18Z"
     },
     {
       "id": "yuanyang",
       "season": "spring",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 1361175,
-      "sha256": "8ba7044d53b878000ed21a0a6084d17a5ea2634f64cd437f8886d9860e7ea156",
-      "updatedUtc": "2026-12-12T15:45:53Z",
-      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/yuanyang.scene",
-      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_yuanyang.jpg",
       "fallbackImageEntry": "assets/yuanyang.jpg",
       "defaultPrecipitation": "none",
       "dryDesktop": true,
@@ -921,7 +912,10 @@
         "ko": "분홍빛 일출을 비추는 윈난 위안양 다랑논, 물 위를 걷는 빛, 잔물결과 날아오르는 백로",
         "zh": "晨曦粉霞映照的云南元阳灌水梯田，流光微澜与翩然起飞的白鹭",
         "zh-hant": "晨曦粉霞映照的雲南元陽灌水梯田，流光微瀾與翩然起飛的白鷺"
-      }
+      },
+      "sizeBytes": 1361700,
+      "sha256": "35ca2fca59df5426160ff4d597e767c3af27ba4aa1691b29ffba3eb83e8364de",
+      "updatedUtc": "2026-12-13T01:21:18Z"
     },
     {
       "id": "salar_de_uyuni",
