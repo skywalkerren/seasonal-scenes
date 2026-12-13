@@ -1408,6 +1408,62 @@
         "zh": "秋盆河畔丝绸花灯缀满鹅黄古宅，木舟轻荡碧波，盏盏纸莲河灯随流漂曳",
         "zh-hant": "秋盆河畔絲綢花燈綴滿鵝黃古宅，木舟輕盪碧波，盞盞紙蓮河燈隨流漂曳"
       }
+    },
+    {
+      "id": "wuyuan",
+      "season": "spring",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 938412,
+      "sha256": "c699b72663d5a6dfb945575347e43b580befd1dec1abd0ce0c9553f33b06c3c2",
+      "updatedUtc": "2026-12-13T09:49:16Z",
+      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/wuyuan.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_wuyuan.jpg",
+      "fallbackImageEntry": "assets/wuyuan.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": true,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
+      "title": {
+        "en": "Wuyuan Spring Terraces",
+        "en-gb": "Wuyuan Spring Terraces",
+        "fr": "Terrasses Printanières de Wuyuan",
+        "de": "Frühlingsterrassen von Wuyuan",
+        "es": "Terrazas Primaverales de Wuyuan",
+        "pt": "Terraços de Primavera de Wuyuan",
+        "pt-br": "Terraços de Primavera de Wuyuan",
+        "it": "Terrazze Primaverili di Wuyuan",
+        "nl": "Lenteterrassen van Wuyuan",
+        "pl": "Wiosenne Tarasy Wuyuan",
+        "ru": "Весенние террасы Уюаня",
+        "tr": "Wuyuan Bahar Terasları",
+        "ar": "مدرجات ربيع وويوان",
+        "ja": "婺源の菜の花棚田",
+        "ko": "우위안 유채꽃 다랑논",
+        "zh": "婺源春野",
+        "zh-hant": "婺源春野"
+      },
+      "description": {
+        "en": "Golden rapeseed terraces and whitewashed Hui-style villages in misty Jiangxi hills, with cuckoo calls, honeybees, butterflies, and gliding swallows",
+        "en-gb": "Golden rapeseed terraces and whitewashed Hui-style villages in misty Jiangxi hills, with cuckoo calls, honeybees, butterflies, and gliding swallows",
+        "fr": "Terrasses dorées de colza et villages Hui blancs dans les collines brumeuses du Jiangxi, chant du coucou, abeilles, papillons et hirondelles",
+        "de": "Goldene Rapsterrassen und weiß getünchte Hui-Dörfer im nebligen Jiangxi mit Kuckucksruf, Honigbienen, Schmetterlingen und Schwalben",
+        "es": "Terrazas doradas de colza y aldeas Hui en las colinas brumosas de Jiangxi, con canto de cuco, abejas, mariposas y golondrinas",
+        "pt": "Terraços dourados de colza e vilas Hui nas colinas enevoadas de Jiangxi, com canto do cuco, abelhas, borboletas e andorinhas",
+        "pt-br": "Terraços dourados de colza e vilas Hui nas colinas enevoadas de Jiangxi, com canto do cuco, abelhas, borboletas e andorinhas",
+        "it": "Terrazze dorate di colza e villaggi Hui tra le colline nebbiose dello Jiangxi, con canto del cuculo, api, farfalle e rondini",
+        "nl": "Gouden koolzaadterrassen en witte Hui-dorpen in mistige heuvels van Jiangxi, met koekoeksroep, bijen, vlinders en zwaluwen",
+        "pl": "Złote tarasy rzepaku i białe wioski Hui wśród mglistych wzgórz Jiangxi z kukaniem kukułki, pszczołami, motylami i jaskółkami",
+        "ru": "Золотые рапсовые террасы и белые деревни в стиле Хуэй в туманных горах Цзянси, с кукушкой, пчёлами, бабочками и ласточками",
+        "tr": "Sisli Jiangxi tepelerinde altın kanola terasları ve beyaz Hui köyleri, guguk kuşu sesi, bal arıları, kelebekler ve kırlangıçlar",
+        "ar": "مدرجات الكانولا الذهبية وقرى هوي البيضاء في تلال جيانغشي الضبابية مع صوت الوقواق والنحل والفراشات والسنونو",
+        "ja": "霧の江西省に広がる黄金の菜の花棚田と白壁の徽派の村、カッコウの鳴き声、ミツバチ、蝶と舞うツバメ",
+        "ko": "안개 낀 장시성 산골의 황금빛 유채꽃 다랑논과 흰 벽 휘파 마을, 뻐꾸기 울음소리, 꿀벌, 나비와 제비",
+        "zh": "江西婺源江岭篁岭的金色油菜花梯田与白墙黛瓦徽派村落，春雾缭绕间蜂蝶采蜜、春燕低飞，布谷声声入耳",
+        "zh-hant": "江西婺源江嶺篁嶺的金色油菜花梯田與白牆黛瓦徽派村落，春霧繚繞間蜂蝶採蜜、春燕低飛，布穀聲聲入耳"
+      }
     }
   ]
 }
