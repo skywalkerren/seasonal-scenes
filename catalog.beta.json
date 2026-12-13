@@ -651,7 +651,7 @@
       "id": "savanna",
       "season": "autumn",
       "holidayId": null,
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/savanna.jpg",
       "defaultPrecipitation": "none",
@@ -697,9 +697,9 @@
         "zh": "金黄色的塔兰吉雷草原，猴面包树、憩息的狮群、穿行斑马与琥珀色午后余晖",
         "zh-hant": "金黃色的塔蘭吉雷草原，猴麵包樹、憩息的獅群、穿行斑馬與琥珀色午後餘暉"
       },
-      "sizeBytes": 2106401,
-      "sha256": "9fc3b63b3e243ece123ac44c2acd7eeb42b6c9155e79805c27dde95546071dc5",
-      "updatedUtc": "2026-12-13T01:10:20Z"
+      "sizeBytes": 2722645,
+      "sha256": "71c842bb51698a44692998b1af5e27753ba867065934cb7828186046bea25775",
+      "updatedUtc": "2026-12-13T03:00:38Z"
     },
     {
       "id": "zhangjiajie",
