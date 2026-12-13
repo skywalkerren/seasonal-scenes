@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-12T16:59:15Z",
+  "generatedUtc": "2026-12-13T01:10:20Z",
   "scenes": [
     {
       "id": "fjord",
@@ -651,13 +651,8 @@
       "id": "savanna",
       "season": "autumn",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 1917923,
-      "sha256": "95f348dfca3518d86cfc36489299365becedf49e3a2e3d64638ef0ebe68be267",
-      "updatedUtc": "2026-12-12T14:47:13Z",
-      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/savanna.scene",
-      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_savanna.jpg",
       "fallbackImageEntry": "assets/savanna.jpg",
       "defaultPrecipitation": "none",
       "dryDesktop": true,
@@ -701,19 +696,17 @@
         "ko": "바오밥나무와 쉬고 있는 사자, 초원을 건너는 얼룩말이 호박빛 오후에 어우러진 타랑기레 사바나",
         "zh": "金黄色的塔兰吉雷草原，猴面包树、憩息的狮群、穿行斑马与琥珀色午后余晖",
         "zh-hant": "金黃色的塔蘭吉雷草原，猴麵包樹、憩息的獅群、穿行斑馬與琥珀色午後餘暉"
-      }
+      },
+      "sizeBytes": 2106401,
+      "sha256": "9fc3b63b3e243ece123ac44c2acd7eeb42b6c9155e79805c27dde95546071dc5",
+      "updatedUtc": "2026-12-13T01:10:20Z"
     },
     {
       "id": "zhangjiajie",
       "season": "spring",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 1529072,
-      "sha256": "60e1e9cec0c68e686bd6d66ab8ceaed18ba85d318a1c9a1231eb551ff7b56f61",
-      "updatedUtc": "2026-12-12T15:13:42Z",
-      "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/zhangjiajie.scene",
-      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_zhangjiajie.jpg",
       "fallbackImageEntry": "assets/zhangjiajie.jpg",
       "defaultPrecipitation": "none",
       "dryDesktop": true,
@@ -757,7 +750,10 @@
         "ko": "아침 안개 속 사암 기둥과 폭포, 절벽 소나무, 원숭이, 활공하는 매",
         "zh": "晨雾云海中的石英砂岩石柱，飞瀑、崖松、猕猴与盘旋山鹰",
         "zh-hant": "晨霧雲海中的石英砂岩石柱，飛瀑、崖松、獼猴與盤旋山鷹"
-      }
+      },
+      "sizeBytes": 1530382,
+      "sha256": "a2769547e95f85a0b4d76e5f195882599862fc29c2a351dfe648005f41f894fd",
+      "updatedUtc": "2026-12-13T01:10:20Z"
     },
     {
       "id": "cappadocia",
@@ -1201,7 +1197,7 @@
       "id": "torres_del_paine",
       "season": "autumn",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/torres_del_paine.jpg",
       "defaultPrecipitation": "none",
@@ -1247,9 +1243,9 @@
         "zh": "巴塔哥尼亚碧蓝冰湖之上的花岗岩尖峰、飞云、金草与漫步羊驼",
         "zh-hant": "巴塔哥尼亞碧藍冰湖之上的花崗岩尖峰、飛雲、金草與漫步羊駝"
       },
-      "sizeBytes": 1831794,
-      "sha256": "341fcaf1e9b89779f395bfcc291437d7191d6e23685cce8b1a942794d9f41655",
-      "updatedUtc": "2026-12-12T16:25:09Z"
+      "sizeBytes": 1832229,
+      "sha256": "2b45d8bddfc82e1962ecd256f9302de636f5ba4eb0e277d857836d041bf331af",
+      "updatedUtc": "2026-12-13T01:10:20Z"
     },
     {
       "id": "deep_ocean",
