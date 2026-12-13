@@ -921,7 +921,7 @@
       "id": "salar_de_uyuni",
       "season": "autumn",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/salar_de_uyuni.jpg",
       "defaultPrecipitation": "none",
@@ -967,15 +967,15 @@
         "zh": "倒映暮云、初星与微风涟漪的无垠天空之镜盐沼",
         "zh-hant": "倒映暮雲、初星與微風漣漪的無垠天空之鏡鹽沼"
       },
-      "sizeBytes": 709803,
-      "sha256": "457f33cb6d9ae9682b3505b68bcda2cf0a9bb0ed1848064272e7b001e19e7b31",
+      "sizeBytes": 711112,
+      "sha256": "eed5d55c2854f677633c7b2beb32da51352b0ba89b14729be00bb9dc78010117",
       "updatedUtc": "2026-12-12T16:25:09Z"
     },
     {
       "id": "reynisfjara",
       "season": "winter",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/reynisfjara.jpg",
       "defaultPrecipitation": "none",
@@ -1021,15 +1021,15 @@
         "zh": "冰岛黑沙滩的六角玄武岩峭壁、海中岩柱、滚滚白浪与清冷海雾",
         "zh-hant": "冰島黑沙灘的六角玄武岩峭壁、海中岩柱、滾滾白浪與清冷海霧"
       },
-      "sizeBytes": 1297660,
-      "sha256": "a355b4d832b6e0f02a0db4a1e8a903aa5b3a79ad66e1f3dcf279e7735969181c",
+      "sizeBytes": 1298728,
+      "sha256": "9e2a2ca07923ddb0d8a745a5689ffd075f1f63596f8b44ac34500cb3edf137c8",
       "updatedUtc": "2026-12-12T16:25:09Z"
     },
     {
       "id": "bioluminescent_lagoon",
       "season": "summer",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/bioluminescent_lagoon.jpg",
       "defaultPrecipitation": "none",
@@ -1075,15 +1075,15 @@
         "zh": "繁星夜空下随风轻摇的椰林与泛着幽蓝微光的温柔浪花",
         "zh-hant": "繁星夜空下隨風輕搖的椰林與泛著幽藍微光的溫柔浪花"
       },
-      "sizeBytes": 1352885,
-      "sha256": "2149f8de7a50db01263ab0ea263c9b2a8d474f36ed35d528595eba23a124ffd4",
+      "sizeBytes": 1353684,
+      "sha256": "f7a636f3e5a07cbd5c687b380eabae3b6f5f1ebf7c41799f8ce1830610254185",
       "updatedUtc": "2026-12-12T16:25:09Z"
     },
     {
       "id": "valensole_lavender",
       "season": "summer",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/valensole_lavender.jpg",
       "defaultPrecipitation": "none",
@@ -1129,15 +1129,15 @@
         "zh": "普罗旺斯金色晚风中起伏的紫色薰衣草花海、石屋与柏树",
         "zh-hant": "普羅旺斯金色晚風中起伏的紫色薰衣草花海、石屋與柏樹"
       },
-      "sizeBytes": 1529533,
-      "sha256": "3ee73faf3d686f6fa7a9e536f02f5e2abc0b761f6b6862aeb8381d0d688ace4b",
+      "sizeBytes": 1530514,
+      "sha256": "9e7651981facb849c204865f99c9f13adb90340c1b41f2c9d84adbbb4f6ffeff",
       "updatedUtc": "2026-12-12T16:25:09Z"
     },
     {
       "id": "lofoten_aurora",
       "season": "winter",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/lofoten_aurora.jpg",
       "defaultPrecipitation": "none",
@@ -1183,8 +1183,8 @@
         "zh": "覆雪北极山峰、舞动极光与半冻冰川湖面的静谧倒影",
         "zh-hant": "覆雪北極山峰、舞動極光與半凍冰川湖面的靜謐倒影"
       },
-      "sizeBytes": 1496176,
-      "sha256": "fd60945083b7a9e7081e4944293946ee3f9069373f1c277cde6668d644aafa6e",
+      "sizeBytes": 1496636,
+      "sha256": "267af254430009b97c866f15f6165985c28ad1fd23aa7cea17933c10e020c1b4",
       "updatedUtc": "2026-12-12T16:25:09Z"
     },
     {
