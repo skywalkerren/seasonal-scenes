@@ -705,7 +705,7 @@
       "id": "zhangjiajie",
       "season": "spring",
       "holidayId": null,
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/zhangjiajie.jpg",
       "defaultPrecipitation": "none",
@@ -751,9 +751,9 @@
         "zh": "\u6668\u96fe\u4e91\u6d77\u4e2d\u7684\u77f3\u82f1\u7802\u5ca9\u77f3\u67f1\uff0c\u98de\u7011\u3001\u5d16\u677e\u3001\u7315\u7334\u4e0e\u76d8\u65cb\u5c71\u9e70",
         "zh-hant": "\u6668\u9727\u96f2\u6d77\u4e2d\u7684\u77f3\u82f1\u7802\u5ca9\u77f3\u67f1\uff0c\u98db\u7011\u3001\u5d16\u677e\u3001\u737c\u7334\u8207\u76e4\u65cb\u5c71\u9df9"
       },
-      "sizeBytes": 1530382,
-      "sha256": "a2769547e95f85a0b4d76e5f195882599862fc29c2a351dfe648005f41f894fd",
-      "updatedUtc": "2026-12-13T01:10:20Z"
+      "sizeBytes": 1534483,
+      "sha256": "66416463115ecef3503cf370a997a74a1687f4f7ca71746e5854169e5c692b7e",
+      "updatedUtc": "2026-12-14T07:56:26Z"
     },
     {
       "id": "cappadocia",
@@ -1466,5 +1466,5 @@
       }
     }
   ],
-  "updatedUtc": "2026-12-14T05:07:01Z"
+  "updatedUtc": "2026-12-14T07:56:26Z"
 }
