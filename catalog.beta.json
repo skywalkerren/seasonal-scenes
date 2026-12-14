@@ -1245,11 +1245,11 @@
       "id": "deep_ocean",
       "season": "summer",
       "holidayId": null,
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 3138526,
-      "sha256": "050c8f85c6da0e9acec28aa535f1adcdd13a075bd3a9e636b5b81d45ed417651",
-      "updatedUtc": "2026-12-14T04:43:33Z",
+      "sizeBytes": 3139068,
+      "sha256": "fcbedf8c3d917fb2688b2254adc83077d93948afa0e92315bcc71310096757ae",
+      "updatedUtc": "2026-12-14T05:07:01Z",
       "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/deep_ocean.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_deep_ocean.jpg",
       "fallbackImageEntry": "assets/deep_ocean.jpg",
@@ -1466,5 +1466,5 @@
       }
     }
   ],
-  "updatedUtc": "2026-12-14T04:43:33Z"
+  "updatedUtc": "2026-12-14T05:07:01Z"
 }
