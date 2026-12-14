@@ -697,9 +697,9 @@
         "zh": "金黄色的塔兰吉雷草原，猴面包树、憩息的狮群、穿行斑马与琥珀色午后余晖",
         "zh-hant": "金黃色的塔蘭吉雷草原，猴麵包樹、憩息的獅群、穿行斑馬與琥珀色午後餘暉"
       },
-      "sizeBytes": 2722645,
-      "sha256": "71c842bb51698a44692998b1af5e27753ba867065934cb7828186046bea25775",
-      "updatedUtc": "2026-12-13T03:00:38Z"
+      "sizeBytes": 2722424,
+      "sha256": "79e568200ac13dff06ebd996d7ab687047c3fee00aba43d90a3ea58608737532",
+      "updatedUtc": "2026-12-14T00:19:03Z"
     },
     {
       "id": "zhangjiajie",
@@ -913,9 +913,9 @@
         "zh": "晨曦粉霞映照的云南元阳灌水梯田，流光微澜与翩然起飞的白鹭",
         "zh-hant": "晨曦粉霞映照的雲南元陽灌水梯田，流光微瀾與翩然起飛的白鷺"
       },
-      "sizeBytes": 1561454,
-      "sha256": "bdb38f000d2e350dabb98f87535029a0b86049cccb254173f8975dfe4cd43b9a",
-      "updatedUtc": "2026-12-13T02:53:29Z"
+      "sizeBytes": 1561229,
+      "sha256": "576ed74e10d6f513efa9d3ae0c27bae69484caa140e42f4a19086e7ce81efcf0",
+      "updatedUtc": "2026-12-14T00:19:03Z"
     },
     {
       "id": "salar_de_uyuni",
@@ -1245,11 +1245,11 @@
       "id": "deep_ocean",
       "season": "summer",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 2225376,
-      "sha256": "7480bd59f15cf4dfe7370b49f14f759ca2924b2ac2dd256c0784cf6e4599dc8c",
-      "updatedUtc": "2026-12-12T16:59:15Z",
+      "sizeBytes": 2225444,
+      "sha256": "e8af1bb340683bf369b8a54a7de1c0e6b3cedf8061cddad3324fd863d0be83ea",
+      "updatedUtc": "2026-12-14T00:19:03Z",
       "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/deep_ocean.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_deep_ocean.jpg",
       "fallbackImageEntry": "assets/deep_ocean.jpg",
@@ -1301,11 +1301,11 @@
       "id": "kek_lok_si",
       "season": "winter",
       "holidayId": "lunar_new_year",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 1843713,
-      "sha256": "2def92c1e9aa6c2f448646f37e7c462c2c29f9c8a89779775828e5008d873ca5",
-      "updatedUtc": "2026-12-13T04:28:07Z",
+      "sizeBytes": 1843537,
+      "sha256": "6c03ffb7510656cf33941cab619e71bd65d83d0f240e6353a8d453f9c233fd66",
+      "updatedUtc": "2026-12-14T00:19:03Z",
       "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/kek_lok_si.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kek_lok_si.jpg",
       "fallbackImageEntry": "assets/kek_lok_si.jpg",
@@ -1357,11 +1357,11 @@
       "id": "hoi_an",
       "season": "winter",
       "holidayId": "lunar_new_year",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 1847573,
-      "sha256": "79da2cdbb0f1b40398de5ee51507cc28fed97adcfb3477a51400157bb739e164",
-      "updatedUtc": "2026-12-13T04:28:07Z",
+      "sizeBytes": 1847450,
+      "sha256": "177ce69164b456394f796615abac64cbab23a01ae190ffcf53c62a6eaea682d5",
+      "updatedUtc": "2026-12-14T00:19:03Z",
       "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/hoi_an.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_hoi_an.jpg",
       "fallbackImageEntry": "assets/hoi_an.jpg",
@@ -1413,11 +1413,11 @@
       "id": "wuyuan",
       "season": "spring",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 938412,
-      "sha256": "c699b72663d5a6dfb945575347e43b580befd1dec1abd0ce0c9553f33b06c3c2",
-      "updatedUtc": "2026-12-13T09:49:16Z",
+      "sizeBytes": 938197,
+      "sha256": "606586b5949ebc6cf9a90d5e5bd85a82a9d4bd68859599c7f2e2de1c60c03cea",
+      "updatedUtc": "2026-12-14T00:19:03Z",
       "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/wuyuan.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_wuyuan.jpg",
       "fallbackImageEntry": "assets/wuyuan.jpg",
@@ -1465,5 +1465,6 @@
         "zh-hant": "江西婺源江嶺篁嶺的金色油菜花梯田與白牆黛瓦徽派村落，春霧繚繞間蜂蝶採蜜、春燕低飛，布穀聲聲入耳"
       }
     }
-  ]
+  ],
+  "updatedUtc": "2026-12-14T00:19:03Z"
 }
