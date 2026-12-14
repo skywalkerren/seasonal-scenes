@@ -83,9 +83,9 @@
       "holidayId": null,
       "version": 2,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 6669734,
-      "sha256": "527d7d9d5bec33b0d22b5710169ed55e14fc24f29b54c5fbf74dbb91d5c5293d",
-      "updatedUtc": "2026-12-11T08:46:51Z",
+      "sizeBytes": 6668063,
+      "sha256": "91205c898f378d17a415eb9874eba53e422d3fc377a396ac0394926194eccc6e",
+      "updatedUtc": "2026-12-14T02:49:04Z",
       "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/download/v1/kyoto.v2.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kyoto.jpg",
       "defaultPrecipitation": "none",
@@ -108,9 +108,9 @@
       "holidayId": null,
       "version": 2,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 9572972,
-      "sha256": "6daab3bac6645c6074e6ebdf94fde0c22c51fd7a56dad3990223a8eb351ee516",
-      "updatedUtc": "2026-12-11T08:46:52Z",
+      "sizeBytes": 9571234,
+      "sha256": "07fa88783fe6d8c6e524343be631272be71ffd9c5628734815cac0fbe98c9aef",
+      "updatedUtc": "2026-12-14T02:49:04Z",
       "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/download/v1/watermill.v2.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_watermill.jpg",
       "defaultPrecipitation": "none",
@@ -628,9 +628,9 @@
       "holidayId": null,
       "version": 2,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 4611879,
-      "sha256": "59a9913cf924d8007f3b440e9cde7bdc2e56cd89a55283db62e94b4426709c72",
-      "updatedUtc": "2026-12-13T02:53:29Z",
+      "sizeBytes": 4610076,
+      "sha256": "233981c84d89b6352bfd0fdb7a6dd11d42fce56bd9c18a51c645bf4b2c16547b",
+      "updatedUtc": "2026-12-14T02:49:04Z",
       "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/download/v1/wisteria.v2.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_wisteria.jpg",
       "defaultPrecipitation": "none",
@@ -1466,5 +1466,5 @@
       }
     }
   ],
-  "updatedUtc": "2026-12-14T02:39:32Z"
+  "updatedUtc": "2026-12-14T02:49:04Z"
 }
