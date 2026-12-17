@@ -22,8 +22,8 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 W, H = 360, 202
-FPS = 15
-SECONDS = 2.4
+FPS = 12
+SECONDS = 6.0
 FRAMES = int(round(FPS * SECONDS))
 
 SCENE_HTML_MAP = {
@@ -85,7 +85,7 @@ def capture_scene(page, url: str, out_webp: Path):
         "-i", "-",
         "-vf", f"scale={W}:{H}:flags=lanczos",
         "-c:v", "libwebp", "-lossless", "0", "-compression_level", "4",
-        "-q:v", "72", "-loop", "0", "-an",
+        "-q:v", "68", "-loop", "0", "-an",
         str(out_webp),
     ]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
