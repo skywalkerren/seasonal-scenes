@@ -20,12 +20,13 @@
       "pageOwnsAudio": false,
       "title": {
         "en": "Nordic Aurora Fjord",
-        "zh": "\u5317\u6b27\u6781\u5149\u5ce1\u6e7e"
+        "zh": "北欧极光峡湾"
       },
       "description": {
         "en": "Lofoten stilt cabins, dancing northern lights, and fjord water",
-        "zh": "\u7f57\u5f17\u6566\u7ea2\u6728\u5c4b\u3001\u821e\u52a8\u6781\u5149\u4e0e\u9759\u8c27\u5ce1\u6e7e\u591c\u96ea"
-      }
+        "zh": "罗弗敦红木屋、舞动极光与静谧峡湾夜雪"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_fjord.webp"
     },
     {
       "id": "alpine",
@@ -45,12 +46,13 @@
       "pageOwnsAudio": false,
       "title": {
         "en": "Night train",
-        "zh": "\u591c\u884c\u5217\u8f66"
+        "zh": "夜行列车"
       },
       "description": {
         "en": "Inspired by a night train on an Alpine viaduct",
-        "zh": "\u7075\u611f\u6765\u81ea\u963f\u5c14\u5351\u65af\u9ad8\u67b6\u6865\u4e0a\u7684\u591c\u884c\u5217\u8f66"
-      }
+        "zh": "灵感来自阿尔卑斯高架桥上的夜行列车"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_alpine.webp"
     },
     {
       "id": "dongbei_lunar_new_year",
@@ -70,12 +72,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Dongbei New Year",
-        "zh": "\u4e1c\u5317\u8fc7\u5e74"
+        "zh": "东北过年"
       },
       "description": {
         "en": "Snow courtyard, spring couplets, and red lanterns",
-        "zh": "\u96ea\u9662\u3001\u6625\u8054\u3001\u7ea2\u706f\u7b3c\u4e0e\u798f\u5b57"
-      }
+        "zh": "雪院、春联、红灯笼与福字"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_dongbei_lunar_new_year.webp"
     },
     {
       "id": "kyoto",
@@ -95,12 +98,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Kyoto",
-        "zh": "\u4eac\u90fd"
+        "zh": "京都"
       },
       "description": {
         "en": "Inspired by a cherry-blossom canal in Kyoto",
-        "zh": "\u7075\u611f\u6765\u81ea\u4eac\u90fd\u7684\u6a31\u82b1\u8fd0\u6cb3"
-      }
+        "zh": "灵感来自京都的樱花运河"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kyoto.webp"
     },
     {
       "id": "watermill",
@@ -120,12 +124,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Watermill",
-        "zh": "\u6c34\u8f66"
+        "zh": "水车"
       },
       "description": {
         "en": "Inspired by a meadow watermill and its creek",
-        "zh": "\u7075\u611f\u6765\u81ea\u8349\u5730\u4e0a\u7684\u6c34\u8f66\u4e0e\u6eaa\u6d41"
-      }
+        "zh": "灵感来自草地上的水车与溪流"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_watermill.webp"
     },
     {
       "id": "amalfi",
@@ -145,12 +150,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Amalfi terrace",
-        "zh": "\u963f\u9a6c\u5c14\u83f2\u9732\u53f0"
+        "zh": "阿马尔菲露台"
       },
       "description": {
         "en": "Lemon boughs, sunlit coast, and sea",
-        "zh": "\u67e0\u6aac\u679d\u6860\u3001\u9633\u5149\u6d77\u5cb8\u4e0e\u78a7\u6d77"
-      }
+        "zh": "柠檬枝桠、阳光海岸与碧海"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_amalfi.webp"
     },
     {
       "id": "engawa",
@@ -170,12 +176,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Engawa shower",
-        "zh": "\u7f18\u4fa7\u590f\u96e8"
+        "zh": "缘侧夏雨"
       },
       "description": {
         "en": "Bamboo garden, summer rain, and wind chime",
-        "zh": "\u7af9\u6797\u5ead\u9662\u3001\u590f\u65e5\u9aa4\u96e8\u4e0e\u98ce\u94c3"
-      }
+        "zh": "竹林庭院、夏日骤雨与风铃"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_engawa.webp"
     },
     {
       "id": "sunflower",
@@ -195,12 +202,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Sunflower crossing",
-        "zh": "\u5411\u65e5\u8475\u9053\u53e3"
+        "zh": "向日葵道口"
       },
       "description": {
         "en": "Sunset field and a passing coastal train",
-        "zh": "\u65e5\u843d\u82b1\u7530\u4e0e\u9a76\u8fc7\u7684\u6d77\u6ee8\u5217\u8f66"
-      }
+        "zh": "日落花田与驶过的海滨列车"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_sunflower.webp"
     },
     {
       "id": "cove",
@@ -220,12 +228,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Starlit cove",
-        "zh": "\u661f\u7a7a\u8367\u5149\u6e7e"
+        "zh": "星空荧光湾"
       },
       "description": {
         "en": "Milky Way, lighthouse, and glowing tide",
-        "zh": "\u94f6\u6cb3\u3001\u706f\u5854\u4e0e\u8367\u5149\u6d77\u6d6a"
-      }
+        "zh": "银河、灯塔与荧光海浪"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cove.webp"
     },
     {
       "id": "vermont",
@@ -245,12 +254,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Covered bridge",
-        "zh": "\u7ea2\u6728\u5eca\u6865"
+        "zh": "红木廊桥"
       },
       "description": {
         "en": "Autumn maples, red bridge, and creek",
-        "zh": "\u79cb\u65e5\u7ea2\u67ab\u3001\u7ea2\u6728\u5eca\u6865\u4e0e\u6eaa\u6d41"
-      }
+        "zh": "秋日红枫、红木廊桥与溪流"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_vermont.webp"
     },
     {
       "id": "study",
@@ -270,12 +280,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Attic bookshop",
-        "zh": "\u79cb\u96e8\u9601\u697c\u4e66\u623f"
+        "zh": "秋雨阁楼书房"
       },
       "description": {
         "en": "Rainy dormer window, lamp, and warm cider",
-        "zh": "\u96e8\u7a97\u3001\u7eff\u7f69\u53f0\u706f\u4e0e\u70ed\u82f9\u679c\u9152"
-      }
+        "zh": "雨窗、绿罩台灯与热苹果酒"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_study.webp"
     },
     {
       "id": "arashiyama",
@@ -295,12 +306,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Crimson temple",
-        "zh": "\u7ea2\u53f6\u53e4\u5bfa\u5c0f\u5f84"
+        "zh": "红叶古寺小径"
       },
       "description": {
         "en": "Maple path, stone lanterns, and water basin",
-        "zh": "\u67ab\u53f6\u77f3\u9636\u3001\u77f3\u706f\u7b3c\u4e0e\u7af9\u7b52\u6c34\u94b5"
-      }
+        "zh": "枫叶石阶、石灯笼与竹筒水钵"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_arashiyama.webp"
     },
     {
       "id": "harvest",
@@ -320,12 +332,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Harvest lake",
-        "zh": "\u79cb\u6708\u96fe\u6e56"
+        "zh": "秋月雾湖"
       },
       "description": {
         "en": "Golden moon, misty pier, and sky lanterns",
-        "zh": "\u91d1\u8272\u6ee1\u6708\u3001\u96fe\u6c14\u6808\u6865\u4e0e\u5929\u706f"
-      }
+        "zh": "金色满月、雾气栈桥与天灯"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_harvest.webp"
     },
     {
       "id": "desert_dunes",
@@ -348,40 +361,41 @@
         "en": "Sahara Dunes",
         "en-gb": "Sahara Dunes",
         "fr": "Dunes du Sahara",
-        "de": "Sahara-D\u00fcnen",
-        "es": "Dunas del S\u00e1hara",
+        "de": "Sahara-Dünen",
+        "es": "Dunas del Sáhara",
         "pt": "Dunas do Saara",
         "pt-br": "Dunas do Saara",
         "it": "Dune del Sahara",
         "nl": "Sahara-duinen",
         "pl": "Wydmy Sahary",
-        "ru": "\u0414\u044e\u043d\u044b \u0421\u0430\u0445\u0430\u0440\u044b",
-        "tr": "Sahra Kumullar\u0131",
-        "ar": "\u0643\u062b\u0628\u0627\u0646 \u0627\u0644\u0635\u062d\u0631\u0627\u0621",
-        "ja": "\u30b5\u30cf\u30e9\u7802\u4e18",
-        "ko": "\uc0ac\ud558\ub77c \uc0ac\uad6c",
-        "zh": "\u6492\u54c8\u62c9\u6c99\u4e18",
-        "zh-hant": "\u6492\u54c8\u62c9\u6c99\u4e18"
+        "ru": "Дюны Сахары",
+        "tr": "Sahra Kumulları",
+        "ar": "كثبان الصحراء",
+        "ja": "サハラ砂丘",
+        "ko": "사하라 사구",
+        "zh": "撒哈拉沙丘",
+        "zh-hant": "撒哈拉沙丘"
       },
       "description": {
         "en": "Golden desert dunes with wind-swept sand flow and desert wind soundscape",
         "en-gb": "Golden desert dunes with wind-swept sand flow and desert wind soundscape",
-        "fr": "Dunes dor\u00e9es balay\u00e9es par le sable et souffle du vent du d\u00e9sert",
-        "de": "Goldene Sandd\u00fcnen mit windgetriebenem Sandfluss und W\u00fcstenwindkl\u00e4ngen",
+        "fr": "Dunes dorées balayées par le sable et souffle du vent du désert",
+        "de": "Goldene Sanddünen mit windgetriebenem Sandfluss und Wüstenwindklängen",
         "es": "Dunas doradas con flujo de arena al viento y sonido del desierto",
         "pt": "Dunas douradas com fluxo de areia ao vento e som do deserto",
         "pt-br": "Dunas douradas com fluxo de areia ao vento e som do deserto",
         "it": "Dune dorate con sabbia portata dal vento e suoni del deserto",
         "nl": "Gouden zandduinen met stuifzand en woestijnwind",
-        "pl": "Z\u0142ote wydmy z nawiewanym piaskiem i szumem pustynnego wiatru",
-        "ru": "\u0417\u043e\u043b\u043e\u0442\u044b\u0435 \u0431\u0430\u0440\u0445\u0430\u043d\u044b \u0441 \u043f\u0435\u0440\u0435\u0442\u0435\u043a\u0430\u044e\u0449\u0438\u043c \u043f\u0435\u0441\u043a\u043e\u043c \u0438 \u0437\u0432\u0443\u043a\u043e\u043c \u043f\u0443\u0441\u0442\u044b\u043d\u043d\u043e\u0433\u043e \u0432\u0435\u0442\u0440\u0430",
-        "tr": "R\u00fczg\u00e2rla savrulan kum ak\u0131\u015f\u0131 ve \u00e7\u00f6l r\u00fczg\u00e2r\u0131 sesleriyle alt\u0131n kumullar",
-        "ar": "\u0643\u062b\u0628\u0627\u0646 \u0630\u0647\u0628\u064a\u0629 \u0645\u0639 \u062a\u062f\u0641\u0642 \u0627\u0644\u0631\u0645\u0627\u0644 \u0628\u0641\u0639\u0644 \u0627\u0644\u0631\u064a\u0627\u062d \u0648\u0623\u0635\u0648\u0627\u062a \u0631\u064a\u0627\u062d \u0627\u0644\u0635\u062d\u0631\u0627\u0621",
-        "ja": "\u98a8\u306b\u821e\u3046\u7802\u306e\u6d41\u308c\u3068\u7802\u6f20\u306e\u98a8\u304c\u97ff\u304f\u9ec4\u91d1\u306e\u7802\u4e18",
-        "ko": "\ubc14\ub78c\uc5d0 \ud750\ub974\ub294 \ubaa8\ub798\uacb0\uacfc \uc0ac\ub9c9 \ubc14\ub78c \uc18c\ub9ac\uac00 \uc5b4\uc6b0\ub7ec\uc9c4 \ud669\uae08 \uc0ac\uad6c",
-        "zh": "\u968f\u98ce\u6d41\u52a8\u7684\u91d1\u8272\u6c99\u4e18\u4e0e\u5927\u6f20\u98ce\u6c99\u58f0\u666f",
-        "zh-hant": "\u96a8\u98a8\u6d41\u52d5\u7684\u91d1\u8272\u6c99\u4e18\u8207\u5927\u6f20\u98a8\u6c99\u8072\u666f"
-      }
+        "pl": "Złote wydmy z nawiewanym piaskiem i szumem pustynnego wiatru",
+        "ru": "Золотые барханы с перетекающим песком и звуком пустынного ветра",
+        "tr": "Rüzgârla savrulan kum akışı ve çöl rüzgârı sesleriyle altın kumullar",
+        "ar": "كثبان ذهبية مع تدفق الرمال بفعل الرياح وأصوات رياح الصحراء",
+        "ja": "風に舞う砂の流れと砂漠の風が響く黄金の砂丘",
+        "ko": "바람에 흐르는 모래결과 사막 바람 소리가 어우러진 황금 사구",
+        "zh": "随风流动的金色沙丘与大漠风沙声景",
+        "zh-hant": "隨風流動的金色沙丘與大漠風沙聲景"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_desert_dunes.webp"
     },
     {
       "id": "victoria_harbour",
@@ -406,38 +420,39 @@
         "fr": "Port Victoria 24h",
         "de": "Victoria Harbour 24 Std.",
         "es": "Puerto Victoria 24h",
-        "pt": "Porto Vit\u00f3ria 24h",
-        "pt-br": "Porto Vit\u00f3ria 24h",
+        "pt": "Porto Vitória 24h",
+        "pt-br": "Porto Vitória 24h",
         "it": "Victoria Harbour 24h",
         "nl": "Victoria Harbour 24u",
         "pl": "Port Wiktorii 24h",
-        "ru": "\u0411\u0443\u0445\u0442\u0430 \u0412\u0438\u043a\u0442\u043e\u0440\u0438\u044f 24\u0447",
-        "tr": "Victoria Liman\u0131 24S",
-        "ar": "\u0645\u064a\u0646\u0627\u0621 \u0641\u064a\u0643\u062a\u0648\u0631\u064a\u0627 24 \u0633\u0627\u0639\u0629",
-        "ja": "\u30d3\u30af\u30c8\u30ea\u30a2\u30fb\u30cf\u30fc\u30d0\u30fc 24\u6642\u9593",
-        "ko": "\ube45\ud1a0\ub9ac\uc544 \ud558\ubc84 24\uc2dc\uac04",
-        "zh": "\u7ef4\u591a\u5229\u4e9a\u6e2f 24 \u5c0f\u65f6",
-        "zh-hant": "\u7dad\u591a\u5229\u4e9e\u6e2f 24 \u5c0f\u6642"
+        "ru": "Бухта Виктория 24ч",
+        "tr": "Victoria Limanı 24S",
+        "ar": "ميناء فيكتوريا 24 ساعة",
+        "ja": "ビクトリア・ハーバー 24時間",
+        "ko": "빅토리아 하버 24시간",
+        "zh": "维多利亚港 24 小时",
+        "zh-hant": "維多利亞港 24 小時"
       },
       "description": {
         "en": "Live 24-hour Hong Kong skyline, Star Ferries, red-sail junks, and harbour light show",
         "en-gb": "Live 24-hour Hong Kong skyline, Star Ferries, red-sail junks, and harbour light show",
-        "fr": "Panorama de Hong Kong en temps r\u00e9el sur 24h avec Star Ferries, jonques et reflets",
-        "de": "24-Stunden-Skyline von Hongkong mit Star-F\u00e4hren, Dschunken und Lichtershow",
+        "fr": "Panorama de Hong Kong en temps réel sur 24h avec Star Ferries, jonques et reflets",
+        "de": "24-Stunden-Skyline von Hongkong mit Star-Fähren, Dschunken und Lichtershow",
         "es": "Horizonte de Hong Kong 24h con ferris, juncos de vela roja y reflejos",
         "pt": "Horizonte de Hong Kong 24h com balsas, juncos vermelhos e luzes no porto",
         "pt-br": "Horizonte de Hong Kong 24h com balsas, juncos vermelhos e luzes no porto",
         "it": "Skyline di Hong Kong 24 ore su 24 con traghetti, giunche e giochi di luce",
         "nl": "24-uurs skyline van Hongkong met veerboten, jonken en havenlichten",
-        "pl": "Ca\u0142odobowa panorama Hongkongu z promami, d\u017conkami i iluminacj\u0105 portu",
-        "ru": "\u041a\u0440\u0443\u0433\u043b\u043e\u0441\u0443\u0442\u043e\u0447\u043d\u044b\u0439 \u0413\u043e\u043d\u043a\u043e\u043d\u0433: \u043f\u0430\u0440\u043e\u043c\u044b, \u0434\u0436\u043e\u043d\u043a\u0438 \u0441 \u0430\u043b\u044b\u043c\u0438 \u043f\u0430\u0440\u0443\u0441\u0430\u043c\u0438 \u0438 \u043e\u0433\u043d\u0438 \u0431\u0443\u0445\u0442\u044b",
-        "tr": "24 saat ya\u015fayan Hong Kong sil\u00fceti, vapurlar, yelkenli tekneler ve \u0131\u015f\u0131k g\u00f6sterisi",
-        "ar": "\u0623\u0641\u0642 \u0647\u0648\u0646\u063a \u0643\u0648\u0646\u063a \u0627\u0644\u062d\u064a \u0639\u0644\u0649 \u0645\u062f\u0627\u0631 24 \u0633\u0627\u0639\u0629 \u0645\u0639 \u0627\u0644\u0639\u0628\u0627\u0631\u0627\u062a \u0648\u0639\u0631\u0648\u0636 \u0627\u0644\u0623\u0636\u0648\u0627\u0621",
-        "ja": "24\u6642\u9593\u5909\u5316\u3059\u308b\u9999\u6e2f\u306e\u7a7a\u3068\u30b9\u30bf\u30fc\u30d5\u30a7\u30ea\u30fc\u3001\u8d64\u3044\u5e06\u306e\u30b8\u30e3\u30f3\u30af\u8239",
-        "ko": "24\uc2dc\uac04 \uc0b4\uc544 \uc228 \uc26c\ub294 \ud64d\ucf69 \uc2a4\uce74\uc774\ub77c\uc778\uacfc \uc2a4\ud0c0 \ud398\ub9ac, \ubd89\uc740 \ub3db \uc815\ud06c\uc120",
-        "zh": "\u968f\u65f6\u95f4\u6d41\u8f6c\u7684\u7ef4\u591a\u5229\u4e9a\u6e2f\u663c\u591c\u5929\u9645\u7ebf\u3001\u5929\u661f\u5c0f\u8f6e\u4e0e\u7ea2\u5e06\u8239",
-        "zh-hant": "\u96a8\u6642\u9593\u6d41\u8f49\u7684\u7dad\u591a\u5229\u4e9e\u6e2f\u665d\u591c\u5929\u969b\u7dda\u3001\u5929\u661f\u5c0f\u8f2a\u8207\u7d05\u5e06\u8239"
-      }
+        "pl": "Całodobowa panorama Hongkongu z promami, dżonkami i iluminacją portu",
+        "ru": "Круглосуточный Гонконг: паромы, джонки с алыми парусами и огни бухты",
+        "tr": "24 saat yaşayan Hong Kong silüeti, vapurlar, yelkenli tekneler ve ışık gösterisi",
+        "ar": "أفق هونغ كونغ الحي على مدار 24 ساعة مع العبارات وعروض الأضواء",
+        "ja": "24時間変化する香港の空とスターフェリー、赤い帆のジャンク船",
+        "ko": "24시간 살아 숨 쉬는 홍콩 스카이라인과 스타 페리, 붉은 돛 정크선",
+        "zh": "随时间流转的维多利亚港昼夜天际线、天星小轮与红帆船",
+        "zh-hant": "隨時間流轉的維多利亞港晝夜天際線、天星小輪與紅帆船"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_victoria_harbour.webp"
     },
     {
       "id": "amazon_rainforest",
@@ -459,41 +474,42 @@
       "title": {
         "en": "Amazon Rainforest",
         "en-gb": "Amazon Rainforest",
-        "fr": "For\u00eat amazonienne",
+        "fr": "Forêt amazonienne",
         "de": "Amazonas-Regenwald",
-        "es": "Selva amaz\u00f3nica",
-        "pt": "Floresta Amaz\u00f4nica",
-        "pt-br": "Floresta Amaz\u00f4nica",
+        "es": "Selva amazónica",
+        "pt": "Floresta Amazônica",
+        "pt-br": "Floresta Amazônica",
         "it": "Foresta amazzonica",
         "nl": "Amazonewoud",
-        "pl": "Las amazo\u0144ski",
-        "ru": "\u041b\u0435\u0441\u0430 \u0410\u043c\u0430\u0437\u043e\u043d\u0438\u0438",
-        "tr": "Amazon Ya\u011fmur Orman\u0131",
-        "ar": "\u063a\u0627\u0628\u0627\u062a \u0627\u0644\u0623\u0645\u0627\u0632\u0648\u0646",
-        "ja": "\u30a2\u30de\u30be\u30f3\u71b1\u5e2f\u96e8\u6797",
-        "ko": "\uc544\ub9c8\uc874 \uc5f4\ub300\uc6b0\ub9bc",
-        "zh": "\u4e9a\u9a6c\u5b59\u96e8\u6797",
-        "zh-hant": "\u4e9e\u99ac\u905c\u96e8\u6797"
+        "pl": "Las amazoński",
+        "ru": "Леса Амазонии",
+        "tr": "Amazon Yağmur Ormanı",
+        "ar": "غابات الأمازون",
+        "ja": "アマゾン熱帯雨林",
+        "ko": "아마존 열대우림",
+        "zh": "亚马孙雨林",
+        "zh-hant": "亞馬遜雨林"
       },
       "description": {
         "en": "Winding Amazon river, kapok canopy, giant water lilies, macaws, toucans, and river dolphins",
         "en-gb": "Winding Amazon river, kapok canopy, giant water lilies, macaws, toucans, and river dolphins",
-        "fr": "Rivi\u00e8re sinueuse d'Amazonie, fromagers, n\u00e9nuphars g\u00e9ants, aras, toucans et dauphins roses",
-        "de": "Gewundener Amazonas-Fluss, Kapokb\u00e4ume, Riesenseerosen, Aras, Tukane und Flussdelfine",
-        "es": "R\u00edo amaz\u00f3nico, ceibas, nen\u00fafares gigantes, guacamayos, tucanes y delfines rosados",
-        "pt": "Rio amaz\u00f4nico, suma\u00famas, vit\u00f3rias-r\u00e9gias, araras, tucanos e botos-cor-de-rosa",
-        "pt-br": "Rio amaz\u00f4nico, suma\u00famas, vit\u00f3rias-r\u00e9gias, araras, tucanos e botos-cor-de-rosa",
+        "fr": "Rivière sinueuse d'Amazonie, fromagers, nénuphars géants, aras, toucans et dauphins roses",
+        "de": "Gewundener Amazonas-Fluss, Kapokbäume, Riesenseerosen, Aras, Tukane und Flussdelfine",
+        "es": "Río amazónico, ceibas, nenúfares gigantes, guacamayos, tucanes y delfines rosados",
+        "pt": "Rio amazônico, sumaúmas, vitórias-régias, araras, tucanos e botos-cor-de-rosa",
+        "pt-br": "Rio amazônico, sumaúmas, vitórias-régias, araras, tucanos e botos-cor-de-rosa",
         "it": "Fiume Amazzonia, alberi di kapok, ninfee giganti, ara, tucani e delfini rosa",
         "nl": "Kronkelende Amazonerivier, kapokbomen, reuzenwaterlelies, ara's, toekans en rivierdolfijnen",
-        "pl": "Kr\u0119ta rzeka Amazonki, kapoki, wiktorie kr\u00f3lewskie, ary, tukany i delfiny rzeczne",
-        "ru": "\u0418\u0437\u0432\u0438\u043b\u0438\u0441\u0442\u0430\u044f \u0410\u043c\u0430\u0437\u043e\u043d\u043a\u0430, \u0433\u0438\u0433\u0430\u043d\u0442\u0441\u043a\u0438\u0435 \u043a\u0443\u0432\u0448\u0438\u043d\u043a\u0438, \u0430\u0440\u0430, \u0442\u0443\u043a\u0430\u043d\u044b \u0438 \u0440\u043e\u0437\u043e\u0432\u044b\u0435 \u0440\u0435\u0447\u043d\u044b\u0435 \u0434\u0435\u043b\u044c\u0444\u0438\u043d\u044b",
-        "tr": "K\u0131vr\u0131ml\u0131 Amazon nehri, dev nil\u00fcferler, makav papa\u011fanlar\u0131, tukanlar ve nehir yunuslar\u0131",
-        "ar": "\u0646\u0647\u0631 \u0627\u0644\u0623\u0645\u0627\u0632\u0648\u0646 \u0627\u0644\u0645\u062a\u0639\u0631\u062c \u0648\u0632\u0646\u0627\u0628\u0642 \u0627\u0644\u0645\u0627\u0621 \u0627\u0644\u0639\u0645\u0644\u0627\u0642\u0629 \u0648\u0627\u0644\u0628\u0628\u063a\u0627\u0648\u0627\u062a \u0648\u0627\u0644\u0637\u0648\u0642\u0627\u0646 \u0648\u062f\u0644\u0627\u0641\u064a\u0646 \u0627\u0644\u0646\u0647\u0631",
-        "ja": "\u86c7\u884c\u3059\u308b\u30a2\u30de\u30be\u30f3\u5ddd\u3068\u5de8\u6728\u3001\u30aa\u30aa\u30aa\u30cb\u30d0\u30b9\u3001\u30b3\u30f3\u30b4\u30a6\u30a4\u30f3\u30b3\u3084\u30ab\u30ef\u30a4\u30eb\u30ab",
-        "ko": "\uad7d\uc774\uce58\ub294 \uc544\ub9c8\uc874 \uac15\uacfc \uac70\ub300\ud55c \uc218\ub828, \ub9c8\ucf54\uc575\ubb34, \ud22c\uce78, \ubd84\ud64d\ub3cc\uace0\ub798",
-        "zh": "\u873f\u8712\u7684\u4e9a\u9a6c\u5b59\u652f\u6d41\u3001\u5de8\u6811\u4e0e\u738b\u83b2\uff0c\u4f34\u968f\u91d1\u521a\u9e66\u9e49\u3001\u5de8\u5634\u9e1f\u4e0e\u7c89\u7ea2\u6cb3\u8c5a",
-        "zh-hant": "\u873f\u8712\u7684\u4e9e\u99ac\u905c\u652f\u6d41\u3001\u5de8\u6a39\u8207\u738b\u84ee\uff0c\u4f34\u96a8\u91d1\u525b\u9e1a\u9d61\u3001\u5de8\u5634\u9ce5\u8207\u7c89\u7d05\u6cb3\u8c5a"
-      }
+        "pl": "Kręta rzeka Amazonki, kapoki, wiktorie królewskie, ary, tukany i delfiny rzeczne",
+        "ru": "Извилистая Амазонка, гигантские кувшинки, ара, туканы и розовые речные дельфины",
+        "tr": "Kıvrımlı Amazon nehri, dev nilüferler, makav papağanları, tukanlar ve nehir yunusları",
+        "ar": "نهر الأمازون المتعرج وزنابق الماء العملاقة والببغاوات والطوقان ودلافين النهر",
+        "ja": "蛇行するアマゾン川と巨木、オオオニバス、コンゴウインコやカワイルカ",
+        "ko": "굽이치는 아마존 강과 거대한 수련, 마코앵무, 투칸, 분홍돌고래",
+        "zh": "蜿蜒的亚马孙支流、巨树与王莲，伴随金刚鹦鹉、巨嘴鸟与粉红河豚",
+        "zh-hant": "蜿蜒的亞馬遜支流、巨樹與王蓮，伴隨金剛鸚鵡、巨嘴鳥與粉紅河豚"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_amazon_rainforest.webp"
     },
     {
       "id": "town",
@@ -513,14 +529,15 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Town square",
-        "zh": "\u5723\u8bde\u5c0f\u9547\u5e7f\u573a",
-        "zh-hant": "\u8056\u8a95\u5c0f\u93ae\u5ee3\u5834"
+        "zh": "圣诞小镇广场",
+        "zh-hant": "聖誕小鎮廣場"
       },
       "description": {
         "en": "Strolling villagers, glowing market stalls, festive garlands, and snowfall",
-        "zh": "\u6f2b\u6b65\u7684\u884c\u4eba\u3001\u6e29\u6696\u5e02\u96c6\u706f\u706b\u3001\u6447\u66f3\u82b1\u73af\u4e0e\u5723\u8bde\u98de\u96ea",
-        "zh-hant": "\u6f2b\u6b65\u7684\u884c\u4eba\u3001\u6eab\u6696\u5e02\u96c6\u71c8\u706b\u3001\u6416\u66f3\u82b1\u74b0\u8207\u8056\u8a95\u98db\u96ea"
-      }
+        "zh": "漫步的行人、温暖市集灯火、摇曳花环与圣诞飞雪",
+        "zh-hant": "漫步的行人、溫暖市集燈火、搖曳花環與聖誕飛雪"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_town.webp"
     },
     {
       "id": "cabin",
@@ -540,12 +557,13 @@
       "pageOwnsAudio": false,
       "title": {
         "en": "Cabin",
-        "zh": "\u5c0f\u5c4b"
+        "zh": "小屋"
       },
       "description": {
         "en": "Inspired by a snowbound cabin in the mountains",
-        "zh": "\u7075\u611f\u6765\u81ea\u5c71\u4e2d\u88ab\u96ea\u8986\u76d6\u7684\u5c0f\u5c4b"
-      }
+        "zh": "灵感来自山中被雪覆盖的小屋"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cabin.webp"
     },
     {
       "id": "fireside",
@@ -565,12 +583,13 @@
       "pageOwnsAudio": false,
       "title": {
         "en": "Fireside",
-        "zh": "\u58c1\u7089"
+        "zh": "壁炉"
       },
       "description": {
         "en": "Inspired by a cottage hearth, with snow beyond the window",
-        "zh": "\u7075\u611f\u6765\u81ea\u5c0f\u5c4b\u58c1\u7089\uff0c\u96ea\u53ea\u843d\u5728\u7a97\u5916"
-      }
+        "zh": "灵感来自小屋壁炉，雪只落在窗外"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_fireside.webp"
     },
     {
       "id": "newyear",
@@ -589,13 +608,14 @@
       "supportsRain": false,
       "pageOwnsAudio": true,
       "title": {
-        "en": "New Year's Eve 2026\u21922027",
-        "zh": "\u8de8\u5e74\u4e4b\u591c 2026\u21922027"
+        "en": "New Year's Eve 2026→2027",
+        "zh": "跨年之夜 2026→2027"
       },
       "description": {
         "en": "Midnight rooftop stage, 3D drone show, balloons & live countdown",
-        "zh": "\u5348\u591c\u5c4b\u9876\u821e\u53f0\u30013D\u65e0\u4eba\u673a\u5149\u5f71\u79c0\u3001\u6c14\u7403\u4e0e\u5b9e\u65f6\u5012\u8ba1\u65f6"
-      }
+        "zh": "午夜屋顶舞台、3D无人机光影秀、气球与实时倒计时"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_newyear.webp"
     },
     {
       "id": "conservatory",
@@ -615,12 +635,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Conservatory",
-        "zh": "\u6e29\u5ba4"
+        "zh": "温室"
       },
       "description": {
         "en": "Inspired by a glass conservatory and a rainy garden",
-        "zh": "\u7075\u611f\u6765\u81ea\u73bb\u7483\u6e29\u5ba4\u548c\u96e8\u4e2d\u7684\u82b1\u56ed"
-      }
+        "zh": "灵感来自玻璃温室和雨中的花园"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_conservatory.webp"
     },
     {
       "id": "wisteria",
@@ -640,12 +661,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Wisteria pond",
-        "zh": "\u7d2b\u85e4\u6c60"
+        "zh": "紫藤池"
       },
       "description": {
         "en": "Inspired by a wisteria pond at blue hour",
-        "zh": "\u7075\u611f\u6765\u81ea\u84dd\u8c03\u65f6\u5206\u7684\u7d2b\u85e4\u6c60"
-      }
+        "zh": "灵感来自蓝调时分的紫藤池"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_wisteria.webp"
     }
   ],
   "updatedUtc": "2026-12-15T04:16:21Z"

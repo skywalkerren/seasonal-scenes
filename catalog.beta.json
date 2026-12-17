@@ -20,12 +20,13 @@
       "pageOwnsAudio": false,
       "title": {
         "en": "Nordic Aurora Fjord",
-        "zh": "\u5317\u6b27\u6781\u5149\u5ce1\u6e7e"
+        "zh": "北欧极光峡湾"
       },
       "description": {
         "en": "Lofoten stilt cabins, dancing northern lights, and fjord water",
-        "zh": "\u7f57\u5f17\u6566\u7ea2\u6728\u5c4b\u3001\u821e\u52a8\u6781\u5149\u4e0e\u9759\u8c27\u5ce1\u6e7e\u591c\u96ea"
-      }
+        "zh": "罗弗敦红木屋、舞动极光与静谧峡湾夜雪"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_fjord.webp"
     },
     {
       "id": "alpine",
@@ -45,12 +46,13 @@
       "pageOwnsAudio": false,
       "title": {
         "en": "Night train",
-        "zh": "\u591c\u884c\u5217\u8f66"
+        "zh": "夜行列车"
       },
       "description": {
         "en": "Inspired by a night train on an Alpine viaduct",
-        "zh": "\u7075\u611f\u6765\u81ea\u963f\u5c14\u5351\u65af\u9ad8\u67b6\u6865\u4e0a\u7684\u591c\u884c\u5217\u8f66"
-      }
+        "zh": "灵感来自阿尔卑斯高架桥上的夜行列车"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_alpine.webp"
     },
     {
       "id": "dongbei_lunar_new_year",
@@ -70,12 +72,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Dongbei New Year",
-        "zh": "\u4e1c\u5317\u8fc7\u5e74"
+        "zh": "东北过年"
       },
       "description": {
         "en": "Snow courtyard, spring couplets, and red lanterns",
-        "zh": "\u96ea\u9662\u3001\u6625\u8054\u3001\u7ea2\u706f\u7b3c\u4e0e\u798f\u5b57"
-      }
+        "zh": "雪院、春联、红灯笼与福字"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_dongbei_lunar_new_year.webp"
     },
     {
       "id": "kyoto",
@@ -95,12 +98,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Kyoto",
-        "zh": "\u4eac\u90fd"
+        "zh": "京都"
       },
       "description": {
         "en": "Inspired by a cherry-blossom canal in Kyoto",
-        "zh": "\u7075\u611f\u6765\u81ea\u4eac\u90fd\u7684\u6a31\u82b1\u8fd0\u6cb3"
-      }
+        "zh": "灵感来自京都的樱花运河"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kyoto.webp"
     },
     {
       "id": "watermill",
@@ -120,12 +124,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Watermill",
-        "zh": "\u6c34\u8f66"
+        "zh": "水车"
       },
       "description": {
         "en": "Inspired by a meadow watermill and its creek",
-        "zh": "\u7075\u611f\u6765\u81ea\u8349\u5730\u4e0a\u7684\u6c34\u8f66\u4e0e\u6eaa\u6d41"
-      }
+        "zh": "灵感来自草地上的水车与溪流"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_watermill.webp"
     },
     {
       "id": "amalfi",
@@ -145,12 +150,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Amalfi terrace",
-        "zh": "\u963f\u9a6c\u5c14\u83f2\u9732\u53f0"
+        "zh": "阿马尔菲露台"
       },
       "description": {
         "en": "Lemon boughs, sunlit coast, and sea",
-        "zh": "\u67e0\u6aac\u679d\u6860\u3001\u9633\u5149\u6d77\u5cb8\u4e0e\u78a7\u6d77"
-      }
+        "zh": "柠檬枝桠、阳光海岸与碧海"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_amalfi.webp"
     },
     {
       "id": "engawa",
@@ -170,12 +176,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Engawa shower",
-        "zh": "\u7f18\u4fa7\u590f\u96e8"
+        "zh": "缘侧夏雨"
       },
       "description": {
         "en": "Bamboo garden, summer rain, and wind chime",
-        "zh": "\u7af9\u6797\u5ead\u9662\u3001\u590f\u65e5\u9aa4\u96e8\u4e0e\u98ce\u94c3"
-      }
+        "zh": "竹林庭院、夏日骤雨与风铃"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_engawa.webp"
     },
     {
       "id": "sunflower",
@@ -195,12 +202,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Sunflower crossing",
-        "zh": "\u5411\u65e5\u8475\u9053\u53e3"
+        "zh": "向日葵道口"
       },
       "description": {
         "en": "Sunset field and a passing coastal train",
-        "zh": "\u65e5\u843d\u82b1\u7530\u4e0e\u9a76\u8fc7\u7684\u6d77\u6ee8\u5217\u8f66"
-      }
+        "zh": "日落花田与驶过的海滨列车"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_sunflower.webp"
     },
     {
       "id": "cove",
@@ -220,12 +228,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Starlit cove",
-        "zh": "\u661f\u7a7a\u8367\u5149\u6e7e"
+        "zh": "星空荧光湾"
       },
       "description": {
         "en": "Milky Way, lighthouse, and glowing tide",
-        "zh": "\u94f6\u6cb3\u3001\u706f\u5854\u4e0e\u8367\u5149\u6d77\u6d6a"
-      }
+        "zh": "银河、灯塔与荧光海浪"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cove.webp"
     },
     {
       "id": "vermont",
@@ -245,12 +254,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Covered bridge",
-        "zh": "\u7ea2\u6728\u5eca\u6865"
+        "zh": "红木廊桥"
       },
       "description": {
         "en": "Autumn maples, red bridge, and creek",
-        "zh": "\u79cb\u65e5\u7ea2\u67ab\u3001\u7ea2\u6728\u5eca\u6865\u4e0e\u6eaa\u6d41"
-      }
+        "zh": "秋日红枫、红木廊桥与溪流"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_vermont.webp"
     },
     {
       "id": "study",
@@ -270,12 +280,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Attic bookshop",
-        "zh": "\u79cb\u96e8\u9601\u697c\u4e66\u623f"
+        "zh": "秋雨阁楼书房"
       },
       "description": {
         "en": "Rainy dormer window, lamp, and warm cider",
-        "zh": "\u96e8\u7a97\u3001\u7eff\u7f69\u53f0\u706f\u4e0e\u70ed\u82f9\u679c\u9152"
-      }
+        "zh": "雨窗、绿罩台灯与热苹果酒"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_study.webp"
     },
     {
       "id": "arashiyama",
@@ -295,12 +306,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Crimson temple",
-        "zh": "\u7ea2\u53f6\u53e4\u5bfa\u5c0f\u5f84"
+        "zh": "红叶古寺小径"
       },
       "description": {
         "en": "Maple path, stone lanterns, and water basin",
-        "zh": "\u67ab\u53f6\u77f3\u9636\u3001\u77f3\u706f\u7b3c\u4e0e\u7af9\u7b52\u6c34\u94b5"
-      }
+        "zh": "枫叶石阶、石灯笼与竹筒水钵"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_arashiyama.webp"
     },
     {
       "id": "harvest",
@@ -320,12 +332,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Harvest lake",
-        "zh": "\u79cb\u6708\u96fe\u6e56"
+        "zh": "秋月雾湖"
       },
       "description": {
         "en": "Golden moon, misty pier, and sky lanterns",
-        "zh": "\u91d1\u8272\u6ee1\u6708\u3001\u96fe\u6c14\u6808\u6865\u4e0e\u5929\u706f"
-      }
+        "zh": "金色满月、雾气栈桥与天灯"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_harvest.webp"
     },
     {
       "id": "desert_dunes",
@@ -348,40 +361,41 @@
         "en": "Sahara Dunes",
         "en-gb": "Sahara Dunes",
         "fr": "Dunes du Sahara",
-        "de": "Sahara-D\u00fcnen",
-        "es": "Dunas del S\u00e1hara",
+        "de": "Sahara-Dünen",
+        "es": "Dunas del Sáhara",
         "pt": "Dunas do Saara",
         "pt-br": "Dunas do Saara",
         "it": "Dune del Sahara",
         "nl": "Sahara-duinen",
         "pl": "Wydmy Sahary",
-        "ru": "\u0414\u044e\u043d\u044b \u0421\u0430\u0445\u0430\u0440\u044b",
-        "tr": "Sahra Kumullar\u0131",
-        "ar": "\u0643\u062b\u0628\u0627\u0646 \u0627\u0644\u0635\u062d\u0631\u0627\u0621",
-        "ja": "\u30b5\u30cf\u30e9\u7802\u4e18",
-        "ko": "\uc0ac\ud558\ub77c \uc0ac\uad6c",
-        "zh": "\u6492\u54c8\u62c9\u6c99\u4e18",
-        "zh-hant": "\u6492\u54c8\u62c9\u6c99\u4e18"
+        "ru": "Дюны Сахары",
+        "tr": "Sahra Kumulları",
+        "ar": "كثبان الصحراء",
+        "ja": "サハラ砂丘",
+        "ko": "사하라 사구",
+        "zh": "撒哈拉沙丘",
+        "zh-hant": "撒哈拉沙丘"
       },
       "description": {
         "en": "Golden desert dunes with wind-swept sand flow and desert wind soundscape",
         "en-gb": "Golden desert dunes with wind-swept sand flow and desert wind soundscape",
-        "fr": "Dunes dor\u00e9es balay\u00e9es par le sable et souffle du vent du d\u00e9sert",
-        "de": "Goldene Sandd\u00fcnen mit windgetriebenem Sandfluss und W\u00fcstenwindkl\u00e4ngen",
+        "fr": "Dunes dorées balayées par le sable et souffle du vent du désert",
+        "de": "Goldene Sanddünen mit windgetriebenem Sandfluss und Wüstenwindklängen",
         "es": "Dunas doradas con flujo de arena al viento y sonido del desierto",
         "pt": "Dunas douradas com fluxo de areia ao vento e som do deserto",
         "pt-br": "Dunas douradas com fluxo de areia ao vento e som do deserto",
         "it": "Dune dorate con sabbia portata dal vento e suoni del deserto",
         "nl": "Gouden zandduinen met stuifzand en woestijnwind",
-        "pl": "Z\u0142ote wydmy z nawiewanym piaskiem i szumem pustynnego wiatru",
-        "ru": "\u0417\u043e\u043b\u043e\u0442\u044b\u0435 \u0431\u0430\u0440\u0445\u0430\u043d\u044b \u0441 \u043f\u0435\u0440\u0435\u0442\u0435\u043a\u0430\u044e\u0449\u0438\u043c \u043f\u0435\u0441\u043a\u043e\u043c \u0438 \u0437\u0432\u0443\u043a\u043e\u043c \u043f\u0443\u0441\u0442\u044b\u043d\u043d\u043e\u0433\u043e \u0432\u0435\u0442\u0440\u0430",
-        "tr": "R\u00fczg\u00e2rla savrulan kum ak\u0131\u015f\u0131 ve \u00e7\u00f6l r\u00fczg\u00e2r\u0131 sesleriyle alt\u0131n kumullar",
-        "ar": "\u0643\u062b\u0628\u0627\u0646 \u0630\u0647\u0628\u064a\u0629 \u0645\u0639 \u062a\u062f\u0641\u0642 \u0627\u0644\u0631\u0645\u0627\u0644 \u0628\u0641\u0639\u0644 \u0627\u0644\u0631\u064a\u0627\u062d \u0648\u0623\u0635\u0648\u0627\u062a \u0631\u064a\u0627\u062d \u0627\u0644\u0635\u062d\u0631\u0627\u0621",
-        "ja": "\u98a8\u306b\u821e\u3046\u7802\u306e\u6d41\u308c\u3068\u7802\u6f20\u306e\u98a8\u304c\u97ff\u304f\u9ec4\u91d1\u306e\u7802\u4e18",
-        "ko": "\ubc14\ub78c\uc5d0 \ud750\ub974\ub294 \ubaa8\ub798\uacb0\uacfc \uc0ac\ub9c9 \ubc14\ub78c \uc18c\ub9ac\uac00 \uc5b4\uc6b0\ub7ec\uc9c4 \ud669\uae08 \uc0ac\uad6c",
-        "zh": "\u968f\u98ce\u6d41\u52a8\u7684\u91d1\u8272\u6c99\u4e18\u4e0e\u5927\u6f20\u98ce\u6c99\u58f0\u666f",
-        "zh-hant": "\u96a8\u98a8\u6d41\u52d5\u7684\u91d1\u8272\u6c99\u4e18\u8207\u5927\u6f20\u98a8\u6c99\u8072\u666f"
-      }
+        "pl": "Złote wydmy z nawiewanym piaskiem i szumem pustynnego wiatru",
+        "ru": "Золотые барханы с перетекающим песком и звуком пустынного ветра",
+        "tr": "Rüzgârla savrulan kum akışı ve çöl rüzgârı sesleriyle altın kumullar",
+        "ar": "كثبان ذهبية مع تدفق الرمال بفعل الرياح وأصوات رياح الصحراء",
+        "ja": "風に舞う砂の流れと砂漠の風が響く黄金の砂丘",
+        "ko": "바람에 흐르는 모래결과 사막 바람 소리가 어우러진 황금 사구",
+        "zh": "随风流动的金色沙丘与大漠风沙声景",
+        "zh-hant": "隨風流動的金色沙丘與大漠風沙聲景"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_desert_dunes.webp"
     },
     {
       "id": "victoria_harbour",
@@ -406,38 +420,39 @@
         "fr": "Port Victoria 24h",
         "de": "Victoria Harbour 24 Std.",
         "es": "Puerto Victoria 24h",
-        "pt": "Porto Vit\u00f3ria 24h",
-        "pt-br": "Porto Vit\u00f3ria 24h",
+        "pt": "Porto Vitória 24h",
+        "pt-br": "Porto Vitória 24h",
         "it": "Victoria Harbour 24h",
         "nl": "Victoria Harbour 24u",
         "pl": "Port Wiktorii 24h",
-        "ru": "\u0411\u0443\u0445\u0442\u0430 \u0412\u0438\u043a\u0442\u043e\u0440\u0438\u044f 24\u0447",
-        "tr": "Victoria Liman\u0131 24S",
-        "ar": "\u0645\u064a\u0646\u0627\u0621 \u0641\u064a\u0643\u062a\u0648\u0631\u064a\u0627 24 \u0633\u0627\u0639\u0629",
-        "ja": "\u30d3\u30af\u30c8\u30ea\u30a2\u30fb\u30cf\u30fc\u30d0\u30fc 24\u6642\u9593",
-        "ko": "\ube45\ud1a0\ub9ac\uc544 \ud558\ubc84 24\uc2dc\uac04",
-        "zh": "\u7ef4\u591a\u5229\u4e9a\u6e2f 24 \u5c0f\u65f6",
-        "zh-hant": "\u7dad\u591a\u5229\u4e9e\u6e2f 24 \u5c0f\u6642"
+        "ru": "Бухта Виктория 24ч",
+        "tr": "Victoria Limanı 24S",
+        "ar": "ميناء فيكتوريا 24 ساعة",
+        "ja": "ビクトリア・ハーバー 24時間",
+        "ko": "빅토리아 하버 24시간",
+        "zh": "维多利亚港 24 小时",
+        "zh-hant": "維多利亞港 24 小時"
       },
       "description": {
         "en": "Live 24-hour Hong Kong skyline, Star Ferries, red-sail junks, and harbour light show",
         "en-gb": "Live 24-hour Hong Kong skyline, Star Ferries, red-sail junks, and harbour light show",
-        "fr": "Panorama de Hong Kong en temps r\u00e9el sur 24h avec Star Ferries, jonques et reflets",
-        "de": "24-Stunden-Skyline von Hongkong mit Star-F\u00e4hren, Dschunken und Lichtershow",
+        "fr": "Panorama de Hong Kong en temps réel sur 24h avec Star Ferries, jonques et reflets",
+        "de": "24-Stunden-Skyline von Hongkong mit Star-Fähren, Dschunken und Lichtershow",
         "es": "Horizonte de Hong Kong 24h con ferris, juncos de vela roja y reflejos",
         "pt": "Horizonte de Hong Kong 24h com balsas, juncos vermelhos e luzes no porto",
         "pt-br": "Horizonte de Hong Kong 24h com balsas, juncos vermelhos e luzes no porto",
         "it": "Skyline di Hong Kong 24 ore su 24 con traghetti, giunche e giochi di luce",
         "nl": "24-uurs skyline van Hongkong met veerboten, jonken en havenlichten",
-        "pl": "Ca\u0142odobowa panorama Hongkongu z promami, d\u017conkami i iluminacj\u0105 portu",
-        "ru": "\u041a\u0440\u0443\u0433\u043b\u043e\u0441\u0443\u0442\u043e\u0447\u043d\u044b\u0439 \u0413\u043e\u043d\u043a\u043e\u043d\u0433: \u043f\u0430\u0440\u043e\u043c\u044b, \u0434\u0436\u043e\u043d\u043a\u0438 \u0441 \u0430\u043b\u044b\u043c\u0438 \u043f\u0430\u0440\u0443\u0441\u0430\u043c\u0438 \u0438 \u043e\u0433\u043d\u0438 \u0431\u0443\u0445\u0442\u044b",
-        "tr": "24 saat ya\u015fayan Hong Kong sil\u00fceti, vapurlar, yelkenli tekneler ve \u0131\u015f\u0131k g\u00f6sterisi",
-        "ar": "\u0623\u0641\u0642 \u0647\u0648\u0646\u063a \u0643\u0648\u0646\u063a \u0627\u0644\u062d\u064a \u0639\u0644\u0649 \u0645\u062f\u0627\u0631 24 \u0633\u0627\u0639\u0629 \u0645\u0639 \u0627\u0644\u0639\u0628\u0627\u0631\u0627\u062a \u0648\u0639\u0631\u0648\u0636 \u0627\u0644\u0623\u0636\u0648\u0627\u0621",
-        "ja": "24\u6642\u9593\u5909\u5316\u3059\u308b\u9999\u6e2f\u306e\u7a7a\u3068\u30b9\u30bf\u30fc\u30d5\u30a7\u30ea\u30fc\u3001\u8d64\u3044\u5e06\u306e\u30b8\u30e3\u30f3\u30af\u8239",
-        "ko": "24\uc2dc\uac04 \uc0b4\uc544 \uc228 \uc26c\ub294 \ud64d\ucf69 \uc2a4\uce74\uc774\ub77c\uc778\uacfc \uc2a4\ud0c0 \ud398\ub9ac, \ubd89\uc740 \ub3db \uc815\ud06c\uc120",
-        "zh": "\u968f\u65f6\u95f4\u6d41\u8f6c\u7684\u7ef4\u591a\u5229\u4e9a\u6e2f\u663c\u591c\u5929\u9645\u7ebf\u3001\u5929\u661f\u5c0f\u8f6e\u4e0e\u7ea2\u5e06\u8239",
-        "zh-hant": "\u96a8\u6642\u9593\u6d41\u8f49\u7684\u7dad\u591a\u5229\u4e9e\u6e2f\u665d\u591c\u5929\u969b\u7dda\u3001\u5929\u661f\u5c0f\u8f2a\u8207\u7d05\u5e06\u8239"
-      }
+        "pl": "Całodobowa panorama Hongkongu z promami, dżonkami i iluminacją portu",
+        "ru": "Круглосуточный Гонконг: паромы, джонки с алыми парусами и огни бухты",
+        "tr": "24 saat yaşayan Hong Kong silüeti, vapurlar, yelkenli tekneler ve ışık gösterisi",
+        "ar": "أفق هونغ كونغ الحي على مدار 24 ساعة مع العبارات وعروض الأضواء",
+        "ja": "24時間変化する香港の空とスターフェリー、赤い帆のジャンク船",
+        "ko": "24시간 살아 숨 쉬는 홍콩 스카이라인과 스타 페리, 붉은 돛 정크선",
+        "zh": "随时间流转的维多利亚港昼夜天际线、天星小轮与红帆船",
+        "zh-hant": "隨時間流轉的維多利亞港晝夜天際線、天星小輪與紅帆船"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_victoria_harbour.webp"
     },
     {
       "id": "amazon_rainforest",
@@ -459,41 +474,42 @@
       "title": {
         "en": "Amazon Rainforest",
         "en-gb": "Amazon Rainforest",
-        "fr": "For\u00eat amazonienne",
+        "fr": "Forêt amazonienne",
         "de": "Amazonas-Regenwald",
-        "es": "Selva amaz\u00f3nica",
-        "pt": "Floresta Amaz\u00f4nica",
-        "pt-br": "Floresta Amaz\u00f4nica",
+        "es": "Selva amazónica",
+        "pt": "Floresta Amazônica",
+        "pt-br": "Floresta Amazônica",
         "it": "Foresta amazzonica",
         "nl": "Amazonewoud",
-        "pl": "Las amazo\u0144ski",
-        "ru": "\u041b\u0435\u0441\u0430 \u0410\u043c\u0430\u0437\u043e\u043d\u0438\u0438",
-        "tr": "Amazon Ya\u011fmur Orman\u0131",
-        "ar": "\u063a\u0627\u0628\u0627\u062a \u0627\u0644\u0623\u0645\u0627\u0632\u0648\u0646",
-        "ja": "\u30a2\u30de\u30be\u30f3\u71b1\u5e2f\u96e8\u6797",
-        "ko": "\uc544\ub9c8\uc874 \uc5f4\ub300\uc6b0\ub9bc",
-        "zh": "\u4e9a\u9a6c\u5b59\u96e8\u6797",
-        "zh-hant": "\u4e9e\u99ac\u905c\u96e8\u6797"
+        "pl": "Las amazoński",
+        "ru": "Леса Амазонии",
+        "tr": "Amazon Yağmur Ormanı",
+        "ar": "غابات الأمازون",
+        "ja": "アマゾン熱帯雨林",
+        "ko": "아마존 열대우림",
+        "zh": "亚马孙雨林",
+        "zh-hant": "亞馬遜雨林"
       },
       "description": {
         "en": "Winding Amazon river, kapok canopy, giant water lilies, macaws, toucans, and river dolphins",
         "en-gb": "Winding Amazon river, kapok canopy, giant water lilies, macaws, toucans, and river dolphins",
-        "fr": "Rivi\u00e8re sinueuse d'Amazonie, fromagers, n\u00e9nuphars g\u00e9ants, aras, toucans et dauphins roses",
-        "de": "Gewundener Amazonas-Fluss, Kapokb\u00e4ume, Riesenseerosen, Aras, Tukane und Flussdelfine",
-        "es": "R\u00edo amaz\u00f3nico, ceibas, nen\u00fafares gigantes, guacamayos, tucanes y delfines rosados",
-        "pt": "Rio amaz\u00f4nico, suma\u00famas, vit\u00f3rias-r\u00e9gias, araras, tucanos e botos-cor-de-rosa",
-        "pt-br": "Rio amaz\u00f4nico, suma\u00famas, vit\u00f3rias-r\u00e9gias, araras, tucanos e botos-cor-de-rosa",
+        "fr": "Rivière sinueuse d'Amazonie, fromagers, nénuphars géants, aras, toucans et dauphins roses",
+        "de": "Gewundener Amazonas-Fluss, Kapokbäume, Riesenseerosen, Aras, Tukane und Flussdelfine",
+        "es": "Río amazónico, ceibas, nenúfares gigantes, guacamayos, tucanes y delfines rosados",
+        "pt": "Rio amazônico, sumaúmas, vitórias-régias, araras, tucanos e botos-cor-de-rosa",
+        "pt-br": "Rio amazônico, sumaúmas, vitórias-régias, araras, tucanos e botos-cor-de-rosa",
         "it": "Fiume Amazzonia, alberi di kapok, ninfee giganti, ara, tucani e delfini rosa",
         "nl": "Kronkelende Amazonerivier, kapokbomen, reuzenwaterlelies, ara's, toekans en rivierdolfijnen",
-        "pl": "Kr\u0119ta rzeka Amazonki, kapoki, wiktorie kr\u00f3lewskie, ary, tukany i delfiny rzeczne",
-        "ru": "\u0418\u0437\u0432\u0438\u043b\u0438\u0441\u0442\u0430\u044f \u0410\u043c\u0430\u0437\u043e\u043d\u043a\u0430, \u0433\u0438\u0433\u0430\u043d\u0442\u0441\u043a\u0438\u0435 \u043a\u0443\u0432\u0448\u0438\u043d\u043a\u0438, \u0430\u0440\u0430, \u0442\u0443\u043a\u0430\u043d\u044b \u0438 \u0440\u043e\u0437\u043e\u0432\u044b\u0435 \u0440\u0435\u0447\u043d\u044b\u0435 \u0434\u0435\u043b\u044c\u0444\u0438\u043d\u044b",
-        "tr": "K\u0131vr\u0131ml\u0131 Amazon nehri, dev nil\u00fcferler, makav papa\u011fanlar\u0131, tukanlar ve nehir yunuslar\u0131",
-        "ar": "\u0646\u0647\u0631 \u0627\u0644\u0623\u0645\u0627\u0632\u0648\u0646 \u0627\u0644\u0645\u062a\u0639\u0631\u062c \u0648\u0632\u0646\u0627\u0628\u0642 \u0627\u0644\u0645\u0627\u0621 \u0627\u0644\u0639\u0645\u0644\u0627\u0642\u0629 \u0648\u0627\u0644\u0628\u0628\u063a\u0627\u0648\u0627\u062a \u0648\u0627\u0644\u0637\u0648\u0642\u0627\u0646 \u0648\u062f\u0644\u0627\u0641\u064a\u0646 \u0627\u0644\u0646\u0647\u0631",
-        "ja": "\u86c7\u884c\u3059\u308b\u30a2\u30de\u30be\u30f3\u5ddd\u3068\u5de8\u6728\u3001\u30aa\u30aa\u30aa\u30cb\u30d0\u30b9\u3001\u30b3\u30f3\u30b4\u30a6\u30a4\u30f3\u30b3\u3084\u30ab\u30ef\u30a4\u30eb\u30ab",
-        "ko": "\uad7d\uc774\uce58\ub294 \uc544\ub9c8\uc874 \uac15\uacfc \uac70\ub300\ud55c \uc218\ub828, \ub9c8\ucf54\uc575\ubb34, \ud22c\uce78, \ubd84\ud64d\ub3cc\uace0\ub798",
-        "zh": "\u873f\u8712\u7684\u4e9a\u9a6c\u5b59\u652f\u6d41\u3001\u5de8\u6811\u4e0e\u738b\u83b2\uff0c\u4f34\u968f\u91d1\u521a\u9e66\u9e49\u3001\u5de8\u5634\u9e1f\u4e0e\u7c89\u7ea2\u6cb3\u8c5a",
-        "zh-hant": "\u873f\u8712\u7684\u4e9e\u99ac\u905c\u652f\u6d41\u3001\u5de8\u6a39\u8207\u738b\u84ee\uff0c\u4f34\u96a8\u91d1\u525b\u9e1a\u9d61\u3001\u5de8\u5634\u9ce5\u8207\u7c89\u7d05\u6cb3\u8c5a"
-      }
+        "pl": "Kręta rzeka Amazonki, kapoki, wiktorie królewskie, ary, tukany i delfiny rzeczne",
+        "ru": "Извилистая Амазонка, гигантские кувшинки, ара, туканы и розовые речные дельфины",
+        "tr": "Kıvrımlı Amazon nehri, dev nilüferler, makav papağanları, tukanlar ve nehir yunusları",
+        "ar": "نهر الأمازون المتعرج وزنابق الماء العملاقة والببغاوات والطوقان ودلافين النهر",
+        "ja": "蛇行するアマゾン川と巨木、オオオニバス、コンゴウインコやカワイルカ",
+        "ko": "굽이치는 아마존 강과 거대한 수련, 마코앵무, 투칸, 분홍돌고래",
+        "zh": "蜿蜒的亚马孙支流、巨树与王莲，伴随金刚鹦鹉、巨嘴鸟与粉红河豚",
+        "zh-hant": "蜿蜒的亞馬遜支流、巨樹與王蓮，伴隨金剛鸚鵡、巨嘴鳥與粉紅河豚"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_amazon_rainforest.webp"
     },
     {
       "id": "town",
@@ -513,14 +529,15 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Town square",
-        "zh": "\u5723\u8bde\u5c0f\u9547\u5e7f\u573a",
-        "zh-hant": "\u8056\u8a95\u5c0f\u93ae\u5ee3\u5834"
+        "zh": "圣诞小镇广场",
+        "zh-hant": "聖誕小鎮廣場"
       },
       "description": {
         "en": "Strolling villagers, glowing market stalls, festive garlands, and snowfall",
-        "zh": "\u6f2b\u6b65\u7684\u884c\u4eba\u3001\u6e29\u6696\u5e02\u96c6\u706f\u706b\u3001\u6447\u66f3\u82b1\u73af\u4e0e\u5723\u8bde\u98de\u96ea",
-        "zh-hant": "\u6f2b\u6b65\u7684\u884c\u4eba\u3001\u6eab\u6696\u5e02\u96c6\u71c8\u706b\u3001\u6416\u66f3\u82b1\u74b0\u8207\u8056\u8a95\u98db\u96ea"
-      }
+        "zh": "漫步的行人、温暖市集灯火、摇曳花环与圣诞飞雪",
+        "zh-hant": "漫步的行人、溫暖市集燈火、搖曳花環與聖誕飛雪"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_town.webp"
     },
     {
       "id": "cabin",
@@ -540,12 +557,13 @@
       "pageOwnsAudio": false,
       "title": {
         "en": "Cabin",
-        "zh": "\u5c0f\u5c4b"
+        "zh": "小屋"
       },
       "description": {
         "en": "Inspired by a snowbound cabin in the mountains",
-        "zh": "\u7075\u611f\u6765\u81ea\u5c71\u4e2d\u88ab\u96ea\u8986\u76d6\u7684\u5c0f\u5c4b"
-      }
+        "zh": "灵感来自山中被雪覆盖的小屋"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cabin.webp"
     },
     {
       "id": "fireside",
@@ -565,12 +583,13 @@
       "pageOwnsAudio": false,
       "title": {
         "en": "Fireside",
-        "zh": "\u58c1\u7089"
+        "zh": "壁炉"
       },
       "description": {
         "en": "Inspired by a cottage hearth, with snow beyond the window",
-        "zh": "\u7075\u611f\u6765\u81ea\u5c0f\u5c4b\u58c1\u7089\uff0c\u96ea\u53ea\u843d\u5728\u7a97\u5916"
-      }
+        "zh": "灵感来自小屋壁炉，雪只落在窗外"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_fireside.webp"
     },
     {
       "id": "newyear",
@@ -589,13 +608,14 @@
       "supportsRain": false,
       "pageOwnsAudio": true,
       "title": {
-        "en": "New Year's Eve 2026\u21922027",
-        "zh": "\u8de8\u5e74\u4e4b\u591c 2026\u21922027"
+        "en": "New Year's Eve 2026→2027",
+        "zh": "跨年之夜 2026→2027"
       },
       "description": {
         "en": "Midnight rooftop stage, 3D drone show, balloons & live countdown",
-        "zh": "\u5348\u591c\u5c4b\u9876\u821e\u53f0\u30013D\u65e0\u4eba\u673a\u5149\u5f71\u79c0\u3001\u6c14\u7403\u4e0e\u5b9e\u65f6\u5012\u8ba1\u65f6"
-      }
+        "zh": "午夜屋顶舞台、3D无人机光影秀、气球与实时倒计时"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_newyear.webp"
     },
     {
       "id": "conservatory",
@@ -615,12 +635,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Conservatory",
-        "zh": "\u6e29\u5ba4"
+        "zh": "温室"
       },
       "description": {
         "en": "Inspired by a glass conservatory and a rainy garden",
-        "zh": "\u7075\u611f\u6765\u81ea\u73bb\u7483\u6e29\u5ba4\u548c\u96e8\u4e2d\u7684\u82b1\u56ed"
-      }
+        "zh": "灵感来自玻璃温室和雨中的花园"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_conservatory.webp"
     },
     {
       "id": "wisteria",
@@ -640,12 +661,13 @@
       "pageOwnsAudio": true,
       "title": {
         "en": "Wisteria pond",
-        "zh": "\u7d2b\u85e4\u6c60"
+        "zh": "紫藤池"
       },
       "description": {
         "en": "Inspired by a wisteria pond at blue hour",
-        "zh": "\u7075\u611f\u6765\u81ea\u84dd\u8c03\u65f6\u5206\u7684\u7d2b\u85e4\u6c60"
-      }
+        "zh": "灵感来自蓝调时分的紫藤池"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_wisteria.webp"
     },
     {
       "id": "savanna",
@@ -670,36 +692,37 @@
         "it": "Savana",
         "nl": "Savanne",
         "pl": "Sawanna",
-        "ru": "\u0421\u0430\u0432\u0430\u043d\u043d\u0430",
+        "ru": "Саванна",
         "tr": "Savan",
-        "ar": "\u0627\u0644\u0633\u0627\u0641\u0627\u0646\u0627",
-        "ja": "\u30b5\u30d0\u30f3\u30ca",
-        "ko": "\uc0ac\ubc14\ub098",
-        "zh": "\u975e\u6d32\u8349\u539f",
-        "zh-hant": "\u975e\u6d32\u8349\u539f"
+        "ar": "السافانا",
+        "ja": "サバンナ",
+        "ko": "사바나",
+        "zh": "非洲草原",
+        "zh-hant": "非洲草原"
       },
       "description": {
         "en": "Golden Tarangire plain with baobabs, resting lions, crossing zebras, and amber afternoon light",
         "en-gb": "Golden Tarangire plain with baobabs, resting lions, crossing zebras, and amber afternoon light",
-        "fr": "Plaine dor\u00e9e de Tarangire aux baobabs, lions au repos, z\u00e8bres en marche et lumi\u00e8re ambr\u00e9e",
-        "de": "Goldene Tarangire-Ebene mit Baobabs, ruhenden L\u00f6wen, ziehenden Zebras und bernsteinfarbenem Nachmittagslicht",
-        "es": "Llanura dorada de Tarangire con baobabs, leones en reposo, cebras cruzando y luz \u00e1mbar de la tarde",
-        "pt": "Plan\u00edcie dourada de Tarangire com baob\u00e1s, le\u00f5es descansando, zebras cruzando e luz \u00e2mbar da tarde",
-        "pt-br": "Plan\u00edcie dourada de Tarangire com baob\u00e1s, le\u00f5es descansando, zebras cruzando e luz \u00e2mbar da tarde",
+        "fr": "Plaine dorée de Tarangire aux baobabs, lions au repos, zèbres en marche et lumière ambrée",
+        "de": "Goldene Tarangire-Ebene mit Baobabs, ruhenden Löwen, ziehenden Zebras und bernsteinfarbenem Nachmittagslicht",
+        "es": "Llanura dorada de Tarangire con baobabs, leones en reposo, cebras cruzando y luz ámbar de la tarde",
+        "pt": "Planície dourada de Tarangire com baobás, leões descansando, zebras cruzando e luz âmbar da tarde",
+        "pt-br": "Planície dourada de Tarangire com baobás, leões descansando, zebras cruzando e luz âmbar da tarde",
         "it": "Pianura dorata del Tarangire con baobab, leoni a riposo, zebre in cammino e luce ambrata del pomeriggio",
         "nl": "Gouden Tarangire-vlakte met baobabs, rustende leeuwen, trekkende zebra's en amberkleurig middaglicht",
-        "pl": "Z\u0142ota r\u00f3wnina Tarangire z baobabami, odpoczywaj\u0105cymi lwami, w\u0119druj\u0105cymi zebrami i bursztynowym \u015bwiat\u0142em popo\u0142udnia",
-        "ru": "\u0417\u043e\u043b\u043e\u0442\u0430\u044f \u0440\u0430\u0432\u043d\u0438\u043d\u0430 \u0422\u0430\u0440\u0430\u043d\u0433\u0438\u0440\u0435 \u0441 \u0431\u0430\u043e\u0431\u0430\u0431\u0430\u043c\u0438, \u043e\u0442\u0434\u044b\u0445\u0430\u044e\u0449\u0438\u043c\u0438 \u043b\u044c\u0432\u0430\u043c\u0438, \u0438\u0434\u0443\u0449\u0438\u043c\u0438 \u0437\u0435\u0431\u0440\u0430\u043c\u0438 \u0438 \u044f\u043d\u0442\u0430\u0440\u043d\u044b\u043c \u0441\u0432\u0435\u0442\u043e\u043c \u0437\u0430\u043a\u0430\u0442\u0430",
-        "tr": "Baobablar, dinlenen aslanlar, ovay\u0131 ge\u00e7en zebralar ve kehribar ikindi \u0131\u015f\u0131\u011f\u0131yla alt\u0131n Tarangire d\u00fczl\u00fc\u011f\u00fc",
-        "ar": "\u0633\u0647\u0644 \u062a\u0627\u0631\u0627\u0646\u063a\u064a\u0631\u064a \u0627\u0644\u0630\u0647\u0628\u064a \u0645\u0639 \u0623\u0634\u062c\u0627\u0631 \u0627\u0644\u0628\u0627\u0648\u0628\u0627\u0628 \u0648\u0627\u0644\u0623\u0633\u0648\u062f \u0627\u0644\u0645\u0633\u062a\u0631\u064a\u062d\u0629 \u0648\u062d\u0645\u0631 \u0627\u0644\u0632\u0631\u062f \u0627\u0644\u0639\u0627\u0628\u0631\u0629 \u0648\u0636\u0648\u0621 \u0627\u0644\u0623\u0635\u064a\u0644 \u0627\u0644\u0643\u0647\u0631\u0645\u0627\u0646\u064a",
-        "ja": "\u30d0\u30aa\u30d0\u30d6\u3068\u61a9\u3046\u30e9\u30a4\u30aa\u30f3\u3001\u8349\u539f\u3092\u6e21\u308b\u30b7\u30de\u30a6\u30de\u304c\u7425\u73c0\u8272\u306e\u5348\u5f8c\u306b\u6620\u3048\u308b\u30bf\u30e9\u30f3\u30ae\u30fc\u30ec\u306e\u30b5\u30d0\u30f3\u30ca",
-        "ko": "\ubc14\uc624\ubc25\ub098\ubb34\uc640 \uc26c\uace0 \uc788\ub294 \uc0ac\uc790, \ucd08\uc6d0\uc744 \uac74\ub108\ub294 \uc5bc\ub8e9\ub9d0\uc774 \ud638\ubc15\ube5b \uc624\ud6c4\uc5d0 \uc5b4\uc6b0\ub7ec\uc9c4 \ud0c0\ub791\uae30\ub808 \uc0ac\ubc14\ub098",
-        "zh": "\u91d1\u9ec4\u8272\u7684\u5854\u5170\u5409\u96f7\u8349\u539f\uff0c\u7334\u9762\u5305\u6811\u3001\u61a9\u606f\u7684\u72ee\u7fa4\u3001\u7a7f\u884c\u6591\u9a6c\u4e0e\u7425\u73c0\u8272\u5348\u540e\u4f59\u6656",
-        "zh-hant": "\u91d1\u9ec3\u8272\u7684\u5854\u862d\u5409\u96f7\u8349\u539f\uff0c\u7334\u9eb5\u5305\u6a39\u3001\u61a9\u606f\u7684\u7345\u7fa4\u3001\u7a7f\u884c\u6591\u99ac\u8207\u7425\u73c0\u8272\u5348\u5f8c\u9918\u6689"
+        "pl": "Złota równina Tarangire z baobabami, odpoczywającymi lwami, wędrującymi zebrami i bursztynowym światłem popołudnia",
+        "ru": "Золотая равнина Тарангире с баобабами, отдыхающими львами, идущими зебрами и янтарным светом заката",
+        "tr": "Baobablar, dinlenen aslanlar, ovayı geçen zebralar ve kehribar ikindi ışığıyla altın Tarangire düzlüğü",
+        "ar": "سهل تارانغيري الذهبي مع أشجار الباوباب والأسود المستريحة وحمر الزرد العابرة وضوء الأصيل الكهرماني",
+        "ja": "バオバブと憩うライオン、草原を渡るシマウマが琥珀色の午後に映えるタランギーレのサバンナ",
+        "ko": "바오밥나무와 쉬고 있는 사자, 초원을 건너는 얼룩말이 호박빛 오후에 어우러진 타랑기레 사바나",
+        "zh": "金黄色的塔兰吉雷草原，猴面包树、憩息的狮群、穿行斑马与琥珀色午后余晖",
+        "zh-hant": "金黃色的塔蘭吉雷草原，猴麵包樹、憩息的獅群、穿行斑馬與琥珀色午後餘暉"
       },
       "sizeBytes": 2722424,
       "sha256": "79e568200ac13dff06ebd996d7ab687047c3fee00aba43d90a3ea58608737532",
-      "updatedUtc": "2026-12-14T00:19:03Z"
+      "updatedUtc": "2026-12-14T00:19:03Z",
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_savanna.webp"
     },
     {
       "id": "zhangjiajie",
@@ -724,36 +747,37 @@
         "it": "Zhangjiajie",
         "nl": "Zhangjiajie",
         "pl": "Zhangjiajie",
-        "ru": "\u0427\u0436\u0430\u043d\u0446\u0437\u044f\u0446\u0437\u0435",
+        "ru": "Чжанцзяцзе",
         "tr": "Zhangjiajie",
-        "ar": "\u062a\u0634\u0627\u0646\u063a\u062c\u064a\u0627\u062c\u064a\u0647",
-        "ja": "\u5f35\u5bb6\u754c",
-        "ko": "\uc7a5\uac00\uacc4",
-        "zh": "\u5f20\u5bb6\u754c",
-        "zh-hant": "\u5f35\u5bb6\u754c"
+        "ar": "تشانغجياجيه",
+        "ja": "張家界",
+        "ko": "장가계",
+        "zh": "张家界",
+        "zh-hant": "張家界"
       },
       "description": {
         "en": "Sandstone pillars rising from morning mist with waterfall, cliff pines, macaques, and a gliding hawk",
         "en-gb": "Sandstone pillars rising from morning mist with waterfall, cliff pines, macaques, and a gliding hawk",
-        "fr": "Piliers de gr\u00e8s dans la brume matinale, cascade, pins de falaise, macaques et buse en vol plan\u00e9",
+        "fr": "Piliers de grès dans la brume matinale, cascade, pins de falaise, macaques et buse en vol plané",
         "de": "Sandsteinpfeiler im Morgennebel mit Wasserfall, Klippenkiefern, Makaken und gleitendem Falken",
-        "es": "Pilares de arenisca entre la niebla matinal con cascada, pinos de acantilado, macacos y halc\u00f3n planeando",
-        "pt": "Pilares de arenito na n\u00e9voa da manh\u00e3 com cascata, pinheiros no penhasco, macacos e falc\u00e3o planando",
-        "pt-br": "Pilares de arenito na n\u00e9voa da manh\u00e3 com cascata, pinheiros no penhasco, macacos e falc\u00e3o planando",
+        "es": "Pilares de arenisca entre la niebla matinal con cascada, pinos de acantilado, macacos y halcón planeando",
+        "pt": "Pilares de arenito na névoa da manhã com cascata, pinheiros no penhasco, macacos e falcão planando",
+        "pt-br": "Pilares de arenito na névoa da manhã com cascata, pinheiros no penhasco, macacos e falcão planando",
         "it": "Pilastri di arenaria nella nebbia del mattino con cascata, pini sulla rupe, macachi e falco in volo",
         "nl": "Zandsteenpilaren in de ochtendmist met waterval, klipdennen, makaken en een zwevende havik",
-        "pl": "Piaskowcowe filary w porannej mgle z wodospadem, sosnami na klifie, makakami i szybuj\u0105cym jastrz\u0119biem",
-        "ru": "\u041f\u0435\u0441\u0447\u0430\u043d\u0438\u043a\u043e\u0432\u044b\u0435 \u0441\u0442\u043e\u043b\u0431\u044b \u0432 \u0443\u0442\u0440\u0435\u043d\u043d\u0435\u043c \u0442\u0443\u043c\u0430\u043d\u0435 \u0441 \u0432\u043e\u0434\u043e\u043f\u0430\u0434\u043e\u043c, \u0441\u043a\u0430\u043b\u044c\u043d\u044b\u043c\u0438 \u0441\u043e\u0441\u043d\u0430\u043c\u0438, \u043c\u0430\u043a\u0430\u043a\u0430\u043c\u0438 \u0438 \u043f\u0430\u0440\u044f\u0449\u0438\u043c \u044f\u0441\u0442\u0440\u0435\u0431\u043e\u043c",
-        "tr": "Sabah sisinde kumta\u015f\u0131 s\u00fctunlar, \u015felale, u\u00e7urum \u00e7amlar\u0131, makaklar ve s\u00fcz\u00fclen \u015fahin",
-        "ar": "\u0623\u0639\u0645\u062f\u0629 \u0627\u0644\u062d\u062c\u0631 \u0627\u0644\u0631\u0645\u0644\u064a \u0641\u064a \u0636\u0628\u0627\u0628 \u0627\u0644\u0635\u0628\u0627\u062d \u0645\u0639 \u0634\u0644\u0627\u0644 \u0648\u0635\u0646\u0648\u0628\u0631 \u0627\u0644\u062c\u0631\u0641 \u0648\u0642\u0631\u0648\u062f \u0627\u0644\u0645\u0643\u0627\u0643 \u0648\u0635\u0642\u0631 \u0645\u062d\u0644\u0642",
-        "ja": "\u671d\u9727\u304b\u3089\u305d\u3073\u3048\u308b\u7802\u5ca9\u306e\u77f3\u67f1\u3068\u6edd\u3001\u5d16\u306e\u677e\u3001\u30b5\u30eb\u3001\u8c37\u3092\u821e\u3046\u9df9",
-        "ko": "\uc544\uce68 \uc548\uac1c \uc18d \uc0ac\uc554 \uae30\ub465\uacfc \ud3ed\ud3ec, \uc808\ubcbd \uc18c\ub098\ubb34, \uc6d0\uc22d\uc774, \ud65c\uacf5\ud558\ub294 \ub9e4",
-        "zh": "\u6668\u96fe\u4e91\u6d77\u4e2d\u7684\u77f3\u82f1\u7802\u5ca9\u77f3\u67f1\uff0c\u98de\u7011\u3001\u5d16\u677e\u3001\u7315\u7334\u4e0e\u76d8\u65cb\u5c71\u9e70",
-        "zh-hant": "\u6668\u9727\u96f2\u6d77\u4e2d\u7684\u77f3\u82f1\u7802\u5ca9\u77f3\u67f1\uff0c\u98db\u7011\u3001\u5d16\u677e\u3001\u737c\u7334\u8207\u76e4\u65cb\u5c71\u9df9"
+        "pl": "Piaskowcowe filary w porannej mgle z wodospadem, sosnami na klifie, makakami i szybującym jastrzębiem",
+        "ru": "Песчаниковые столбы в утреннем тумане с водопадом, скальными соснами, макаками и парящим ястребом",
+        "tr": "Sabah sisinde kumtaşı sütunlar, şelale, uçurum çamları, makaklar ve süzülen şahin",
+        "ar": "أعمدة الحجر الرملي في ضباب الصباح مع شلال وصنوبر الجرف وقرود المكاك وصقر محلق",
+        "ja": "朝霧からそびえる砂岩の石柱と滝、崖の松、サル、谷を舞う鷹",
+        "ko": "아침 안개 속 사암 기둥과 폭포, 절벽 소나무, 원숭이, 활공하는 매",
+        "zh": "晨雾云海中的石英砂岩石柱，飞瀑、崖松、猕猴与盘旋山鹰",
+        "zh-hant": "晨霧雲海中的石英砂岩石柱，飛瀑、崖松、獼猴與盤旋山鷹"
       },
       "sizeBytes": 1534483,
       "sha256": "66416463115ecef3503cf370a997a74a1687f4f7ca71746e5854169e5c692b7e",
-      "updatedUtc": "2026-12-14T07:56:26Z"
+      "updatedUtc": "2026-12-14T07:56:26Z",
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_zhangjiajie.webp"
     },
     {
       "id": "cappadocia",
@@ -773,41 +797,42 @@
         "fr": "Cappadoce",
         "de": "Kappadokien",
         "es": "Capadocia",
-        "pt": "Capad\u00f3cia",
-        "pt-br": "Capad\u00f3cia",
+        "pt": "Capadócia",
+        "pt-br": "Capadócia",
         "it": "Cappadocia",
-        "nl": "Cappadoci\u00eb",
+        "nl": "Cappadocië",
         "pl": "Kapadocja",
-        "ru": "\u041a\u0430\u043f\u043f\u0430\u0434\u043e\u043a\u0438\u044f",
+        "ru": "Каппадокия",
         "tr": "Kapadokya",
-        "ar": "\u0643\u0627\u0628\u0627\u062f\u0648\u0643\u064a\u0627",
-        "ja": "\u30ab\u30c3\u30d1\u30c9\u30ad\u30a2",
-        "ko": "\uce74\ud30c\ub3c4\ud0a4\uc544",
-        "zh": "\u5361\u5e15\u591a\u5947\u4e9a",
-        "zh-hant": "\u5361\u5e15\u591a\u5947\u4e9e"
+        "ar": "كابادوكيا",
+        "ja": "カッパドキア",
+        "ko": "카파도키아",
+        "zh": "卡帕多奇亚",
+        "zh-hant": "卡帕多奇亞"
       },
       "description": {
         "en": "Fairy chimneys in dawn first light with drifting hot-air balloons, burner glows, and circling pigeons",
         "en-gb": "Fairy chimneys in dawn first light with drifting hot-air balloons, burner glows, and circling pigeons",
-        "fr": "Chemin\u00e9es de f\u00e9es \u00e0 l'aube, montgolfi\u00e8res \u00e0 la d\u00e9rive, lueurs de br\u00fbleurs et pigeons en cercle",
-        "de": "Feenkamine im ersten Morgenlicht mit treibenden Hei\u00dfluftballons, Brennergl\u00fchen und kreisenden Tauben",
-        "es": "Chimeneas de hadas al alba con globos aerost\u00e1ticos, destellos de quemadores y palomas en vuelo",
-        "pt": "Chamin\u00e9s de fadas na primeira luz do dia com bal\u00f5es \u00e0 deriva, brilho dos queimadores e pombos",
-        "pt-br": "Chamin\u00e9s de fadas na primeira luz do dia com bal\u00f5es \u00e0 deriva, brilho dos queimadores e pombos",
+        "fr": "Cheminées de fées à l'aube, montgolfières à la dérive, lueurs de brûleurs et pigeons en cercle",
+        "de": "Feenkamine im ersten Morgenlicht mit treibenden Heißluftballons, Brennerglühen und kreisenden Tauben",
+        "es": "Chimeneas de hadas al alba con globos aerostáticos, destellos de quemadores y palomas en vuelo",
+        "pt": "Chaminés de fadas na primeira luz do dia com balões à deriva, brilho dos queimadores e pombos",
+        "pt-br": "Chaminés de fadas na primeira luz do dia com balões à deriva, brilho dos queimadores e pombos",
         "it": "Camini delle fate alle prime luci dell'alba con mongolfiere, bagliori di bruciatori e colombi in volo",
-        "nl": "Fee\u00ebnschoorstenen in het eerste ochtendlicht met zwevende luchtballonnen, brandergloed en cirkelende duiven",
-        "pl": "Bajkowe kominy o \u015bwicie z dryfuj\u0105cymi balonami, blaskiem palnik\u00f3w i kr\u0105\u017c\u0105cymi go\u0142\u0119biami",
-        "ru": "\u041a\u0430\u043c\u0435\u043d\u043d\u044b\u0435 \u0441\u0442\u043e\u043b\u0431\u044b \u043d\u0430 \u0440\u0430\u0441\u0441\u0432\u0435\u0442\u0435 \u0441 \u043f\u043b\u044b\u0432\u0443\u0449\u0438\u043c\u0438 \u0432\u043e\u0437\u0434\u0443\u0448\u043d\u044b\u043c\u0438 \u0448\u0430\u0440\u0430\u043c\u0438, \u0441\u0432\u0435\u0442\u043e\u043c \u0433\u043e\u0440\u0435\u043b\u043e\u043a \u0438 \u043a\u0440\u0443\u0436\u0430\u0449\u0438\u043c\u0438 \u0433\u043e\u043b\u0443\u0431\u044f\u043c\u0438",
-        "tr": "\u0130lk \u0131\u015f\u0131kta peri bacalar\u0131, s\u00fcz\u00fclen s\u0131cak hava balonlar\u0131, alev par\u0131lt\u0131lar\u0131 ve d\u00f6nen g\u00fcvercinler",
-        "ar": "\u0645\u062f\u0627\u062e\u0646 \u0627\u0644\u062c\u0646 \u0641\u064a \u0636\u0648\u0621 \u0627\u0644\u0641\u062c\u0631 \u0627\u0644\u0623\u0648\u0644 \u0645\u0639 \u0645\u0646\u0627\u0637\u064a\u062f \u0647\u0627\u0626\u0645\u0629 \u0648\u0648\u0647\u062c \u0627\u0644\u0645\u0648\u0627\u0642\u062f \u0648\u062d\u0645\u0627\u0645 \u064a\u062d\u0644\u0642 \u0641\u064a \u062f\u0648\u0627\u0626\u0631",
-        "ja": "\u671d\u713c\u3051\u306e\u5996\u7cbe\u306e\u7159\u7a81\u3068\u6f02\u3046\u71b1\u6c17\u7403\u3001\u30d0\u30fc\u30ca\u30fc\u306e\u706f\u308a\u3001\u821e\u3046\u9ce9\u306e\u7fa4\u308c",
-        "ko": "\uc0c8\ubcbd \uccab\ube5b\uc758 \uc694\uc815 \uad74\ub69d\uacfc \ub5a0\ub2e4\ub2c8\ub294 \uc5f4\uae30\uad6c, \ubc84\ub108 \ubd88\ube5b, \uc120\ud68c\ud558\ub294 \ube44\ub458\uae30",
-        "zh": "\u6668\u66e6\u521d\u7167\u7684\u7cbe\u7075\u70df\u56f1\u5c71\u8c37\uff0c\u98d8\u6d6e\u70ed\u6c14\u7403\u3001\u71c3\u70e7\u5668\u5fae\u5149\u4e0e\u76d8\u65cb\u767d\u9e3d",
-        "zh-hant": "\u6668\u66e6\u521d\u7167\u7684\u7cbe\u9748\u7159\u56ea\u5c71\u8c37\uff0c\u98c4\u6d6e\u71b1\u6c23\u7403\u3001\u71c3\u71d2\u5668\u5fae\u5149\u8207\u76e4\u65cb\u767d\u9d3f"
+        "nl": "Feeënschoorstenen in het eerste ochtendlicht met zwevende luchtballonnen, brandergloed en cirkelende duiven",
+        "pl": "Bajkowe kominy o świcie z dryfującymi balonami, blaskiem palników i krążącymi gołębiami",
+        "ru": "Каменные столбы на рассвете с плывущими воздушными шарами, светом горелок и кружащими голубями",
+        "tr": "İlk ışıkta peri bacaları, süzülen sıcak hava balonları, alev parıltıları ve dönen güvercinler",
+        "ar": "مداخن الجن في ضوء الفجر الأول مع مناطيد هائمة ووهج المواقد وحمام يحلق في دوائر",
+        "ja": "朝焼けの妖精の煙突と漂う熱気球、バーナーの灯り、舞う鳩の群れ",
+        "ko": "새벽 첫빛의 요정 굴뚝과 떠다니는 열기구, 버너 불빛, 선회하는 비둘기",
+        "zh": "晨曦初照的精灵烟囱山谷，飘浮热气球、燃烧器微光与盘旋白鸽",
+        "zh-hant": "晨曦初照的精靈煙囪山谷，飄浮熱氣球、燃燒器微光與盤旋白鴿"
       },
       "sizeBytes": 1684785,
       "sha256": "ede02cae1276794b7ce10a4c80907029257e581ae2213ff3c24e02795c1fd55e",
-      "updatedUtc": "2026-12-13T01:21:18Z"
+      "updatedUtc": "2026-12-13T01:21:18Z",
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cappadocia.webp"
     },
     {
       "id": "ha_long_bay",
@@ -826,42 +851,43 @@
         "en-gb": "Ha Long Bay",
         "fr": "Baie d'Ha Long",
         "de": "Halong-Bucht",
-        "es": "Bah\u00eda de Ha Long",
-        "pt": "Ba\u00eda de Ha Long",
-        "pt-br": "Ba\u00eda de Ha Long",
+        "es": "Bahía de Ha Long",
+        "pt": "Baía de Ha Long",
+        "pt-br": "Baía de Ha Long",
         "it": "Baia di Ha Long",
         "nl": "Ha Long-baai",
         "pl": "Zatoka Ha Long",
-        "ru": "\u0411\u0443\u0445\u0442\u0430 \u0425\u0430\u043b\u043e\u043d\u0433",
-        "tr": "Ha Long K\u00f6rfezi",
-        "ar": "\u062e\u0644\u064a\u062c \u0647\u0627 \u0644\u0648\u0646\u062c",
-        "ja": "\u30cf\u30ed\u30f3\u6e7e",
-        "ko": "\ud558\ub871\ubca0\uc774",
-        "zh": "\u4e0b\u9f99\u6e7e",
-        "zh-hant": "\u4e0b\u9f8d\u7063"
+        "ru": "Бухта Халонг",
+        "tr": "Ha Long Körfezi",
+        "ar": "خليج ها لونج",
+        "ja": "ハロン湾",
+        "ko": "하롱베이",
+        "zh": "下龙湾",
+        "zh-hant": "下龍灣"
       },
       "description": {
         "en": "Emerald limestone islands in calm morning mist with a drifting wooden junk, water ripples, and floating cove village",
         "en-gb": "Emerald limestone islands in calm morning mist with a drifting wooden junk, water ripples, and floating cove village",
-        "fr": "\u00celes karstiques dans la brume matinale avec une jonque en bois, rides sur l'eau et village flottant",
-        "de": "Gr\u00fcne Kalksteininseln im ruhigen Morgennebel mit h\u00f6lzerner Dschunke, Wasserkr\u00e4useln und schwimmendem Dorf",
+        "fr": "Îles karstiques dans la brume matinale avec une jonque en bois, rides sur l'eau et village flottant",
+        "de": "Grüne Kalksteininseln im ruhigen Morgennebel mit hölzerner Dschunke, Wasserkräuseln und schwimmendem Dorf",
         "es": "Islas de piedra caliza en calma matinal con un junco de madera, ondas en el agua y aldea flotante",
-        "pt": "Ilhas calc\u00e1rias na n\u00e9voa da manh\u00e3 com um junco de madeira, ondula\u00e7\u00f5es na \u00e1gua e vila flutuante",
-        "pt-br": "Ilhas calc\u00e1rias na n\u00e9voa da manh\u00e3 com um junco de madeira, ondula\u00e7\u00f5es na \u00e1gua e vila flutuante",
+        "pt": "Ilhas calcárias na névoa da manhã com um junco de madeira, ondulações na água e vila flutuante",
+        "pt-br": "Ilhas calcárias na névoa da manhã com um junco de madeira, ondulações na água e vila flutuante",
         "it": "Isole calcaree nella foschia mattutina con giunca in legno, increspature sull'acqua e villaggio galleggiante",
         "nl": "Groene kalksteeneilanden in kalme ochtendmist met een houten jonk, rimpelingen en een drijvend dorpje",
-        "pl": "Zielone wapienne wyspy w porannej mgle z drewnian\u0105 d\u017conk\u0105, falami i p\u0142ywaj\u0105c\u0105 wiosk\u0105",
-        "ru": "\u0417\u0435\u043b\u0451\u043d\u044b\u0435 \u0438\u0437\u0432\u0435\u0441\u0442\u043d\u044f\u043a\u043e\u0432\u044b\u0435 \u043e\u0441\u0442\u0440\u043e\u0432\u0430 \u0432 \u0443\u0442\u0440\u0435\u043d\u043d\u0435\u043c \u0442\u0443\u043c\u0430\u043d\u0435 \u0441 \u0434\u0435\u0440\u0435\u0432\u044f\u043d\u043d\u043e\u0439 \u0434\u0436\u043e\u043d\u043a\u043e\u0439, \u0440\u044f\u0431\u044c\u044e \u043d\u0430 \u0432\u043e\u0434\u0435 \u0438 \u043f\u043b\u0430\u0432\u0443\u0447\u0435\u0439 \u0434\u0435\u0440\u0435\u0432\u043d\u0435\u0439",
-        "tr": "Sabah sisinde ye\u015fil kire\u00e7ta\u015f\u0131 adalar\u0131, s\u00fcz\u00fclen ah\u015fap yelkenli, su dalgalar\u0131 ve y\u00fczen bal\u0131k\u00e7\u0131 k\u00f6y\u00fc",
-        "ar": "\u062c\u0632\u0631 \u062c\u064a\u0631\u064a\u0629 \u062e\u0636\u0631\u0627\u0621 \u0641\u064a \u0636\u0628\u0627\u0628 \u0627\u0644\u0635\u0628\u0627\u062d \u0627\u0644\u0647\u0627\u062f\u0626 \u0645\u0639 \u0645\u0631\u0643\u0628 \u062e\u0634\u0628\u064a \u0648\u062a\u0645\u0648\u062c\u0627\u062a \u0627\u0644\u0645\u064a\u0627\u0647 \u0648\u0642\u0631\u064a\u0629 \u0639\u0627\u0626\u0645\u0629",
-        "ja": "\u671d\u9727\u306b\u5305\u307e\u308c\u305f\u77f3\u7070\u5ca9\u306e\u5cf6\u3005\u3068\u7a4f\u3084\u304b\u306b\u9032\u3080\u6728\u9020\u30b8\u30e3\u30f3\u30af\u8239\u3001\u3055\u3056\u6ce2\u3068\u6c34\u4e0a\u96c6\u843d",
-        "ko": "\uc794\uc794\ud55c \uc544\uce68 \uc548\uac1c \uc18d \uc11d\ud68c\uc554 \uc12c\uacfc \uc720\uc720\ud788 \uc9c0\ub098\ub294 \ubaa9\uc870 \uc815\ud06c\uc120, \uc794\ubb3c\uacb0\uacfc \uc218\uc0c1 \ub9c8\uc744",
-        "zh": "\u6668\u96fe\u78a7\u6c34\u95f4\u7684\u5580\u65af\u7279\u5cf0\u6797\u3001\u7f13\u884c\u6728\u8d28\u5e06\u8239\u3001\u5fae\u6f3e\u6c34\u6ce2\u4e0e\u9759\u8c27\u6c34\u4e0a\u6e14\u6751",
-        "zh-hant": "\u6668\u9727\u78a7\u6c34\u9593\u7684\u5580\u65af\u7279\u5cf0\u6797\u3001\u7de9\u884c\u6728\u8cea\u5e06\u8239\u3001\u5fae\u6f3e\u6c34\u6ce2\u8207\u975c\u8b10\u6c34\u4e0a\u6f01\u6751"
+        "pl": "Zielone wapienne wyspy w porannej mgle z drewnianą dżonką, falami i pływającą wioską",
+        "ru": "Зелёные известняковые острова в утреннем тумане с деревянной джонкой, рябью на воде и плавучей деревней",
+        "tr": "Sabah sisinde yeşil kireçtaşı adaları, süzülen ahşap yelkenli, su dalgaları ve yüzen balıkçı köyü",
+        "ar": "جزر جيرية خضراء في ضباب الصباح الهادئ مع مركب خشبي وتموجات المياه وقرية عائمة",
+        "ja": "朝霧に包まれた石灰岩の島々と穏やかに進む木造ジャンク船、さざ波と水上集落",
+        "ko": "잔잔한 아침 안개 속 석회암 섬과 유유히 지나는 목조 정크선, 잔물결과 수상 마을",
+        "zh": "晨雾碧水间的喀斯特峰林、缓行木质帆船、微漾水波与静谧水上渔村",
+        "zh-hant": "晨霧碧水間的喀斯特峰林、緩行木質帆船、微漾水波與靜謐水上漁村"
       },
       "sizeBytes": 1448013,
       "sha256": "2465728ee07f3674ad263fca6b72634412ab5f3a47e177aa28deb2fcc2eb4bc3",
-      "updatedUtc": "2026-12-13T01:21:18Z"
+      "updatedUtc": "2026-12-13T01:21:18Z",
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_ha_long_bay.webp"
     },
     {
       "id": "yuanyang",
@@ -886,36 +912,37 @@
         "it": "Yuanyang",
         "nl": "Yuanyang",
         "pl": "Yuanyang",
-        "ru": "\u042e\u0430\u043d\u044c\u044f\u043d",
+        "ru": "Юаньян",
         "tr": "Yuanyang",
-        "ar": "\u064a\u0648\u0627\u0646\u064a\u0627\u0646\u063a",
-        "ja": "\u5143\u967d\u306e\u68da\u7530",
-        "ko": "\uc704\uc548\uc591 \ub2e4\ub791\ub17c",
-        "zh": "\u5143\u9633\u68af\u7530",
-        "zh-hant": "\u5143\u967d\u68af\u7530"
+        "ar": "يوانيانغ",
+        "ja": "元陽の棚田",
+        "ko": "위안양 다랑논",
+        "zh": "元阳梯田",
+        "zh-hant": "元陽梯田"
       },
       "description": {
         "en": "Flooded Yunnan rice terraces mirroring a pink sunrise with drifting light, wind ripples, and lifting egrets",
         "en-gb": "Flooded Yunnan rice terraces mirroring a pink sunrise with drifting light, wind ripples, and lifting egrets",
-        "fr": "Rizi\u00e8res en terrasses inond\u00e9es du Yunnan refl\u00e9tant l'aube rose, lumi\u00e8re glissante, rides et aigrettes",
-        "de": "Geflutete Reisterrassen in Yunnan im rosa Morgenrot mit wanderndem Licht, Windkr\u00e4useln und auffliegenden Reihern",
+        "fr": "Rizières en terrasses inondées du Yunnan reflétant l'aube rose, lumière glissante, rides et aigrettes",
+        "de": "Geflutete Reisterrassen in Yunnan im rosa Morgenrot mit wanderndem Licht, Windkräuseln und auffliegenden Reihern",
         "es": "Terrazas de arroz inundadas de Yunnan reflejando el alba rosada con luz cambiante, ondas y garcetas",
-        "pt": "Terra\u00e7os de arroz alagados em Yunnan refletindo o amanhecer rosado com luz deslizante, ondas e gar\u00e7as",
-        "pt-br": "Terra\u00e7os de arroz alagados em Yunnan refletindo o amanhecer rosado com luz deslizante, ondas e gar\u00e7as",
+        "pt": "Terraços de arroz alagados em Yunnan refletindo o amanhecer rosado com luz deslizante, ondas e garças",
+        "pt-br": "Terraços de arroz alagados em Yunnan refletindo o amanhecer rosado com luz deslizante, ondas e garças",
         "it": "Risaie terrazzate dello Yunnan che riflettono l'alba rosa con luce mobile, increspature e aironi in volo",
         "nl": "Onder water staande rijstterrassen in Yunnan met roze zonsopgang, glijdend licht, rimpelingen en zilverreigers",
-        "pl": "Zalane tarasy ry\u017cowe w Junnanie odbijaj\u0105ce r\u00f3\u017cowy \u015bwit z w\u0119druj\u0105cym \u015bwiat\u0142em, falami i wzbijaj\u0105cymi si\u0119 czaplami",
-        "ru": "\u0417\u0430\u043b\u0438\u0442\u044b\u0435 \u0440\u0438\u0441\u043e\u0432\u044b\u0435 \u0442\u0435\u0440\u0440\u0430\u0441\u044b \u042e\u043d\u044c\u043d\u0430\u043d\u0438 \u0432 \u0440\u043e\u0437\u043e\u0432\u043e\u043c \u0440\u0430\u0441\u0441\u0432\u0435\u0442\u0435 \u0441 \u0431\u0435\u0433\u0443\u0449\u0438\u043c \u0441\u0432\u0435\u0442\u043e\u043c, \u0440\u044f\u0431\u044c\u044e \u043e\u0442 \u0432\u0435\u0442\u0440\u0430 \u0438 \u0432\u0437\u043b\u0435\u0442\u0430\u044e\u0449\u0438\u043c\u0438 \u0446\u0430\u043f\u043b\u044f\u043c\u0438",
-        "tr": "Pembe g\u00fcn do\u011fumunu yans\u0131tan Yunnan pirin\u00e7 teraslar\u0131, gezen \u0131\u015f\u0131k, r\u00fczg\u00e2r dalgalar\u0131 ve havalanan ak bal\u0131k\u00e7\u0131llar",
-        "ar": "\u0645\u062f\u0631\u062c\u0627\u062a \u0627\u0644\u0623\u0631\u0632 \u0627\u0644\u0645\u063a\u0645\u0648\u0631\u0629 \u0641\u064a \u064a\u0648\u0646\u0646\u0627\u0646 \u062a\u0639\u0643\u0633 \u0634\u0631\u0648\u0642\u0627\u064b \u0648\u0631\u062f\u064a\u0627\u064b \u0645\u0639 \u0636\u0648\u0621 \u0645\u062a\u0646\u0642\u0644 \u0648\u062a\u0645\u0648\u062c\u0627\u062a \u0648\u0637\u064a\u0648\u0631 \u0628\u0644\u0634\u0648\u0646 \u062a\u062d\u0644\u0642",
-        "ja": "\u6843\u8272\u306e\u671d\u713c\u3051\u3092\u6620\u3059\u96f2\u5357\u30fb\u5143\u967d\u306e\u68da\u7530\u3001\u6c34\u9762\u3092\u6b69\u304f\u5149\u3001\u3055\u3056\u6ce2\u3068\u98db\u3073\u7acb\u3064\u767d\u9dfa",
-        "ko": "\ubd84\ud64d\ube5b \uc77c\ucd9c\uc744 \ube44\ucd94\ub294 \uc708\ub09c \uc704\uc548\uc591 \ub2e4\ub791\ub17c, \ubb3c \uc704\ub97c \uac77\ub294 \ube5b, \uc794\ubb3c\uacb0\uacfc \ub0a0\uc544\uc624\ub974\ub294 \ubc31\ub85c",
-        "zh": "\u6668\u66e6\u7c89\u971e\u6620\u7167\u7684\u4e91\u5357\u5143\u9633\u704c\u6c34\u68af\u7530\uff0c\u6d41\u5149\u5fae\u6f9c\u4e0e\u7fe9\u7136\u8d77\u98de\u7684\u767d\u9e6d",
-        "zh-hant": "\u6668\u66e6\u7c89\u971e\u6620\u7167\u7684\u96f2\u5357\u5143\u967d\u704c\u6c34\u68af\u7530\uff0c\u6d41\u5149\u5fae\u703e\u8207\u7fe9\u7136\u8d77\u98db\u7684\u767d\u9dfa"
+        "pl": "Zalane tarasy ryżowe w Junnanie odbijające różowy świt z wędrującym światłem, falami i wzbijającymi się czaplami",
+        "ru": "Залитые рисовые террасы Юньнани в розовом рассвете с бегущим светом, рябью от ветра и взлетающими цаплями",
+        "tr": "Pembe gün doğumunu yansıtan Yunnan pirinç terasları, gezen ışık, rüzgâr dalgaları ve havalanan ak balıkçıllar",
+        "ar": "مدرجات الأرز المغمورة في يوننان تعكس شروقاً وردياً مع ضوء متنقل وتموجات وطيور بلشون تحلق",
+        "ja": "桃色の朝焼けを映す雲南・元陽の棚田、水面を歩く光、さざ波と飛び立つ白鷺",
+        "ko": "분홍빛 일출을 비추는 윈난 위안양 다랑논, 물 위를 걷는 빛, 잔물결과 날아오르는 백로",
+        "zh": "晨曦粉霞映照的云南元阳灌水梯田，流光微澜与翩然起飞的白鹭",
+        "zh-hant": "晨曦粉霞映照的雲南元陽灌水梯田，流光微瀾與翩然起飛的白鷺"
       },
       "sizeBytes": 1561229,
       "sha256": "576ed74e10d6f513efa9d3ae0c27bae69484caa140e42f4a19086e7ce81efcf0",
-      "updatedUtc": "2026-12-14T00:19:03Z"
+      "updatedUtc": "2026-12-14T00:19:03Z",
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_yuanyang.webp"
     },
     {
       "id": "salar_de_uyuni",
@@ -940,36 +967,37 @@
         "it": "Salar de Uyuni",
         "nl": "Salar de Uyuni",
         "pl": "Salar de Uyuni",
-        "ru": "\u0421\u043e\u043b\u043e\u043d\u0447\u0430\u043a \u0423\u044e\u043d\u0438",
+        "ru": "Солончак Уюни",
         "tr": "Salar de Uyuni",
-        "ar": "\u0633\u0627\u0644\u0627\u0631 \u062f\u064a \u0623\u0648\u064a\u0648\u0646\u064a",
-        "ja": "\u30a6\u30e6\u30cb\u5869\u6e56",
-        "ko": "\uc6b0\uc720\ub2c8 \uc18c\uae08\uc0ac\ub9c9",
-        "zh": "\u4e4c\u5c24\u5c3c\u76d0\u6cbc",
-        "zh-hant": "\u70cf\u5c24\u5c3c\u9e7d\u6cbc"
+        "ar": "سالار دي أويوني",
+        "ja": "ウユニ塩湖",
+        "ko": "우유니 소금사막",
+        "zh": "乌尤尼盐沼",
+        "zh-hant": "烏尤尼鹽沼"
       },
       "description": {
         "en": "Infinite flooded salt flat mirroring twilight clouds, early stars, and gentle breeze ripples",
         "en-gb": "Infinite flooded salt flat mirroring twilight clouds, early stars, and gentle breeze ripples",
-        "fr": "D\u00e9sert de sel inond\u00e9 refl\u00e9tant les nuages du cr\u00e9puscule, les premi\u00e8res \u00e9toiles et de l\u00e9g\u00e8res rides",
-        "de": "Endlose geflutete Salzw\u00fcste als Spiegel f\u00fcr Abendwolken, erste Sterne und sanfte Windkr\u00e4usel",
-        "es": "Salar inundado infinito reflejando nubes del crep\u00fasculo, primeras estrellas y suaves ondas",
-        "pt": "Deserto de sal alagado refletindo nuvens do crep\u00fasculo, primeiras estrelas e leves ondula\u00e7\u00f5es",
-        "pt-br": "Deserto de sal alagado refletindo nuvens do crep\u00fasculo, primeiras estrelas e leves ondula\u00e7\u00f5es",
+        "fr": "Désert de sel inondé reflétant les nuages du crépuscule, les premières étoiles et de légères rides",
+        "de": "Endlose geflutete Salzwüste als Spiegel für Abendwolken, erste Sterne und sanfte Windkräusel",
+        "es": "Salar inundado infinito reflejando nubes del crepúsculo, primeras estrellas y suaves ondas",
+        "pt": "Deserto de sal alagado refletindo nuvens do crepúsculo, primeiras estrelas e leves ondulações",
+        "pt-br": "Deserto de sal alagado refletindo nuvens do crepúsculo, primeiras estrelas e leves ondulações",
         "it": "Infinita distesa salina allagata che riflette nuvole al crepuscolo, prime stelle e lievi increspature",
         "nl": "Eindeloze ondergelopen zoutvlakte die schemerwolken, eerste sterren en zachte rimpelingen weerspiegelt",
-        "pl": "Bezkresna zalana solna r\u00f3wnina odbijaj\u0105ca chmury o zmierzchu, pierwsze gwiazdy i delikatne zmarszczki",
-        "ru": "\u0411\u0435\u0441\u043a\u0440\u0430\u0439\u043d\u0438\u0439 \u0437\u0435\u0440\u043a\u0430\u043b\u044c\u043d\u044b\u0439 \u0441\u043e\u043b\u043e\u043d\u0447\u0430\u043a, \u043e\u0442\u0440\u0430\u0436\u0430\u044e\u0449\u0438\u0439 \u0441\u0443\u043c\u0435\u0440\u0435\u0447\u043d\u044b\u0435 \u043e\u0431\u043b\u0430\u043a\u0430, \u043f\u0435\u0440\u0432\u044b\u0435 \u0437\u0432\u0451\u0437\u0434\u044b \u0438 \u043b\u0451\u0433\u043a\u0443\u044e \u0440\u044f\u0431\u044c",
-        "tr": "Alacakaranl\u0131k bulutlar\u0131n\u0131, ilk y\u0131ld\u0131zlar\u0131 ve hafif r\u00fczg\u00e2r dalgalar\u0131n\u0131 yans\u0131tan sonsuz tuz d\u00fczl\u00fc\u011f\u00fc",
-        "ar": "\u0645\u0633\u0637\u062d \u0645\u0644\u062d\u064a \u0645\u063a\u0645\u0648\u0631 \u0644\u0627 \u0645\u062a\u0646\u0627\u0647\u064d \u064a\u0639\u0643\u0633 \u063a\u064a\u0648\u0645 \u0627\u0644\u063a\u0633\u0642 \u0648\u0627\u0644\u0646\u062c\u0648\u0645 \u0627\u0644\u0623\u0648\u0644\u0649 \u0648\u062a\u0645\u0648\u062c\u0627\u062a \u0627\u0644\u0646\u0633\u064a\u0645 \u0627\u0644\u0647\u0627\u062f\u0626",
-        "ja": "\u9ec4\u660f\u306e\u96f2\u3068\u4e00\u756a\u661f\u3001\u305d\u3088\u98a8\u306e\u3055\u3056\u6ce2\u3092\u6620\u3059\u679c\u3066\u3057\u306a\u3044\u5929\u7a7a\u306e\u93e1\u30fb\u30a6\u30e6\u30cb\u5869\u6e56",
-        "ko": "\ud669\ud63c\uc758 \uad6c\ub984\uacfc \uccab \ubcc4, \uc794\uc794\ud55c \ubc14\ub78c\uacb0\uc744 \ube44\ucd94\ub294 \ub05d\uc5c6\ub294 \uac70\uc6b8 \uc6b0\uc720\ub2c8 \uc18c\uae08\uc0ac\ub9c9",
-        "zh": "\u5012\u6620\u66ae\u4e91\u3001\u521d\u661f\u4e0e\u5fae\u98ce\u6d9f\u6f2a\u7684\u65e0\u57a0\u5929\u7a7a\u4e4b\u955c\u76d0\u6cbc",
-        "zh-hant": "\u5012\u6620\u66ae\u96f2\u3001\u521d\u661f\u8207\u5fae\u98a8\u6f23\u6f2a\u7684\u7121\u57a0\u5929\u7a7a\u4e4b\u93e1\u9e7d\u6cbc"
+        "pl": "Bezkresna zalana solna równina odbijająca chmury o zmierzchu, pierwsze gwiazdy i delikatne zmarszczki",
+        "ru": "Бескрайний зеркальный солончак, отражающий сумеречные облака, первые звёзды и лёгкую рябь",
+        "tr": "Alacakaranlık bulutlarını, ilk yıldızları ve hafif rüzgâr dalgalarını yansıtan sonsuz tuz düzlüğü",
+        "ar": "مسطح ملحي مغمور لا متناهٍ يعكس غيوم الغسق والنجوم الأولى وتموجات النسيم الهادئ",
+        "ja": "黄昏の雲と一番星、そよ風のさざ波を映す果てしない天空の鏡・ウユニ塩湖",
+        "ko": "황혼의 구름과 첫 별, 잔잔한 바람결을 비추는 끝없는 거울 우유니 소금사막",
+        "zh": "倒映暮云、初星与微风涟漪的无垠天空之镜盐沼",
+        "zh-hant": "倒映暮雲、初星與微風漣漪的無垠天空之鏡鹽沼"
       },
       "sizeBytes": 711112,
       "sha256": "eed5d55c2854f677633c7b2beb32da51352b0ba89b14729be00bb9dc78010117",
-      "updatedUtc": "2026-12-12T16:25:09Z"
+      "updatedUtc": "2026-12-12T16:25:09Z",
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_salar_de_uyuni.webp"
     },
     {
       "id": "reynisfjara",
@@ -994,36 +1022,37 @@
         "it": "Reynisfjara",
         "nl": "Reynisfjara",
         "pl": "Reynisfjara",
-        "ru": "\u0420\u0435\u0439\u043d\u0438\u0441\u0444\u044c\u044f\u0440\u0430",
+        "ru": "Рейнисфьяра",
         "tr": "Reynisfjara",
-        "ar": "\u0631\u064a\u0646\u064a\u0633\u0641\u064a\u0627\u0631\u0627",
-        "ja": "\u30ec\u30a4\u30cb\u30b9\u30d5\u30a3\u30e4\u30e9",
-        "ko": "\ub808\uc774\ub2c8\uc2a4\ud344\ub77c",
-        "zh": "\u96f7\u5c3c\u65af\u9ed1\u6c99\u6ee9",
-        "zh-hant": "\u96f7\u5c3c\u65af\u9ed1\u6c99\u7058"
+        "ar": "رينيسفيارا",
+        "ja": "レイニスフィヤラ",
+        "ko": "레이니스퍄라",
+        "zh": "雷尼斯黑沙滩",
+        "zh-hant": "雷尼斯黑沙灘"
       },
       "description": {
         "en": "Icelandic black sand coast with hexagonal basalt cliffs, sea stacks, rolling surf, and sea mist",
         "en-gb": "Icelandic black sand coast with hexagonal basalt cliffs, sea stacks, rolling surf, and sea mist",
         "fr": "Plage de sable noir d'Islande, orgues basaltiques, pitons marins, ressac et embruns",
-        "de": "Isl\u00e4ndischer schwarzer Sandstrand mit Basalts\u00e4ulen, Felsnadeln, rollender Brandung und Meeresnebel",
+        "de": "Isländischer schwarzer Sandstrand mit Basaltsäulen, Felsnadeln, rollender Brandung und Meeresnebel",
         "es": "Playa de arena negra en Islandia con columnas de basalto, farallones, oleaje y bruma marina",
-        "pt": "Praia de areia negra na Isl\u00e2ndia com fal\u00e9sias de basalto, rochedos, ondas e n\u00e9voa marinha",
-        "pt-br": "Praia de areia negra na Isl\u00e2ndia com fal\u00e9sias de basalto, rochedos, ondas e n\u00e9voa marinha",
+        "pt": "Praia de areia negra na Islândia com falésias de basalto, rochedos, ondas e névoa marinha",
+        "pt-br": "Praia de areia negra na Islândia com falésias de basalto, rochedos, ondas e névoa marinha",
         "it": "Spiaggia nera islandese con colonne di basalto, faraglioni, risacca e foschia marina",
         "nl": "IJslands zwart zandstrand met basaltzuilen, zeestapels, rollende branding en zeemist",
-        "pl": "Islandzka czarna pla\u017ca z kolumnami bazaltowymi, ska\u0142ami morskimi, falami i morsk\u0105 mg\u0142\u0105",
-        "ru": "\u0418\u0441\u043b\u0430\u043d\u0434\u0441\u043a\u0438\u0439 \u0447\u0451\u0440\u043d\u044b\u0439 \u043f\u043b\u044f\u0436 \u0441 \u0431\u0430\u0437\u0430\u043b\u044c\u0442\u043e\u0432\u044b\u043c\u0438 \u043a\u043e\u043b\u043e\u043d\u043d\u0430\u043c\u0438, \u043c\u043e\u0440\u0441\u043a\u0438\u043c\u0438 \u0441\u043a\u0430\u043b\u0430\u043c\u0438, \u043f\u0440\u0438\u0431\u043e\u0435\u043c \u0438 \u0442\u0443\u043c\u0430\u043d\u043e\u043c",
-        "tr": "Alt\u0131gen bazalt kayal\u0131klar, deniz kayalar\u0131, dalgalar ve deniz sisiyle \u0130zlanda siyah kum sahili",
-        "ar": "\u0633\u0627\u062d\u0644 \u0627\u0644\u0631\u0645\u0627\u0644 \u0627\u0644\u0633\u0648\u062f\u0627\u0621 \u0627\u0644\u0623\u064a\u0633\u0644\u0646\u062f\u064a \u0628\u0623\u0639\u0645\u062f\u0629 \u0627\u0644\u0628\u0627\u0632\u0644\u062a \u0648\u0635\u062e\u0648\u0631 \u0627\u0644\u0628\u062d\u0631 \u0648\u0627\u0644\u0623\u0645\u0648\u0627\u062c \u0627\u0644\u0645\u062a\u062f\u062d\u0631\u062c\u0629 \u0648\u0636\u0628\u0627\u0628 \u0627\u0644\u0628\u062d\u0631",
-        "ja": "\u7384\u6b66\u5ca9\u306e\u67f1\u72b6\u7bc0\u7406\u3068\u6d77\u98df\u67f1\u3001\u5bc4\u305b\u308b\u6ce2\u3068\u6d77\u9727\u306b\u5305\u307e\u308c\u308b\u30a2\u30a4\u30b9\u30e9\u30f3\u30c9\u306e\u9ed2\u7802\u6d77\u5cb8",
-        "ko": "\uc721\uac01 \ud604\ubb34\uc554 \uc808\ubcbd\uacfc \uc2dc\uc2a4\ud0dd, \ubc00\ub824\ub4dc\ub294 \ud30c\ub3c4\uc640 \ud574\ubb34\uac00 \uc5b4\uc6b0\ub7ec\uc9c4 \uc544\uc774\uc2ac\ub780\ub4dc \uac80\uc740 \ubaa8\ub798 \ud574\ubcc0",
-        "zh": "\u51b0\u5c9b\u9ed1\u6c99\u6ee9\u7684\u516d\u89d2\u7384\u6b66\u5ca9\u5ced\u58c1\u3001\u6d77\u4e2d\u5ca9\u67f1\u3001\u6eda\u6eda\u767d\u6d6a\u4e0e\u6e05\u51b7\u6d77\u96fe",
-        "zh-hant": "\u51b0\u5cf6\u9ed1\u6c99\u7058\u7684\u516d\u89d2\u7384\u6b66\u5ca9\u5ced\u58c1\u3001\u6d77\u4e2d\u5ca9\u67f1\u3001\u6efe\u6efe\u767d\u6d6a\u8207\u6e05\u51b7\u6d77\u9727"
+        "pl": "Islandzka czarna plaża z kolumnami bazaltowymi, skałami morskimi, falami i morską mgłą",
+        "ru": "Исландский чёрный пляж с базальтовыми колоннами, морскими скалами, прибоем и туманом",
+        "tr": "Altıgen bazalt kayalıklar, deniz kayaları, dalgalar ve deniz sisiyle İzlanda siyah kum sahili",
+        "ar": "ساحل الرمال السوداء الأيسلندي بأعمدة البازلت وصخور البحر والأمواج المتدحرجة وضباب البحر",
+        "ja": "玄武岩の柱状節理と海食柱、寄せる波と海霧に包まれるアイスランドの黒砂海岸",
+        "ko": "육각 현무암 절벽과 시스택, 밀려드는 파도와 해무가 어우러진 아이슬란드 검은 모래 해변",
+        "zh": "冰岛黑沙滩的六角玄武岩峭壁、海中岩柱、滚滚白浪与清冷海雾",
+        "zh-hant": "冰島黑沙灘的六角玄武岩峭壁、海中岩柱、滾滾白浪與清冷海霧"
       },
       "sizeBytes": 1355210,
       "sha256": "dc2276c63ce1df575f7bb535d1c5292e0ab7d6f60cacf55100a166cb47ba820d",
-      "updatedUtc": "2026-12-12T16:25:09Z"
+      "updatedUtc": "2026-12-12T16:25:09Z",
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_reynisfjara.webp"
     },
     {
       "id": "bioluminescent_lagoon",
@@ -1048,36 +1077,37 @@
         "it": "Laguna Bioluminescente",
         "nl": "Bioluminescente Lagune",
         "pl": "Bioluminescencyjna Laguna",
-        "ru": "\u0411\u0438\u043e\u043b\u044e\u043c\u0438\u043d\u0435\u0441\u0446\u0435\u043d\u0442\u043d\u0430\u044f \u043b\u0430\u0433\u0443\u043d\u0430",
-        "tr": "Biyol\u00fcminesans Lag\u00fcn",
-        "ar": "\u0627\u0644\u0628\u062d\u064a\u0631\u0629 \u0627\u0644\u0645\u0636\u064a\u0626\u0629 \u062d\u064a\u0648\u064a\u0627\u064b",
-        "ja": "\u591c\u5149\u866b\u306e\u30e9\u30b0\u30fc\u30f3",
-        "ko": "\uc57c\uad11\ucda9 \ub77c\uad70",
-        "zh": "\u8367\u5149\u84dd\u773c\u6cea\u6d77\u6e7e",
-        "zh-hant": "\u87a2\u5149\u85cd\u773c\u6dda\u6d77\u7063"
+        "ru": "Биолюминесцентная лагуна",
+        "tr": "Biyolüminesans Lagün",
+        "ar": "البحيرة المضيئة حيوياً",
+        "ja": "夜光虫のラグーン",
+        "ko": "야광충 라군",
+        "zh": "荧光蓝眼泪海湾",
+        "zh-hant": "螢光藍眼淚海灣"
       },
       "description": {
         "en": "Starlit tropical shoreline with swaying palms and gentle waves glowing electric-blue along the sand",
         "en-gb": "Starlit tropical shoreline with swaying palms and gentle waves glowing electric-blue along the sand",
-        "fr": "Rivage tropical \u00e9toil\u00e9 aux palmiers ondoyants et vagues illumin\u00e9es de bleu \u00e9lectrique",
-        "de": "Sternenklare Tropenk\u00fcste mit wiegenden Palmen und elektrisch blau leuchtenden Wellen",
-        "es": "Orilla tropical estrellada con palmeras mecidas y suaves olas iluminadas en azul el\u00e9ctrico",
-        "pt": "Praia tropical estrelada com palmeiras ao vento e ondas suaves brilhando em azul el\u00e9trico",
-        "pt-br": "Praia tropical estrelada com palmeiras ao vento e ondas suaves brilhando em azul el\u00e9trico",
+        "fr": "Rivage tropical étoilé aux palmiers ondoyants et vagues illuminées de bleu électrique",
+        "de": "Sternenklare Tropenküste mit wiegenden Palmen und elektrisch blau leuchtenden Wellen",
+        "es": "Orilla tropical estrellada con palmeras mecidas y suaves olas iluminadas en azul eléctrico",
+        "pt": "Praia tropical estrelada com palmeiras ao vento e ondas suaves brilhando em azul elétrico",
+        "pt-br": "Praia tropical estrelada com palmeiras ao vento e ondas suaves brilhando em azul elétrico",
         "it": "Riva tropicale stellata con palme ondeggianti e onde dolci illuminate di blu elettrico",
         "nl": "Sterrenhemel boven een tropische kust met wiegende palmen en elektrisch blauw oplichtende golven",
-        "pl": "Rozgwie\u017cd\u017cone tropikalne wybrze\u017ce z ko\u0142ysz\u0105cymi si\u0119 palmami i falami \u015bwiec\u0105cymi b\u0142\u0119kitem",
-        "ru": "\u0417\u0432\u0451\u0437\u0434\u043d\u044b\u0439 \u0442\u0440\u043e\u043f\u0438\u0447\u0435\u0441\u043a\u0438\u0439 \u0431\u0435\u0440\u0435\u0433 \u0441 \u043a\u043e\u043b\u044b\u0448\u0443\u0449\u0438\u043c\u0438\u0441\u044f \u043f\u0430\u043b\u044c\u043c\u0430\u043c\u0438 \u0438 \u043c\u044f\u0433\u043a\u0438\u043c\u0438 \u0432\u043e\u043b\u043d\u0430\u043c\u0438 \u0441 \u0441\u0438\u043d\u0438\u043c \u0441\u0432\u0435\u0447\u0435\u043d\u0438\u0435\u043c",
-        "tr": "Y\u0131ld\u0131zl\u0131 tropik k\u0131y\u0131da sallanan palmiyeler ve kumda elektrik mavisi parlayan sakin dalgalar",
-        "ar": "\u0634\u0627\u0637\u0626 \u0627\u0633\u062a\u0648\u0627\u0626\u064a \u0645\u0631\u0635\u0639 \u0628\u0627\u0644\u0646\u062c\u0648\u0645 \u0645\u0639 \u0646\u062e\u064a\u0644 \u0645\u062a\u0645\u0627\u064a\u0644 \u0648\u0623\u0645\u0648\u0627\u062c \u0647\u0627\u062f\u0626\u0629 \u062a\u062a\u0648\u0647\u062c \u0628\u0627\u0644\u0644\u0648\u0646 \u0627\u0644\u0623\u0632\u0631\u0642 \u0627\u0644\u0643\u0647\u0631\u0628\u0627\u0626\u064a",
-        "ja": "\u6e80\u5929\u306e\u661f\u3068\u63fa\u308c\u308b\u30e4\u30b7\u3001\u7802\u6d5c\u3067\u84bc\u304f\u5149\u308b\u6ce2\u304c\u9759\u304b\u306b\u5bc4\u305b\u308b\u591c\u306e\u30c8\u30ed\u30d4\u30ab\u30eb\u30e9\u30b0\u30fc\u30f3",
-        "ko": "\ubcc4\ube5b \uc544\ub798 \ud754\ub4e4\ub9ac\ub294 \uc57c\uc790\uc218\uc640 \ud478\ub978\ube5b\uc73c\ub85c \ube5b\ub098\ub294 \uc794\uc794\ud55c \ud30c\ub3c4\uac00 \uc5b4\uc6b0\ub7ec\uc9c4 \uc5f4\ub300 \ub77c\uad70",
-        "zh": "\u7e41\u661f\u591c\u7a7a\u4e0b\u968f\u98ce\u8f7b\u6447\u7684\u6930\u6797\u4e0e\u6cdb\u7740\u5e7d\u84dd\u5fae\u5149\u7684\u6e29\u67d4\u6d6a\u82b1",
-        "zh-hant": "\u7e41\u661f\u591c\u7a7a\u4e0b\u96a8\u98a8\u8f15\u6416\u7684\u6930\u6797\u8207\u6cdb\u8457\u5e7d\u85cd\u5fae\u5149\u7684\u6eab\u67d4\u6d6a\u82b1"
+        "pl": "Rozgwieżdżone tropikalne wybrzeże z kołyszącymi się palmami i falami świecącymi błękitem",
+        "ru": "Звёздный тропический берег с колышущимися пальмами и мягкими волнами с синим свечением",
+        "tr": "Yıldızlı tropik kıyıda sallanan palmiyeler ve kumda elektrik mavisi parlayan sakin dalgalar",
+        "ar": "شاطئ استوائي مرصع بالنجوم مع نخيل متمايل وأمواج هادئة تتوهج باللون الأزرق الكهربائي",
+        "ja": "満天の星と揺れるヤシ、砂浜で蒼く光る波が静かに寄せる夜のトロピカルラグーン",
+        "ko": "별빛 아래 흔들리는 야자수와 푸른빛으로 빛나는 잔잔한 파도가 어우러진 열대 라군",
+        "zh": "繁星夜空下随风轻摇的椰林与泛着幽蓝微光的温柔浪花",
+        "zh-hant": "繁星夜空下隨風輕搖的椰林與泛著幽藍微光的溫柔浪花"
       },
       "sizeBytes": 1353684,
       "sha256": "f7a636f3e5a07cbd5c687b380eabae3b6f5f1ebf7c41799f8ce1830610254185",
-      "updatedUtc": "2026-12-12T16:25:09Z"
+      "updatedUtc": "2026-12-12T16:25:09Z",
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_bioluminescent_lagoon.webp"
     },
     {
       "id": "valensole_lavender",
@@ -1102,36 +1132,37 @@
         "it": "Lavanda di Valensole",
         "nl": "Lavendel van Valensole",
         "pl": "Lawenda w Valensole",
-        "ru": "\u041b\u0430\u0432\u0430\u043d\u0434\u0430 \u0412\u0430\u043b\u0430\u043d\u0441\u043e\u043b\u044f",
-        "tr": "Valensole Lavantas\u0131",
-        "ar": "\u062e\u0632\u0627\u0645\u0649 \u0641\u0627\u0644\u064a\u0646\u0633\u0648\u0644",
-        "ja": "\u30f4\u30a1\u30e9\u30f3\u30bd\u30eb\u306e\u30e9\u30d9\u30f3\u30c0\u30fc",
-        "ko": "\ubc1c\ub791\uc194 \ub77c\ubca4\ub354",
-        "zh": "\u74e6\u6717\u7d22\u52d2\u85b0\u8863\u8349",
-        "zh-hant": "\u74e6\u6717\u7d22\u52d2\u85b0\u8863\u8349"
+        "ru": "Лаванда Валансоля",
+        "tr": "Valensole Lavantası",
+        "ar": "خزامى فالينسول",
+        "ja": "ヴァランソルのラベンダー",
+        "ko": "발랑솔 라벤더",
+        "zh": "瓦朗索勒薰衣草",
+        "zh-hant": "瓦朗索勒薰衣草"
       },
       "description": {
         "en": "Provence violet lavender rows swaying in golden-hour breeze toward a stone farmhouse and cypress",
         "en-gb": "Provence violet lavender rows swaying in golden-hour breeze toward a stone farmhouse and cypress",
-        "fr": "Rangs de lavande de Provence ondoyant dans la brise dor\u00e9e vers une bastide en pierre et son cypr\u00e8s",
-        "de": "Lavendelreihen der Provence im goldenen Abendwind mit Steinhaus und Zypresse auf dem H\u00fcgel",
-        "es": "Hileras de lavanda en Provenza mecidas por la brisa dorada hacia una casa de piedra y cipr\u00e9s",
-        "pt": "Fileiras de lavanda na Proven\u00e7a ao vento dourado diante de uma casa de pedra e cipreste",
-        "pt-br": "Fileiras de lavanda na Proven\u00e7a ao vento dourado diante de uma casa de pedra e cipreste",
+        "fr": "Rangs de lavande de Provence ondoyant dans la brise dorée vers une bastide en pierre et son cyprès",
+        "de": "Lavendelreihen der Provence im goldenen Abendwind mit Steinhaus und Zypresse auf dem Hügel",
+        "es": "Hileras de lavanda en Provenza mecidas por la brisa dorada hacia una casa de piedra y ciprés",
+        "pt": "Fileiras de lavanda na Provença ao vento dourado diante de uma casa de pedra e cipreste",
+        "pt-br": "Fileiras de lavanda na Provença ao vento dourado diante de uma casa de pedra e cipreste",
         "it": "Filari di lavanda in Provenza mossi dalla brezza dorata verso un casale in pietra e cipresso",
         "nl": "Paarse lavendelrijen in de Provence wuivend in het gouden avondlicht naar een stenen boerderij",
-        "pl": "Prowansalskie rz\u0119dy lawendy ko\u0142ysz\u0105ce si\u0119 w z\u0142otym wietrze ku kamiennemu domowi i cyprysowi",
-        "ru": "\u0424\u0438\u043e\u043b\u0435\u0442\u043e\u0432\u044b\u0435 \u0440\u044f\u0434\u044b \u043b\u0430\u0432\u0430\u043d\u0434\u044b \u041f\u0440\u043e\u0432\u0430\u043d\u0441\u0430, \u043a\u043e\u043b\u044b\u0448\u0443\u0449\u0438\u0435\u0441\u044f \u043d\u0430 \u0437\u0430\u043a\u0430\u0442\u043d\u043e\u043c \u0432\u0435\u0442\u0440\u0443 \u0443 \u043a\u0430\u043c\u0435\u043d\u043d\u043e\u0433\u043e \u0434\u043e\u043c\u0438\u043a\u0430 \u0438 \u043a\u0438\u043f\u0430\u0440\u0438\u0441\u0430",
-        "tr": "Alt\u0131n saat r\u00fczg\u00e2r\u0131nda ta\u015f \u00e7iftlik evi ve serviye do\u011fru dalgalanan Provence lavanta tarlalar\u0131",
-        "ar": "\u0635\u0641\u0648\u0641 \u0627\u0644\u062e\u0632\u0627\u0645\u0649 \u0627\u0644\u0628\u0646\u0641\u0633\u062c\u064a\u0629 \u0641\u064a \u0628\u0631\u0648\u0641\u0627\u0646\u0633 \u062a\u062a\u0645\u0627\u064a\u0644 \u0641\u064a \u0646\u0633\u064a\u0645 \u0627\u0644\u063a\u0631\u0648\u0628 \u0627\u0644\u0630\u0647\u0628\u064a \u0646\u062d\u0648 \u0645\u0646\u0632\u0644 \u062d\u062c\u0631\u064a \u0648\u0634\u062c\u0631\u0629 \u0633\u0631\u0648",
-        "ja": "\u9ec4\u91d1\u8272\u306e\u5915\u98a8\u306b\u63fa\u308c\u308b\u30d7\u30ed\u30f4\u30a1\u30f3\u30b9\u306e\u30e9\u30d9\u30f3\u30c0\u30fc\u7551\u3068\u77f3\u9020\u308a\u306e\u8fb2\u5bb6\u3001\u4e00\u672c\u306e\u7cf8\u6749",
-        "ko": "\ud669\uae08\ube5b \uc800\ub141 \ubc14\ub78c\uc5d0 \uc77c\ub801\uc774\ub294 \ud504\ub85c\ubc29\uc2a4 \ub77c\ubca4\ub354 \ubc2d\uacfc \ub3cc\uc9d1, \uc0ac\uc774\ud504\ub7ec\uc2a4 \ub098\ubb34",
-        "zh": "\u666e\u7f57\u65fa\u65af\u91d1\u8272\u665a\u98ce\u4e2d\u8d77\u4f0f\u7684\u7d2b\u8272\u85b0\u8863\u8349\u82b1\u6d77\u3001\u77f3\u5c4b\u4e0e\u67cf\u6811",
-        "zh-hant": "\u666e\u7f85\u65fa\u65af\u91d1\u8272\u665a\u98a8\u4e2d\u8d77\u4f0f\u7684\u7d2b\u8272\u85b0\u8863\u8349\u82b1\u6d77\u3001\u77f3\u5c4b\u8207\u67cf\u6a39"
+        "pl": "Prowansalskie rzędy lawendy kołyszące się w złotym wietrze ku kamiennemu domowi i cyprysowi",
+        "ru": "Фиолетовые ряды лаванды Прованса, колышущиеся на закатном ветру у каменного домика и кипариса",
+        "tr": "Altın saat rüzgârında taş çiftlik evi ve serviye doğru dalgalanan Provence lavanta tarlaları",
+        "ar": "صفوف الخزامى البنفسجية في بروفانس تتمايل في نسيم الغروب الذهبي نحو منزل حجري وشجرة سرو",
+        "ja": "黄金色の夕風に揺れるプロヴァンスのラベンダー畑と石造りの農家、一本の糸杉",
+        "ko": "황금빛 저녁 바람에 일렁이는 프로방스 라벤더 밭과 돌집, 사이프러스 나무",
+        "zh": "普罗旺斯金色晚风中起伏的紫色薰衣草花海、石屋与柏树",
+        "zh-hant": "普羅旺斯金色晚風中起伏的紫色薰衣草花海、石屋與柏樹"
       },
       "sizeBytes": 1530514,
       "sha256": "9e7651981facb849c204865f99c9f13adb90340c1b41f2c9d84adbbb4f6ffeff",
-      "updatedUtc": "2026-12-12T16:25:09Z"
+      "updatedUtc": "2026-12-12T16:25:09Z",
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_valensole_lavender.webp"
     },
     {
       "id": "lofoten_aurora",
@@ -1156,36 +1187,37 @@
         "it": "Aurora alle Lofoten",
         "nl": "Lofoten-noorderlicht",
         "pl": "Zorza na Lofotach",
-        "ru": "\u0421\u0438\u044f\u043d\u0438\u0435 \u041b\u043e\u0444\u043e\u0442\u0435\u043d",
-        "tr": "Lofoten Kutup I\u015f\u0131klar\u0131",
-        "ar": "\u0634\u0641\u0642 \u0644\u0648\u0641\u0648\u062a\u0646 \u0627\u0644\u0642\u0637\u0628\u064a",
-        "ja": "\u30ed\u30d5\u30a9\u30fc\u30c6\u30f3\u306e\u30aa\u30fc\u30ed\u30e9",
-        "ko": "\ub85c\ud3ec\ud150 \uc624\ub85c\ub77c",
-        "zh": "\u7f57\u5f17\u6566\u6781\u5149\u6e56",
-        "zh-hant": "\u7f85\u5f17\u6566\u6975\u5149\u6e56"
+        "ru": "Сияние Лофотен",
+        "tr": "Lofoten Kutup Işıkları",
+        "ar": "شفق لوفوتن القطبي",
+        "ja": "ロフォーテンのオーロラ",
+        "ko": "로포텐 오로라",
+        "zh": "罗弗敦极光湖",
+        "zh-hant": "羅弗敦極光湖"
       },
       "description": {
         "en": "Snow-dusted Arctic peaks and rippling northern lights mirrored in a quiet half-frozen glacial lake",
         "en-gb": "Snow-dusted Arctic peaks and rippling northern lights mirrored in a quiet half-frozen glacial lake",
-        "fr": "Sommets arctiques enneig\u00e9s et aurores bor\u00e9ales ondulantes refl\u00e9t\u00e9es dans un lac glaciaire calme",
+        "fr": "Sommets arctiques enneigés et aurores boréales ondulantes reflétées dans un lac glaciaire calme",
         "de": "Verschneite arktische Gipfel und tanzende Nordlichter gespiegelt in einem ruhigen Gletschersee",
-        "es": "Picos \u00e1rticos nevados y auroras boreales ondulantes reflejadas en un lago glaciar semihelado",
-        "pt": "Picos \u00e1rticos nevados e auroras boreais refletidas em um tranquilo lago glacial semicongelado",
-        "pt-br": "Picos \u00e1rticos nevados e auroras boreais refletidas em um tranquilo lago glacial semicongelado",
+        "es": "Picos árticos nevados y auroras boreales ondulantes reflejadas en un lago glaciar semihelado",
+        "pt": "Picos árticos nevados e auroras boreais refletidas em um tranquilo lago glacial semicongelado",
+        "pt-br": "Picos árticos nevados e auroras boreais refletidas em um tranquilo lago glacial semicongelado",
         "it": "Vette artiche innevate e aurore boreali ondeggianti riflesse in un quieto lago glaciale",
         "nl": "Besneeuwde arctische toppen en golvend noorderlicht weerspiegeld in een stil gletsjermeer",
-        "pl": "O\u015bnie\u017cone arktyczne szczyty i faluj\u0105ca zorza polarna odbita w cichym jeziorze lodowcowym",
-        "ru": "\u0417\u0430\u0441\u043d\u0435\u0436\u0435\u043d\u043d\u044b\u0435 \u0430\u0440\u043a\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u0432\u0435\u0440\u0448\u0438\u043d\u044b \u0438 \u043f\u0435\u0440\u0435\u043b\u0438\u0432\u0430\u044e\u0449\u0435\u0435\u0441\u044f \u0441\u0435\u0432\u0435\u0440\u043d\u043e\u0435 \u0441\u0438\u044f\u043d\u0438\u0435 \u0432 \u0437\u0435\u0440\u043a\u0430\u043b\u0435 \u043b\u0435\u0434\u043d\u0438\u043a\u043e\u0432\u043e\u0433\u043e \u043e\u0437\u0435\u0440\u0430",
-        "tr": "Yar\u0131 donmu\u015f buzul g\u00f6l\u00fcnde yans\u0131yan karl\u0131 Arktik zirveler ve dalgalanan kuzey \u0131\u015f\u0131klar\u0131",
-        "ar": "\u0642\u0645\u0645 \u0642\u0637\u0628\u064a\u0629 \u0645\u0643\u0633\u0648\u0629 \u0628\u0627\u0644\u062b\u0644\u062c \u0648\u0634\u0641\u0642 \u0642\u0637\u0628\u064a \u0645\u062a\u0645\u0648\u062c \u064a\u0646\u0639\u0643\u0633 \u0639\u0644\u0649 \u0628\u062d\u064a\u0631\u0629 \u062c\u0644\u064a\u062f\u064a\u0629 \u0647\u0627\u062f\u0626\u0629 \u0634\u0628\u0647 \u0645\u062a\u062c\u0645\u062f\u0629",
-        "ja": "\u96ea\u3092\u9802\u3044\u305f\u5317\u6975\u570f\u306e\u5cf0\u3005\u3068\u9759\u304b\u306a\u6c37\u6cb3\u6e56\u306b\u6620\u308a\u8fbc\u3080\u63fa\u3089\u3081\u304f\u30aa\u30fc\u30ed\u30e9",
-        "ko": "\ub208 \ub36e\uc778 \ubd81\uadf9 \ubd09\uc6b0\ub9ac\uc640 \ubc18\ucbe4 \uc5b8 \ube59\ud558 \ud638\uc218\uc5d0 \ube44\uce58\ub294 \uc77c\ub801\uc774\ub294 \uc624\ub85c\ub77c",
-        "zh": "\u8986\u96ea\u5317\u6781\u5c71\u5cf0\u3001\u821e\u52a8\u6781\u5149\u4e0e\u534a\u51bb\u51b0\u5ddd\u6e56\u9762\u7684\u9759\u8c27\u5012\u5f71",
-        "zh-hant": "\u8986\u96ea\u5317\u6975\u5c71\u5cf0\u3001\u821e\u52d5\u6975\u5149\u8207\u534a\u51cd\u51b0\u5ddd\u6e56\u9762\u7684\u975c\u8b10\u5012\u5f71"
+        "pl": "Ośnieżone arktyczne szczyty i falująca zorza polarna odbita w cichym jeziorze lodowcowym",
+        "ru": "Заснеженные арктические вершины и переливающееся северное сияние в зеркале ледникового озера",
+        "tr": "Yarı donmuş buzul gölünde yansıyan karlı Arktik zirveler ve dalgalanan kuzey ışıkları",
+        "ar": "قمم قطبية مكسوة بالثلج وشفق قطبي متموج ينعكس على بحيرة جليدية هادئة شبه متجمدة",
+        "ja": "雪を頂いた北極圏の峰々と静かな氷河湖に映り込む揺らめくオーロラ",
+        "ko": "눈 덮인 북극 봉우리와 반쯤 언 빙하 호수에 비치는 일렁이는 오로라",
+        "zh": "覆雪北极山峰、舞动极光与半冻冰川湖面的静谧倒影",
+        "zh-hant": "覆雪北極山峰、舞動極光與半凍冰川湖面的靜謐倒影"
       },
       "sizeBytes": 1496636,
       "sha256": "267af254430009b97c866f15f6165985c28ad1fd23aa7cea17933c10e020c1b4",
-      "updatedUtc": "2026-12-12T16:25:09Z"
+      "updatedUtc": "2026-12-12T16:25:09Z",
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_lofoten_aurora.webp"
     },
     {
       "id": "torres_del_paine",
@@ -1210,36 +1242,37 @@
         "it": "Torres del Paine",
         "nl": "Torres del Paine",
         "pl": "Torres del Paine",
-        "ru": "\u0422\u043e\u0440\u0440\u0435\u0441-\u0434\u0435\u043b\u044c-\u041f\u0430\u0439\u043d\u0435",
+        "ru": "Торрес-дель-Пайне",
         "tr": "Torres del Paine",
-        "ar": "\u062a\u0648\u0631\u064a\u0633 \u062f\u064a\u0644 \u0628\u0627\u064a\u0646",
-        "ja": "\u30c8\u30fc\u30ec\u30b9\u30fb\u30c7\u30eb\u30fb\u30d1\u30a4\u30cd",
-        "ko": "\ud1a0\ub808\uc2a4 \ub378 \ud30c\uc774\ub124",
-        "zh": "\u767e\u5185\u56fd\u5bb6\u516c\u56ed",
-        "zh-hant": "\u767e\u5167\u570b\u5bb6\u516c\u5712"
+        "ar": "توريس ديل باين",
+        "ja": "トーレス・デル・パイネ",
+        "ko": "토레스 델 파이네",
+        "zh": "百内国家公园",
+        "zh-hant": "百內國家公園"
       },
       "description": {
         "en": "Granite towers over a turquoise Patagonian lake with streaming peak clouds, golden wind grass, and guanacos",
         "en-gb": "Granite towers over a turquoise Patagonian lake with streaming peak clouds, golden wind grass, and guanacos",
-        "fr": "Tours de granit sur un lac turquoise de Patagonie, nuages d\u00e9chir\u00e9s, herbes dor\u00e9es et guanacos",
-        "de": "Granitt\u00fcrme \u00fcber t\u00fcrkisfarbenem See in Patagonien mit Gipfelwolken, goldenem Steppengras und Guanakos",
+        "fr": "Tours de granit sur un lac turquoise de Patagonie, nuages déchirés, herbes dorées et guanacos",
+        "de": "Granittürme über türkisfarbenem See in Patagonien mit Gipfelwolken, goldenem Steppengras und Guanakos",
         "es": "Torres de granito sobre un lago turquesa en la Patagonia con nubes veloces, pasto dorado y guanacos",
-        "pt": "Torres de granito sobre lago turquesa na Patag\u00f4nia com nuvens nos picos, relva dourada e guanacos",
-        "pt-br": "Torres de granito sobre lago turquesa na Patag\u00f4nia com nuvens nos picos, relva dourada e guanacos",
+        "pt": "Torres de granito sobre lago turquesa na Patagônia com nuvens nos picos, relva dourada e guanacos",
+        "pt-br": "Torres de granito sobre lago turquesa na Patagônia com nuvens nos picos, relva dourada e guanacos",
         "it": "Torri di granito su un lago turchese in Patagonia con nuvole sulle cime, erba dorata e guanachi",
-        "nl": "Granieten torens boven een turquoise meer in Patagoni\u00eb met jagende bergwolken, goud gras en guanaco's",
-        "pl": "Granitowe wie\u017ce nad turkusowym jeziorem w Patagonii z chmurami, z\u0142ot\u0105 traw\u0105 i gwanako",
-        "ru": "\u0413\u0440\u0430\u043d\u0438\u0442\u043d\u044b\u0435 \u0431\u0430\u0448\u043d\u0438 \u043d\u0430\u0434 \u0431\u0438\u0440\u044e\u0437\u043e\u0432\u044b\u043c \u043e\u0437\u0435\u0440\u043e\u043c \u041f\u0430\u0442\u0430\u0433\u043e\u043d\u0438\u0438 \u0441 \u043b\u0435\u0442\u044f\u0449\u0438\u043c\u0438 \u043e\u0431\u043b\u0430\u043a\u0430\u043c\u0438, \u0437\u043e\u043b\u043e\u0442\u043e\u0439 \u0442\u0440\u0430\u0432\u043e\u0439 \u0438 \u0433\u0443\u0430\u043d\u0430\u043a\u043e",
-        "tr": "Turkuaz Patagonya g\u00f6l\u00fc \u00fczerinde granit kuleler, zirve bulutlar\u0131, alt\u0131n otlar ve guanakolar",
-        "ar": "\u0623\u0628\u0631\u0627\u062c \u0627\u0644\u062c\u0631\u0627\u0646\u064a\u062a \u0641\u0648\u0642 \u0628\u062d\u064a\u0631\u0629 \u0641\u064a\u0631\u0648\u0632\u064a\u0629 \u0641\u064a \u0628\u0627\u062a\u0627\u063a\u0648\u0646\u064a\u0627 \u0645\u0639 \u0633\u062d\u0628 \u0627\u0644\u0642\u0645\u0645 \u0648\u0627\u0644\u0639\u0634\u0628 \u0627\u0644\u0630\u0647\u0628\u064a \u0648\u0627\u0644\u063a\u0648\u0627\u0646\u0627\u0643\u0648",
-        "ja": "\u30bf\u30fc\u30b3\u30a4\u30ba\u30d6\u30eb\u30fc\u306e\u6e56\u306b\u305d\u3073\u3048\u308b\u82b1\u5d17\u5ca9\u306e\u5cf0\u3005\u3001\u6d41\u308c\u308b\u96f2\u3068\u98a8\u306b\u63fa\u308c\u308b\u8349\u539f\u3001\u30b0\u30a2\u30ca\u30b3",
-        "ko": "\ud130\ud0a4\uc0c9 \ud30c\ud0c0\uace0\ub2c8\uc544 \ud638\uc218 \uc704 \ud654\uac15\uc554 \ubd09\uc6b0\ub9ac, \ud750\ub974\ub294 \uad6c\ub984\uacfc \uae08\ube5b \ucd08\uc6d0, \uacfc\ub098\ucf54",
-        "zh": "\u5df4\u5854\u54e5\u5c3c\u4e9a\u78a7\u84dd\u51b0\u6e56\u4e4b\u4e0a\u7684\u82b1\u5c97\u5ca9\u5c16\u5cf0\u3001\u98de\u4e91\u3001\u91d1\u8349\u4e0e\u6f2b\u6b65\u7f8a\u9a7c",
-        "zh-hant": "\u5df4\u5854\u54e5\u5c3c\u4e9e\u78a7\u85cd\u51b0\u6e56\u4e4b\u4e0a\u7684\u82b1\u5d17\u5ca9\u5c16\u5cf0\u3001\u98db\u96f2\u3001\u91d1\u8349\u8207\u6f2b\u6b65\u7f8a\u99dd"
+        "nl": "Granieten torens boven een turquoise meer in Patagonië met jagende bergwolken, goud gras en guanaco's",
+        "pl": "Granitowe wieże nad turkusowym jeziorem w Patagonii z chmurami, złotą trawą i gwanako",
+        "ru": "Гранитные башни над бирюзовым озером Патагонии с летящими облаками, золотой травой и гуанако",
+        "tr": "Turkuaz Patagonya gölü üzerinde granit kuleler, zirve bulutları, altın otlar ve guanakolar",
+        "ar": "أبراج الجرانيت فوق بحيرة فيروزية في باتاغونيا مع سحب القمم والعشب الذهبي والغواناكو",
+        "ja": "ターコイズブルーの湖にそびえる花崗岩の峰々、流れる雲と風に揺れる草原、グアナコ",
+        "ko": "터키색 파타고니아 호수 위 화강암 봉우리, 흐르는 구름과 금빛 초원, 과나코",
+        "zh": "巴塔哥尼亚碧蓝冰湖之上的花岗岩尖峰、飞云、金草与漫步羊驼",
+        "zh-hant": "巴塔哥尼亞碧藍冰湖之上的花崗岩尖峰、飛雲、金草與漫步羊駝"
       },
       "sizeBytes": 1832229,
       "sha256": "2b45d8bddfc82e1962ecd256f9302de636f5ba4eb0e277d857836d041bf331af",
-      "updatedUtc": "2026-12-13T01:10:20Z"
+      "updatedUtc": "2026-12-13T01:10:20Z",
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_torres_del_paine.webp"
     },
     {
       "id": "deep_ocean",
@@ -1261,41 +1294,42 @@
       "title": {
         "en": "Deep Ocean",
         "en-gb": "Deep Ocean",
-        "fr": "Oc\u00e9an Profond",
+        "fr": "Océan Profond",
         "de": "Tiefsee",
-        "es": "Oc\u00e9ano Profundo",
+        "es": "Océano Profundo",
         "pt": "Oceano Profundo",
         "pt-br": "Oceano Profundo",
         "it": "Oceano Profondo",
         "nl": "Diepe Oceaan",
-        "pl": "G\u0142\u0119boki Ocean",
-        "ru": "\u0413\u043b\u0443\u0431\u043e\u043a\u0438\u0439 \u043e\u043a\u0435\u0430\u043d",
+        "pl": "Głęboki Ocean",
+        "ru": "Глубокий океан",
         "tr": "Derin Okyanus",
-        "ar": "\u0627\u0644\u0645\u062d\u064a\u0637 \u0627\u0644\u0639\u0645\u064a\u0642",
-        "ja": "\u6df1\u6d77\u30aa\u30fc\u30b7\u30e3\u30f3",
-        "ko": "\uae4a\uc740 \ubc14\ub2e4",
-        "zh": "\u6df1\u6d77\u851a\u84dd",
-        "zh-hant": "\u6df1\u6d77\u851a\u85cd"
+        "ar": "المحيط العميق",
+        "ja": "深海オーシャン",
+        "ko": "깊은 바다",
+        "zh": "深海蔚蓝",
+        "zh-hant": "深海蔚藍"
       },
       "description": {
         "en": "Sunlit cobalt pelagic depths with drifting caustic rays, gliding dolphins, a patrolling reef shark, and shimmering schools of small fish",
         "en-gb": "Sunlit cobalt pelagic depths with drifting caustic rays, gliding dolphins, a patrolling reef shark, and shimmering schools of small fish",
-        "fr": "Profondeurs p\u00e9lagiques baign\u00e9es de rayons marins, dauphins en glisse, requin de r\u00e9cif et bancs de petits poissons scintillants",
-        "de": "Sonnendurchflutete kobaltblaue Tiefsee mit tanzenden Lichtstrahlen, gleitenden Delfinen, Riffhai und glitzernden Fischschw\u00e4rmen",
-        "es": "Profundidades pel\u00e1gicas azul cobalto con rayos de sol, delfines, un tibur\u00f3n de arrecife y bancos de peque\u00f1os peces brillantes",
-        "pt": "Profundezas oce\u00e2nicas azul-cobalto com raios de sol, golfinhos, tubar\u00e3o-de-recife e cardumes cintilantes de pequenos peixes",
-        "pt-br": "Profundezas oce\u00e2nicas azul-cobalto com raios de sol, golfinhos, tubar\u00e3o-de-recife e cardumes cintilantes de pequenos peixes",
-        "it": "Profondit\u00e0 pelagiche blu cobalto con raggi di luce, delfini, uno squalo di barriera e banchi scintillanti di piccoli pesci",
+        "fr": "Profondeurs pélagiques baignées de rayons marins, dauphins en glisse, requin de récif et bancs de petits poissons scintillants",
+        "de": "Sonnendurchflutete kobaltblaue Tiefsee mit tanzenden Lichtstrahlen, gleitenden Delfinen, Riffhai und glitzernden Fischschwärmen",
+        "es": "Profundidades pelágicas azul cobalto con rayos de sol, delfines, un tiburón de arrecife y bancos de pequeños peces brillantes",
+        "pt": "Profundezas oceânicas azul-cobalto com raios de sol, golfinhos, tubarão-de-recife e cardumes cintilantes de pequenos peixes",
+        "pt-br": "Profundezas oceânicas azul-cobalto com raios de sol, golfinhos, tubarão-de-recife e cardumes cintilantes de pequenos peixes",
+        "it": "Profondità pelagiche blu cobalto con raggi di luce, delfini, uno squalo di barriera e banchi scintillanti di piccoli pesci",
         "nl": "Zonverlichte kobaltblauwe oceaandiepten met lichtstralen, glijdende dolfijnen, een rifhaai en glinsterende scholen kleine vissen",
-        "pl": "S\u0142oneczne kobaltowe g\u0142\u0119biny oceanu ze smugami \u015bwiat\u0142a, p\u0142yn\u0105cymi delfinami, rekinem rafowym i \u0142awicami ma\u0142ych ryb",
-        "ru": "\u0421\u043e\u043b\u043d\u0435\u0447\u043d\u044b\u0435 \u043a\u043e\u0431\u0430\u043b\u044c\u0442\u043e\u0432\u044b\u0435 \u0433\u043b\u0443\u0431\u0438\u043d\u044b \u043e\u043a\u0435\u0430\u043d\u0430 \u0441 \u043b\u0443\u0447\u0430\u043c\u0438 \u0441\u0432\u0435\u0442\u0430, \u043f\u043b\u044b\u0432\u0443\u0449\u0438\u043c\u0438 \u0434\u0435\u043b\u044c\u0444\u0438\u043d\u0430\u043c\u0438, \u0440\u0438\u0444\u043e\u0432\u043e\u0439 \u0430\u043a\u0443\u043b\u043e\u0439 \u0438 \u0441\u0442\u0430\u0439\u043a\u0430\u043c\u0438 \u043c\u0435\u043b\u043a\u0438\u0445 \u0440\u044b\u0431",
-        "tr": "G\u00fcne\u015f \u0131\u015f\u0131nlar\u0131yla ayd\u0131nlanan derin okyanus, s\u00fcz\u00fclen yunuslar, resif k\u00f6pekbal\u0131\u011f\u0131 ve par\u0131ldayan k\u00fc\u00e7\u00fck bal\u0131k s\u00fcr\u00fcleri",
-        "ar": "\u0623\u0639\u0645\u0627\u0642 \u0627\u0644\u0645\u062d\u064a\u0637 \u0627\u0644\u0632\u0631\u0642\u0627\u0621 \u0627\u0644\u0645\u0636\u0627\u0621\u0629 \u0628\u0623\u0634\u0639\u0629 \u0627\u0644\u0634\u0645\u0633 \u0645\u0639 \u0627\u0644\u062f\u0644\u0627\u0641\u064a\u0646 \u0627\u0644\u0633\u0627\u0628\u062d\u0629 \u0648\u0642\u0631\u0634 \u0627\u0644\u0634\u0639\u0627\u0628 \u0648\u0623\u0633\u0631\u0627\u0628 \u0627\u0644\u0623\u0633\u0645\u0627\u0643 \u0627\u0644\u0635\u063a\u064a\u0631\u0629 \u0627\u0644\u0645\u062a\u0644\u0623\u0644\u0626\u0629",
-        "ja": "\u5149\u306e\u30ab\u30fc\u30c6\u30f3\u304c\u5dee\u3057\u8fbc\u3080\u30b3\u30d0\u30eb\u30c8\u30d6\u30eb\u30fc\u306e\u6d77\u539f\u3001\u512a\u96c5\u306b\u6cf3\u3050\u30a4\u30eb\u30ab\u3001\u56de\u904a\u3059\u308b\u30b5\u30e1\u3001\u304d\u3089\u3081\u304f\u5c0f\u9b5a\u306e\u7fa4\u308c",
-        "ko": "\ud587\uc0b4\uc774 \uc3df\uc544\uc9c0\ub294 \ucf54\ubc1c\ud2b8\ube5b \uae4a\uc740 \ubc14\ub2e4, \uc720\uc601\ud558\ub294 \ub3cc\uace0\ub798\uc640 \uc554\ucd08 \uc0c1\uc5b4, \ubc18\uc9dd\uc774\ub294 \uc791\uc740 \ubb3c\uace0\uae30 \ub5bc",
-        "zh": "\u9633\u5149\u7a7f\u900f\u6e5b\u84dd\u6df1\u6d77\uff0c\u6ce2\u5149\u7cbc\u7cbc\u95f4\u6d77\u8c5a\u4f18\u96c5\u6e38\u5f0b\u3001\u7901\u9ca8\u4ece\u5bb9\u5de1\u6e38\u3001\u6210\u7fa4\u94f6\u8272\u5c0f\u9c7c\u7075\u52a8\u7a7f\u68ad",
-        "zh-hant": "\u967d\u5149\u7a7f\u900f\u6e5b\u85cd\u6df1\u6d77\uff0c\u6ce2\u5149\u7cbc\u7cbc\u9593\u6d77\u8c5a\u512a\u96c5\u6e38\u5f0b\u3001\u7901\u9bca\u5f9e\u5bb9\u5de1\u6e38\u3001\u6210\u7fa4\u9280\u8272\u5c0f\u9b5a\u9748\u52d5\u7a7f\u68ad"
-      }
+        "pl": "Słoneczne kobaltowe głębiny oceanu ze smugami światła, płynącymi delfinami, rekinem rafowym i ławicami małych ryb",
+        "ru": "Солнечные кобальтовые глубины океана с лучами света, плывущими дельфинами, рифовой акулой и стайками мелких рыб",
+        "tr": "Güneş ışınlarıyla aydınlanan derin okyanus, süzülen yunuslar, resif köpekbalığı ve parıldayan küçük balık sürüleri",
+        "ar": "أعماق المحيط الزرقاء المضاءة بأشعة الشمس مع الدلافين السابحة وقرش الشعاب وأسراب الأسماك الصغيرة المتلألئة",
+        "ja": "光のカーテンが差し込むコバルトブルーの海原、優雅に泳ぐイルカ、回遊するサメ、きらめく小魚の群れ",
+        "ko": "햇살이 쏟아지는 코발트빛 깊은 바다, 유영하는 돌고래와 암초 상어, 반짝이는 작은 물고기 떼",
+        "zh": "阳光穿透湛蓝深海，波光粼粼间海豚优雅游弋、礁鲨从容巡游、成群银色小鱼灵动穿梭",
+        "zh-hant": "陽光穿透湛藍深海，波光粼粼間海豚優雅游弋、礁鯊從容巡游、成群銀色小魚靈動穿梭"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_deep_ocean.webp"
     },
     {
       "id": "kek_lok_si",
@@ -1325,33 +1359,34 @@
         "it": "Lanterne di Kek Lok Si",
         "nl": "Kek Lok Si-lantaarns",
         "pl": "Lampiony Kek Lok Si",
-        "ru": "\u0424\u043e\u043d\u0430\u0440\u0438 \u041a\u0435\u043a \u041b\u043e\u043a \u0421\u0438",
+        "ru": "Фонари Кек Лок Си",
         "tr": "Kek Lok Si Fenerleri",
-        "ar": "\u0641\u0648\u0627\u0646\u064a\u0633 \u0645\u0639\u0628\u062f \u0643\u064a\u0643 \u0644\u0648\u0643 \u0633\u064a",
-        "ja": "\u6975\u697d\u5bfa\u306e\u30e9\u30f3\u30bf\u30f3",
-        "ko": "\uadf9\ub77d\uc0ac \ub4f1\ubd88",
-        "zh": "\u69df\u57ce\u6781\u4e50\u5bfa",
-        "zh-hant": "\u6ab3\u57ce\u6975\u6a02\u5bfa"
+        "ar": "فوانيس معبد كيك لوك سي",
+        "ja": "極楽寺のランタン",
+        "ko": "극락사 등불",
+        "zh": "槟城极乐寺",
+        "zh-hant": "檳城極樂寺"
       },
       "description": {
         "en": "Penang's hillside temple aglow with thousands of red and gold Lunar New Year lanterns, swaying palms, incense wisps, and distant twilight fireworks",
         "en-gb": "Penang's hillside temple aglow with thousands of red and gold Lunar New Year lanterns, swaying palms, incense wisps, and distant twilight fireworks",
-        "fr": "Temple \u00e0 flanc de colline \u00e0 Penang illumin\u00e9 de milliers de lanternes rouges et dor\u00e9es du Nouvel An lunaire, palmiers, encens et feux d'artifice lointains",
-        "de": "Penangs H\u00fcgeltempel im Licht tausender rot-goldener Neujahrslaternen, wiegender Palmen, Weihrauchschwaden und ferner Feuerwerke",
-        "es": "Templo en la ladera de Penang iluminado con miles de faroles rojos y dorados de A\u00f1o Nuevo Lunar, palmeras, incienso y fuegos artificiales lejanos",
+        "fr": "Temple à flanc de colline à Penang illuminé de milliers de lanternes rouges et dorées du Nouvel An lunaire, palmiers, encens et feux d'artifice lointains",
+        "de": "Penangs Hügeltempel im Licht tausender rot-goldener Neujahrslaternen, wiegender Palmen, Weihrauchschwaden und ferner Feuerwerke",
+        "es": "Templo en la ladera de Penang iluminado con miles de faroles rojos y dorados de Año Nuevo Lunar, palmeras, incienso y fuegos artificiales lejanos",
         "pt": "Templo na encosta de Penang iluminado por milhares de lanternas vermelhas e douradas do Ano Novo Lunar, palmeiras, incenso e fogos distantes",
         "pt-br": "Templo na encosta de Penang iluminado por milhares de lanternas vermelhas e douradas do Ano Novo Lunar, palmeiras, incenso e fogos distantes",
         "it": "Tempio collinare di Penang illuminato da migliaia di lanterne rosse e dorate del Capodanno lunare, palme, incenso e fuochi d'artificio lontani",
         "nl": "Heuveltempel in Penang verlicht door duizenden rood-gouden nieuwjaarslantaarns, wuivende palmen, wierook en vuurwerk in de verte",
-        "pl": "\u015awi\u0105tynia na wzg\u00f3rzu w Penang roz\u015bwietlona tysi\u0105cami czerwono-z\u0142otych lampion\u00f3w Nowego Roku Ksi\u0119\u017cycowego, palmami, kadzid\u0142em i dalekimi fajerwerkami",
-        "ru": "\u0425\u0440\u0430\u043c \u043d\u0430 \u0441\u043a\u043b\u043e\u043d\u0435 \u0445\u043e\u043b\u043c\u0430 \u0432 \u041f\u0435\u043d\u0430\u043d\u0433\u0435 \u0432 \u0441\u0438\u044f\u043d\u0438\u0438 \u0442\u044b\u0441\u044f\u0447 \u043a\u0440\u0430\u0441\u043d\u043e-\u0437\u043e\u043b\u043e\u0442\u044b\u0445 \u043d\u043e\u0432\u043e\u0433\u043e\u0434\u043d\u0438\u0445 \u0444\u043e\u043d\u0430\u0440\u0435\u0439, \u0441 \u043a\u043e\u043b\u044b\u0448\u0443\u0449\u0438\u043c\u0438\u0441\u044f \u043f\u0430\u043b\u044c\u043c\u0430\u043c\u0438, \u0434\u044b\u043c\u043a\u043e\u043c \u0431\u043b\u0430\u0433\u043e\u0432\u043e\u043d\u0438\u0439 \u0438 \u0434\u0430\u043b\u0451\u043a\u0438\u043c\u0438 \u0441\u0430\u043b\u044e\u0442\u0430\u043c\u0438",
-        "tr": "Penang'\u0131n yama\u00e7 tap\u0131na\u011f\u0131nda binlerce k\u0131rm\u0131z\u0131-alt\u0131n Ay Yeni Y\u0131l\u0131 feneri, sal\u0131nan palmiyeler, t\u00fcts\u00fc duman\u0131 ve uzak havai fi\u015fekler",
-        "ar": "\u0645\u0639\u0628\u062f \u062a\u0644\u0629 \u0628\u064a\u0646\u0627\u0646\u063a \u0627\u0644\u0645\u062a\u0648\u0647\u062c \u0628\u0622\u0644\u0627\u0641 \u0627\u0644\u0641\u0648\u0627\u0646\u064a\u0633 \u0627\u0644\u062d\u0645\u0631\u0627\u0621 \u0648\u0627\u0644\u0630\u0647\u0628\u064a\u0629 \u0644\u0644\u0639\u0627\u0645 \u0627\u0644\u0642\u0645\u0631\u064a \u0627\u0644\u062c\u062f\u064a\u062f \u0645\u0639 \u0627\u0644\u0646\u062e\u064a\u0644 \u0627\u0644\u0645\u062a\u0645\u0627\u064a\u0644 \u0648\u0627\u0644\u0628\u062e\u0648\u0631 \u0648\u0627\u0644\u0623\u0644\u0639\u0627\u0628 \u0627\u0644\u0646\u0627\u0631\u064a\u0629 \u0627\u0644\u0628\u0639\u064a\u062f\u0629",
-        "ja": "\u5e7e\u5343\u3082\u306e\u7d05\u3068\u91d1\u306e\u6625\u7bc0\u30e9\u30f3\u30bf\u30f3\u304c\u706f\u308b\u30da\u30ca\u30f3\u306e\u4e18\u306e\u5bfa\u9662\u3001\u63fa\u308c\u308b\u6930\u5b50\u3001\u7acb\u3061\u6607\u308b\u7dda\u9999\u306e\u7159\u3068\u9060\u304f\u306e\u82b1\u706b",
-        "ko": "\uc218\ucc9c \uac1c\uc758 \ubd89\uace0 \ud669\uae08\ube5b \uc124\ub0a0 \ub4f1\ubd88\ub85c \ube5b\ub098\ub294 \ud398\ub0ad \uc5b8\ub355 \uc0ac\uc6d0, \ud754\ub4e4\ub9ac\ub294 \uc57c\uc790\uc218, \ud5a5 \uc5f0\uae30\uc640 \uba40\ub9ac\uc11c \ud130\uc9c0\ub294 \ubd88\uaf43\ub180\uc774",
-        "zh": "\u69df\u57ce\u5c71\u5761\u4e0a\u7684\u6781\u4e50\u5bfa\u4e07\u76cf\u7ea2\u91d1\u82b1\u706f\u9f50\u660e\uff0c\u6930\u5f71\u6447\u66f3\u3001\u9999\u70df\u8885\u8885\uff0c\u8fdc\u65b9\u591c\u7a7a\u793c\u82b1\u7efd\u653e",
-        "zh-hant": "\u6ab3\u57ce\u5c71\u5761\u4e0a\u7684\u6975\u6a02\u5bfa\u842c\u76de\u7d05\u91d1\u82b1\u71c8\u9f4a\u660e\uff0c\u6930\u5f71\u6416\u66f3\u3001\u9999\u7159\u88ca\u88ca\uff0c\u9060\u65b9\u591c\u7a7a\u79ae\u82b1\u7dbb\u653e"
-      }
+        "pl": "Świątynia na wzgórzu w Penang rozświetlona tysiącami czerwono-złotych lampionów Nowego Roku Księżycowego, palmami, kadzidłem i dalekimi fajerwerkami",
+        "ru": "Храм на склоне холма в Пенанге в сиянии тысяч красно-золотых новогодних фонарей, с колышущимися пальмами, дымком благовоний и далёкими салютами",
+        "tr": "Penang'ın yamaç tapınağında binlerce kırmızı-altın Ay Yeni Yılı feneri, salınan palmiyeler, tütsü dumanı ve uzak havai fişekler",
+        "ar": "معبد تلة بينانغ المتوهج بآلاف الفوانيس الحمراء والذهبية للعام القمري الجديد مع النخيل المتمايل والبخور والألعاب النارية البعيدة",
+        "ja": "幾千もの紅と金の春節ランタンが灯るペナンの丘の寺院、揺れる椰子、立ち昇る線香の煙と遠くの花火",
+        "ko": "수천 개의 붉고 황금빛 설날 등불로 빛나는 페낭 언덕 사원, 흔들리는 야자수, 향 연기와 멀리서 터지는 불꽃놀이",
+        "zh": "槟城山坡上的极乐寺万盏红金花灯齐明，椰影摇曳、香烟袅袅，远方夜空礼花绽放",
+        "zh-hant": "檳城山坡上的極樂寺萬盞紅金花燈齊明，椰影搖曳、香煙裊裊，遠方夜空禮花綻放"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kek_lok_si.webp"
     },
     {
       "id": "hoi_an",
@@ -1373,41 +1408,42 @@
       "title": {
         "en": "Hoi An Lantern River",
         "en-gb": "Hoi An Lantern River",
-        "fr": "Rivi\u00e8re aux Lanternes de H\u1ed9i An",
-        "de": "Laternenfluss von H\u1ed9i An",
-        "es": "R\u00edo de Faroles de H\u1ed9i An",
-        "pt": "Rio das Lanternas de H\u1ed9i An",
-        "pt-br": "Rio das Lanternas de H\u1ed9i An",
-        "it": "Fiume delle Lanterne di H\u1ed9i An",
-        "nl": "Lantaarnrivier van H\u1ed9i An",
-        "pl": "Rzeka Lampion\u00f3w w H\u1ed9i An",
-        "ru": "\u0420\u0435\u043a\u0430 \u0444\u043e\u043d\u0430\u0440\u0435\u0439 \u0425\u043e\u0439\u0430\u043d\u0430",
-        "tr": "H\u1ed9i An Fener Nehri",
-        "ar": "\u0646\u0647\u0631 \u0627\u0644\u0641\u0648\u0627\u0646\u064a\u0633 \u0641\u064a \u0647\u0648\u064a \u0622\u0646",
-        "ja": "\u30db\u30a4\u30a2\u30f3\u306e\u706f\u7c60\u6d41\u3057",
-        "ko": "\ud638\uc774\uc548 \ub4f1\ubd88 \uac15",
-        "zh": "\u4f1a\u5b89\u706f\u6cb3",
-        "zh-hant": "\u6703\u5b89\u71c8\u6cb3"
+        "fr": "Rivière aux Lanternes de Hội An",
+        "de": "Laternenfluss von Hội An",
+        "es": "Río de Faroles de Hội An",
+        "pt": "Rio das Lanternas de Hội An",
+        "pt-br": "Rio das Lanternas de Hội An",
+        "it": "Fiume delle Lanterne di Hội An",
+        "nl": "Lantaarnrivier van Hội An",
+        "pl": "Rzeka Lampionów w Hội An",
+        "ru": "Река фонарей Хойана",
+        "tr": "Hội An Fener Nehri",
+        "ar": "نهر الفوانيس في هوي آن",
+        "ja": "ホイアンの灯籠流し",
+        "ko": "호이안 등불 강",
+        "zh": "会安灯河",
+        "zh-hant": "會安燈河"
       },
       "description": {
-        "en": "Ochre shophouses strung with glowing T\u1ebft silk lanterns above the rippling Thu Bon River, wooden sampans, and drifting paper lotus candles",
-        "en-gb": "Ochre shophouses strung with glowing T\u1ebft silk lanterns above the rippling Thu Bon River, wooden sampans, and drifting paper lotus candles",
-        "fr": "Maisons ocre orn\u00e9es de lanternes en soie du T\u00eat au-dessus de la rivi\u00e8re Thu B\u1ed3n, sampans en bois et bougies lotus d\u00e9rivantes",
-        "de": "Ockerfarbene Stadth\u00e4user mit leuchtenden T\u1ebft-Seidenlaternen \u00fcber dem kr\u00e4uselnden Thu-B\u1ed3n-Fluss, Holz-Sampans und treibenden Lotuskerzen",
-        "es": "Casas ocre adornadas con faroles de seda del T\u1ebft sobre el ondulante r\u00edo Thu B\u1ed3n, sampanes de madera y velas de loto flotantes",
-        "pt": "Casar\u00f5es ocre enfeitados com lanternas de seda do T\u1ebft sobre o rio Thu B\u1ed3n, sampanas de madeira e velas de l\u00f3tus flutuantes",
-        "pt-br": "Casar\u00f5es ocre enfeitados com lanternas de seda do T\u1ebft sobre o rio Thu B\u1ed3n, sampanas de madeira e velas de l\u00f3tus flutuantes",
-        "it": "Case ocra ornate di lanterne di seta del T\u1ebft sul fiume Thu B\u1ed3n increspato, sampan di legno e candele di loto galleggianti",
-        "nl": "Okergele huizen met gloeiende T\u1ebft-zijdelantaarns boven de kabbelende Thu B\u1ed3n-rivier, houten sampans en drijvende lotuskaarsjes",
-        "pl": "Ochrowe kamienice z jedwabnymi lampionami T\u1ebft nad faluj\u0105c\u0105 rzek\u0105 Thu B\u1ed3n, drewniane sampany i p\u0142yn\u0105ce lampiony lotosowe",
-        "ru": "\u041e\u0445\u0440\u0438\u0441\u0442\u044b\u0435 \u0434\u043e\u043c\u0430 \u0441 \u0448\u0451\u043b\u043a\u043e\u0432\u044b\u043c\u0438 \u0444\u043e\u043d\u0430\u0440\u044f\u043c\u0438 \u0422\u044d\u0442\u0430 \u043d\u0430\u0434 \u0440\u044f\u0431\u044c\u044e \u0440\u0435\u043a\u0438 \u0422\u0445\u0443\u0431\u043e\u043d, \u0434\u0435\u0440\u0435\u0432\u044f\u043d\u043d\u044b\u0435 \u0441\u0430\u043c\u043f\u0430\u043d\u044b \u0438 \u043f\u043b\u044b\u0432\u0443\u0449\u0438\u0435 \u0431\u0443\u043c\u0430\u0436\u043d\u044b\u0435 \u043b\u043e\u0442\u043e\u0441\u044b \u0441\u043e \u0441\u0432\u0435\u0447\u0430\u043c\u0438",
-        "tr": "Dalgalanan Thu B\u1ed3n Nehri \u00fczerinde parlayan T\u1ebft ipek fenerleriyle s\u00fcsl\u00fc evler, ah\u015fap sampanlar ve s\u00fcz\u00fclen k\u00e2\u011f\u0131t nil\u00fcfer mumlar\u0131",
-        "ar": "\u0645\u0646\u0627\u0632\u0644 \u0647\u0648\u064a \u0622\u0646 \u0627\u0644\u0635\u0641\u0631\u0627\u0621 \u0627\u0644\u0645\u0632\u064a\u0646\u0629 \u0628\u0641\u0648\u0627\u0646\u064a\u0633 \u0627\u0644\u062d\u0631\u064a\u0631 \u0627\u0644\u0645\u0636\u064a\u0626\u0629 \u0641\u0648\u0642 \u0646\u0647\u0631 \u062b\u0648 \u0628\u0648\u0646 \u0627\u0644\u0645\u062a\u0645\u0648\u062c \u0648\u0642\u0648\u0627\u0631\u0628 \u0627\u0644\u0633\u0627\u0645\u0628\u0627\u0646 \u0648\u0634\u0645\u0648\u0639 \u0627\u0644\u0644\u0648\u062a\u0633 \u0627\u0644\u0639\u0627\u0626\u0645\u0629",
-        "ja": "\u30c6\u30c8\u306e\u7d79\u30e9\u30f3\u30bf\u30f3\u304c\u9023\u306a\u308b\u9ec4\u571f\u8272\u306e\u53e4\u6c11\u5bb6\u3001\u3055\u3056\u3081\u304f\u30c8\u30a5\u30dc\u30f3\u5ddd\u306b\u6d6e\u304b\u3076\u6728\u821f\u3068\u63fa\u3089\u3081\u304f\u7d19\u84ee\u306e\u706f\u7c60",
-        "ko": "\ub5cf \ube44\ub2e8 \ub4f1\ubd88\uc774 \ub298\uc5b4\uc120 \ud669\ud1a0\ube5b \uace0\uac00\uc640 \uc794\ubb3c\uacb0 \uce58\ub294 \ud22c\ubcf8\uac15, \ubaa9\uc120 \uc0bc\ud310\uacfc \ub5a0\ub0b4\ub824\uac00\ub294 \uc5f0\uaf43 \ucd1b\ubd88",
-        "zh": "\u79cb\u76c6\u6cb3\u7554\u4e1d\u7ef8\u82b1\u706f\u7f00\u6ee1\u9e45\u9ec4\u53e4\u5b85\uff0c\u6728\u821f\u8f7b\u8361\u78a7\u6ce2\uff0c\u76cf\u76cf\u7eb8\u83b2\u6cb3\u706f\u968f\u6d41\u6f02\u66f3",
-        "zh-hant": "\u79cb\u76c6\u6cb3\u7554\u7d72\u7da2\u82b1\u71c8\u7db4\u6eff\u9d5d\u9ec3\u53e4\u5b85\uff0c\u6728\u821f\u8f15\u76ea\u78a7\u6ce2\uff0c\u76de\u76de\u7d19\u84ee\u6cb3\u71c8\u96a8\u6d41\u6f02\u66f3"
-      }
+        "en": "Ochre shophouses strung with glowing Tết silk lanterns above the rippling Thu Bon River, wooden sampans, and drifting paper lotus candles",
+        "en-gb": "Ochre shophouses strung with glowing Tết silk lanterns above the rippling Thu Bon River, wooden sampans, and drifting paper lotus candles",
+        "fr": "Maisons ocre ornées de lanternes en soie du Têt au-dessus de la rivière Thu Bồn, sampans en bois et bougies lotus dérivantes",
+        "de": "Ockerfarbene Stadthäuser mit leuchtenden Tết-Seidenlaternen über dem kräuselnden Thu-Bồn-Fluss, Holz-Sampans und treibenden Lotuskerzen",
+        "es": "Casas ocre adornadas con faroles de seda del Tết sobre el ondulante río Thu Bồn, sampanes de madera y velas de loto flotantes",
+        "pt": "Casarões ocre enfeitados com lanternas de seda do Tết sobre o rio Thu Bồn, sampanas de madeira e velas de lótus flutuantes",
+        "pt-br": "Casarões ocre enfeitados com lanternas de seda do Tết sobre o rio Thu Bồn, sampanas de madeira e velas de lótus flutuantes",
+        "it": "Case ocra ornate di lanterne di seta del Tết sul fiume Thu Bồn increspato, sampan di legno e candele di loto galleggianti",
+        "nl": "Okergele huizen met gloeiende Tết-zijdelantaarns boven de kabbelende Thu Bồn-rivier, houten sampans en drijvende lotuskaarsjes",
+        "pl": "Ochrowe kamienice z jedwabnymi lampionami Tết nad falującą rzeką Thu Bồn, drewniane sampany i płynące lampiony lotosowe",
+        "ru": "Охристые дома с шёлковыми фонарями Тэта над рябью реки Тхубон, деревянные сампаны и плывущие бумажные лотосы со свечами",
+        "tr": "Dalgalanan Thu Bồn Nehri üzerinde parlayan Tết ipek fenerleriyle süslü evler, ahşap sampanlar ve süzülen kâğıt nilüfer mumları",
+        "ar": "منازل هوي آن الصفراء المزينة بفوانيس الحرير المضيئة فوق نهر ثو بون المتموج وقوارب السامبان وشموع اللوتس العائمة",
+        "ja": "テトの絹ランタンが連なる黄土色の古民家、さざめくトゥボン川に浮かぶ木舟と揺らめく紙蓮の灯籠",
+        "ko": "뗏 비단 등불이 늘어선 황토빛 고가와 잔물결 치는 투본강, 목선 삼판과 떠내려가는 연꽃 촛불",
+        "zh": "秋盆河畔丝绸花灯缀满鹅黄古宅，木舟轻荡碧波，盏盏纸莲河灯随流漂曳",
+        "zh-hant": "秋盆河畔絲綢花燈綴滿鵝黃古宅，木舟輕盪碧波，盞盞紙蓮河燈隨流漂曳"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_hoi_an.webp"
     },
     {
       "id": "wuyuan",
@@ -1429,41 +1465,42 @@
       "title": {
         "en": "Wuyuan Spring Terraces",
         "en-gb": "Wuyuan Spring Terraces",
-        "fr": "Terrasses Printani\u00e8res de Wuyuan",
-        "de": "Fr\u00fchlingsterrassen von Wuyuan",
+        "fr": "Terrasses Printanières de Wuyuan",
+        "de": "Frühlingsterrassen von Wuyuan",
         "es": "Terrazas Primaverales de Wuyuan",
-        "pt": "Terra\u00e7os de Primavera de Wuyuan",
-        "pt-br": "Terra\u00e7os de Primavera de Wuyuan",
+        "pt": "Terraços de Primavera de Wuyuan",
+        "pt-br": "Terraços de Primavera de Wuyuan",
         "it": "Terrazze Primaverili di Wuyuan",
         "nl": "Lenteterrassen van Wuyuan",
         "pl": "Wiosenne Tarasy Wuyuan",
-        "ru": "\u0412\u0435\u0441\u0435\u043d\u043d\u0438\u0435 \u0442\u0435\u0440\u0440\u0430\u0441\u044b \u0423\u044e\u0430\u043d\u044f",
-        "tr": "Wuyuan Bahar Teraslar\u0131",
-        "ar": "\u0645\u062f\u0631\u062c\u0627\u062a \u0631\u0628\u064a\u0639 \u0648\u0648\u064a\u0648\u0627\u0646",
-        "ja": "\u5a7a\u6e90\u306e\u83dc\u306e\u82b1\u68da\u7530",
-        "ko": "\uc6b0\uc704\uc548 \uc720\ucc44\uaf43 \ub2e4\ub791\ub17c",
-        "zh": "\u5a7a\u6e90\u6625\u91ce",
-        "zh-hant": "\u5a7a\u6e90\u6625\u91ce"
+        "ru": "Весенние террасы Уюаня",
+        "tr": "Wuyuan Bahar Terasları",
+        "ar": "مدرجات ربيع وويوان",
+        "ja": "婺源の菜の花棚田",
+        "ko": "우위안 유채꽃 다랑논",
+        "zh": "婺源春野",
+        "zh-hant": "婺源春野"
       },
       "description": {
         "en": "Golden rapeseed terraces and whitewashed Hui-style villages in misty Jiangxi hills, with cuckoo calls, honeybees, butterflies, and gliding swallows",
         "en-gb": "Golden rapeseed terraces and whitewashed Hui-style villages in misty Jiangxi hills, with cuckoo calls, honeybees, butterflies, and gliding swallows",
-        "fr": "Terrasses dor\u00e9es de colza et villages Hui blancs dans les collines brumeuses du Jiangxi, chant du coucou, abeilles, papillons et hirondelles",
-        "de": "Goldene Rapsterrassen und wei\u00df get\u00fcnchte Hui-D\u00f6rfer im nebligen Jiangxi mit Kuckucksruf, Honigbienen, Schmetterlingen und Schwalben",
+        "fr": "Terrasses dorées de colza et villages Hui blancs dans les collines brumeuses du Jiangxi, chant du coucou, abeilles, papillons et hirondelles",
+        "de": "Goldene Rapsterrassen und weiß getünchte Hui-Dörfer im nebligen Jiangxi mit Kuckucksruf, Honigbienen, Schmetterlingen und Schwalben",
         "es": "Terrazas doradas de colza y aldeas Hui en las colinas brumosas de Jiangxi, con canto de cuco, abejas, mariposas y golondrinas",
-        "pt": "Terra\u00e7os dourados de colza e vilas Hui nas colinas enevoadas de Jiangxi, com canto do cuco, abelhas, borboletas e andorinhas",
-        "pt-br": "Terra\u00e7os dourados de colza e vilas Hui nas colinas enevoadas de Jiangxi, com canto do cuco, abelhas, borboletas e andorinhas",
+        "pt": "Terraços dourados de colza e vilas Hui nas colinas enevoadas de Jiangxi, com canto do cuco, abelhas, borboletas e andorinhas",
+        "pt-br": "Terraços dourados de colza e vilas Hui nas colinas enevoadas de Jiangxi, com canto do cuco, abelhas, borboletas e andorinhas",
         "it": "Terrazze dorate di colza e villaggi Hui tra le colline nebbiose dello Jiangxi, con canto del cuculo, api, farfalle e rondini",
         "nl": "Gouden koolzaadterrassen en witte Hui-dorpen in mistige heuvels van Jiangxi, met koekoeksroep, bijen, vlinders en zwaluwen",
-        "pl": "Z\u0142ote tarasy rzepaku i bia\u0142e wioski Hui w\u015br\u00f3d mglistych wzg\u00f3rz Jiangxi z kukaniem kuku\u0142ki, pszczo\u0142ami, motylami i jask\u00f3\u0142kami",
-        "ru": "\u0417\u043e\u043b\u043e\u0442\u044b\u0435 \u0440\u0430\u043f\u0441\u043e\u0432\u044b\u0435 \u0442\u0435\u0440\u0440\u0430\u0441\u044b \u0438 \u0431\u0435\u043b\u044b\u0435 \u0434\u0435\u0440\u0435\u0432\u043d\u0438 \u0432 \u0441\u0442\u0438\u043b\u0435 \u0425\u0443\u044d\u0439 \u0432 \u0442\u0443\u043c\u0430\u043d\u043d\u044b\u0445 \u0433\u043e\u0440\u0430\u0445 \u0426\u0437\u044f\u043d\u0441\u0438, \u0441 \u043a\u0443\u043a\u0443\u0448\u043a\u043e\u0439, \u043f\u0447\u0451\u043b\u0430\u043c\u0438, \u0431\u0430\u0431\u043e\u0447\u043a\u0430\u043c\u0438 \u0438 \u043b\u0430\u0441\u0442\u043e\u0447\u043a\u0430\u043c\u0438",
-        "tr": "Sisli Jiangxi tepelerinde alt\u0131n kanola teraslar\u0131 ve beyaz Hui k\u00f6yleri, guguk ku\u015fu sesi, bal ar\u0131lar\u0131, kelebekler ve k\u0131rlang\u0131\u00e7lar",
-        "ar": "\u0645\u062f\u0631\u062c\u0627\u062a \u0627\u0644\u0643\u0627\u0646\u0648\u0644\u0627 \u0627\u0644\u0630\u0647\u0628\u064a\u0629 \u0648\u0642\u0631\u0649 \u0647\u0648\u064a \u0627\u0644\u0628\u064a\u0636\u0627\u0621 \u0641\u064a \u062a\u0644\u0627\u0644 \u062c\u064a\u0627\u0646\u063a\u0634\u064a \u0627\u0644\u0636\u0628\u0627\u0628\u064a\u0629 \u0645\u0639 \u0635\u0648\u062a \u0627\u0644\u0648\u0642\u0648\u0627\u0642 \u0648\u0627\u0644\u0646\u062d\u0644 \u0648\u0627\u0644\u0641\u0631\u0627\u0634\u0627\u062a \u0648\u0627\u0644\u0633\u0646\u0648\u0646\u0648",
-        "ja": "\u9727\u306e\u6c5f\u897f\u7701\u306b\u5e83\u304c\u308b\u9ec4\u91d1\u306e\u83dc\u306e\u82b1\u68da\u7530\u3068\u767d\u58c1\u306e\u5fbd\u6d3e\u306e\u6751\u3001\u30ab\u30c3\u30b3\u30a6\u306e\u9cf4\u304d\u58f0\u3001\u30df\u30c4\u30d0\u30c1\u3001\u8776\u3068\u821e\u3046\u30c4\u30d0\u30e1",
-        "ko": "\uc548\uac1c \ub080 \uc7a5\uc2dc\uc131 \uc0b0\uace8\uc758 \ud669\uae08\ube5b \uc720\ucc44\uaf43 \ub2e4\ub791\ub17c\uacfc \ud770 \ubcbd \ud718\ud30c \ub9c8\uc744, \ubed0\uafb8\uae30 \uc6b8\uc74c\uc18c\ub9ac, \uafc0\ubc8c, \ub098\ube44\uc640 \uc81c\ube44",
-        "zh": "\u6c5f\u897f\u5a7a\u6e90\u6c5f\u5cad\u7bc1\u5cad\u7684\u91d1\u8272\u6cb9\u83dc\u82b1\u68af\u7530\u4e0e\u767d\u5899\u9edb\u74e6\u5fbd\u6d3e\u6751\u843d\uff0c\u6625\u96fe\u7f2d\u7ed5\u95f4\u8702\u8776\u91c7\u871c\u3001\u6625\u71d5\u4f4e\u98de\uff0c\u5e03\u8c37\u58f0\u58f0\u5165\u8033",
-        "zh-hant": "\u6c5f\u897f\u5a7a\u6e90\u6c5f\u5dba\u7bc1\u5dba\u7684\u91d1\u8272\u6cb9\u83dc\u82b1\u68af\u7530\u8207\u767d\u7246\u9edb\u74e6\u5fbd\u6d3e\u6751\u843d\uff0c\u6625\u9727\u7e5a\u7e5e\u9593\u8702\u8776\u63a1\u871c\u3001\u6625\u71d5\u4f4e\u98db\uff0c\u5e03\u7a40\u8072\u8072\u5165\u8033"
-      }
+        "pl": "Złote tarasy rzepaku i białe wioski Hui wśród mglistych wzgórz Jiangxi z kukaniem kukułki, pszczołami, motylami i jaskółkami",
+        "ru": "Золотые рапсовые террасы и белые деревни в стиле Хуэй в туманных горах Цзянси, с кукушкой, пчёлами, бабочками и ласточками",
+        "tr": "Sisli Jiangxi tepelerinde altın kanola terasları ve beyaz Hui köyleri, guguk kuşu sesi, bal arıları, kelebekler ve kırlangıçlar",
+        "ar": "مدرجات الكانولا الذهبية وقرى هوي البيضاء في تلال جيانغشي الضبابية مع صوت الوقواق والنحل والفراشات والسنونو",
+        "ja": "霧の江西省に広がる黄金の菜の花棚田と白壁の徽派の村、カッコウの鳴き声、ミツバチ、蝶と舞うツバメ",
+        "ko": "안개 낀 장시성 산골의 황금빛 유채꽃 다랑논과 흰 벽 휘파 마을, 뻐꾸기 울음소리, 꿀벌, 나비와 제비",
+        "zh": "江西婺源江岭篁岭的金色油菜花梯田与白墙黛瓦徽派村落，春雾缭绕间蜂蝶采蜜、春燕低飞，布谷声声入耳",
+        "zh-hant": "江西婺源江嶺篁嶺的金色油菜花梯田與白牆黛瓦徽派村落，春霧繚繞間蜂蝶採蜜、春燕低飛，布穀聲聲入耳"
+      },
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_wuyuan.webp"
     }
   ],
   "updatedUtc": "2026-12-15T04:21:35Z"
