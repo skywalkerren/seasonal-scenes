@@ -74,8 +74,33 @@ def start_server(packs_dir: Path):
     return httpd, port
 
 
-def capture_scene(page, url: str, out_webp: Path):
+SCENES_24H = {
+    "study", "cappadocia", "valensole_lavender", "victoria_harbour",
+    "zhangjiajie", "kyoto", "dongbei_lunar_new_year", "newyear",
+}
+SCENES_IDLE = {"desert_dunes", "dongbei_lunar_new_year", "newyear", "town"}
+
+
+def capture_scene(page, sid: str, url: str, out_webp: Path):
     page.set_viewport_size({"width": W * 2, "height": H * 2})
+    # Allow simulated 24-hour clock sweep via window.__sdSimHour
+    page.add_init_script("""
+        (() => {
+            const RealDate = Date;
+            window.__sdSimHour = null;
+            class SimDate extends RealDate {
+                getHours() {
+                    if (typeof window.__sdSimHour === 'number') return Math.floor(window.__sdSimHour) % 24;
+                    return super.getHours();
+                }
+                getMinutes() {
+                    if (typeof window.__sdSimHour === 'number') return Math.floor((window.__sdSimHour % 1) * 60);
+                    return super.getMinutes();
+                }
+            }
+            window.Date = SimDate;
+        })();
+    """)
     page.goto(url, wait_until="networkidle", timeout=30000)
     time.sleep(1.2)  # let initial particles/shaders settle
 
@@ -90,8 +115,21 @@ def capture_scene(page, url: str, out_webp: Path):
     ]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     interval = 1.0 / FPS
-    for _ in range(FRAMES):
+    has_24h = sid in SCENES_24H
+    has_idle = sid in SCENES_IDLE
+    for f_idx in range(FRAMES):
         t0 = time.perf_counter()
+        u = f_idx / FRAMES
+        if has_24h:
+            sim_hour = (12.0 + u * 24.0) % 24.0
+            page.evaluate("(h) => { window.__sdSimHour = h; }", sim_hour)
+        if has_idle and f_idx == FRAMES // 2:
+            payload = {"idleSeconds": 90, "muteAudio": True, "audioVolume": 0}
+            if sid == "newyear":
+                payload["previewMidnight"] = True
+            elif sid in ("town", "dongbei_lunar_new_year"):
+                payload["fireworkShow"] = 1
+            page.evaluate("(p) => window.dispatchEvent(new MessageEvent('message', { data: p }))", payload)
         png_bytes = page.screenshot(type="png")
         proc.stdin.write(png_bytes)
         elapsed = time.perf_counter() - t0
@@ -127,7 +165,7 @@ def main():
                 url = f"http://127.0.0.1:{port}/{rel}?sdPreview=1"
                 out_webp = out_dir / f"thumb_{sid}.webp"
                 print(f"Capturing {sid} -> {out_webp.name} ...")
-                capture_scene(page, url, out_webp)
+                capture_scene(page, sid, url, out_webp)
             browser.close()
     finally:
         httpd.shutdown()
