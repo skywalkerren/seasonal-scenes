@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-20T06:44:33Z",
+  "generatedUtc": "2026-12-20T07:49:04Z",
   "scenes": [
     {
       "id": "fjord",
@@ -783,7 +783,7 @@
       "id": "cappadocia",
       "season": "autumn",
       "holidayId": null,
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/cappadocia.jpg",
       "defaultPrecipitation": "none",
@@ -829,10 +829,11 @@
         "zh": "晨曦初照的精灵烟囱山谷，飘浮热气球、燃烧器微光与盘旋白鸽",
         "zh-hant": "晨曦初照的精靈煙囪山谷，飄浮熱氣球、燃燒器微光與盤旋白鴿"
       },
-      "sizeBytes": 1684785,
-      "sha256": "ede02cae1276794b7ce10a4c80907029257e581ae2213ff3c24e02795c1fd55e",
-      "updatedUtc": "2026-12-13T01:21:18Z",
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cappadocia.webp"
+      "sizeBytes": 1740300,
+      "sha256": "2762e234550160f7cefc3862638e2e21c1519178308e91620141e4e1f27cda8a",
+      "updatedUtc": "2026-12-20T07:49:04Z",
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cappadocia.webp",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/cappadocia.v3.scene"
     },
     {
       "id": "ha_long_bay",
@@ -2184,5 +2185,5 @@
       }
     }
   ],
-  "updatedUtc": "2026-12-20T06:44:33Z"
+  "updatedUtc": "2026-12-20T07:49:04Z"
 }
