@@ -1734,10 +1734,10 @@
       "id": "dutch_tulips",
       "season": "spring",
       "holidayId": null,
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 4386704,
-      "sha256": "5f34c053d4c0c510bcbdbd5ca617d7dbdd34d6bf15de92a03093193f7459861d",
+      "sizeBytes": 4388247,
+      "sha256": "0e445632d8ac87a63acb8205315dc732d53b005292e44cd5a57d520221a495a3",
       "updatedUtc": "2026-12-18T12:20:01Z",
       "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/dutch_tulips.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_dutch_tulips.jpg",
@@ -1785,7 +1785,8 @@
         "ko": "아침 노을이 비치는 운하와 네덜란드 풍차, 끝없이 펼쳐진 형형색색의 튤립 밭",
         "zh": "晨光洒满荷兰古老木风车与镜面运河，七彩郁金香花海随春风起伏，春燕掠过粉金天际",
         "zh-hant": "晨光灑滿荷蘭古老木風車與鏡面運河，七彩鬱金香花海隨春風起伏，春燕掠過粉金天際"
-      }
+      },
+      "url": "https://github.com/skywalkerren/seasonal-scenes/releases/download/v1/dutch_tulips.v5.scene"
     },
     {
       "id": "lauterbrunnen",
@@ -1962,10 +1963,10 @@
       "id": "seville_courtyard",
       "season": "spring",
       "holidayId": null,
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 5678122,
-      "sha256": "c060bfe1ee0d1f75e643b4fa6605b7882125d11c3a9cb69622d296e490223cc0",
+      "sizeBytes": 5678445,
+      "sha256": "7107ee3ba35a491a44f08ff5d88ad0a8efde6076a5cc0b5d46ab608a3e4502df",
       "updatedUtc": "2026-12-18T12:20:01Z",
       "sceneUrl": "https://github.com/skywalkerren/seasonal-scenes/releases/latest/download/seville_courtyard.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_seville_courtyard.jpg",
@@ -2013,7 +2014,8 @@
         "ko": "햇살 가득한 안달루시아 아치와 코발트 타일, 대리석 분수, 오렌지 나무와 흩날리는 하얀 꽃잎",
         "zh": "安达卢西亚阳光穿透摩尔雕花拱廊与钴蓝瓷砖，大理石喷泉潺潺，柑橘满枝、洁白橙花瓣轻舞",
         "zh-hant": "安達盧西亞陽光穿透摩爾雕花拱廊與鈷藍瓷磚，大理石噴泉潺潺，柑橘滿枝、潔白橙花瓣輕舞"
-      }
+      },
+      "url": "https://github.com/skywalkerren/seasonal-scenes/releases/download/v1/seville_courtyard.v5.scene"
     },
     {
       "id": "waterfall",
