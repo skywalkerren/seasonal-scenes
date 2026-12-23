@@ -461,12 +461,12 @@
       "id": "desert_dunes",
       "season": "summer",
       "holidayId": null,
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 2754026,
-      "sha256": "a0136dd45666f13bbaf1c29fa8eb616d5a4c1ff2123e8a428bda7b3bfa142514",
-      "updatedUtc": "2026-12-23T06:21:25Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/desert_dunes.scene",
+      "sizeBytes": 2760704,
+      "sha256": "d1d4bf9215868afa20d858a8657c826bba65b9d876aad57cda1d4a6b3e5a98c3",
+      "updatedUtc": "2026-12-23T23:25:29Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/desert_dunes.v5.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_desert_dunes.jpg",
       "fallbackImageEntry": "assets/desert_dunes.jpg",
       "defaultPrecipitation": "none",
@@ -871,7 +871,7 @@
       "id": "savanna",
       "season": "autumn",
       "holidayId": null,
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/savanna.jpg",
       "defaultPrecipitation": "none",
@@ -917,9 +917,9 @@
         "zh": "金黄色的塔兰吉雷草原，猴面包树、憩息的狮群、穿行斑马与琥珀色午后余晖",
         "zh-hant": "金黃色的塔蘭吉雷草原，猴麵包樹、憩息的獅群、穿行斑馬與琥珀色午後餘暉"
       },
-      "sizeBytes": 2791257,
-      "sha256": "23b5a44c1f4c668a038174704631daaa60c6b8f8edcecc0a0e47495b728efe59",
-      "updatedUtc": "2026-12-23T06:21:25Z",
+      "sizeBytes": 2797936,
+      "sha256": "3f5086dd6de5dde72ba7e5ba03e4af73822b1f7268727b9b0f9215f283cb7827",
+      "updatedUtc": "2026-12-23T23:25:29Z",
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_savanna.webp",
       "location": {
         "name": {
@@ -999,7 +999,7 @@
       "id": "cappadocia",
       "season": "autumn",
       "holidayId": null,
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/cappadocia.jpg",
       "defaultPrecipitation": "none",
@@ -1045,11 +1045,11 @@
         "zh": "晨曦初照的精灵烟囱山谷，飘浮热气球、燃烧器微光与盘旋白鸽",
         "zh-hant": "晨曦初照的精靈煙囪山谷，飄浮熱氣球、燃燒器微光與盤旋白鴿"
       },
-      "sizeBytes": 1743090,
-      "sha256": "6a3d2c4f5fd0dc1a9ba5d60d7663cb1889c0c83abf57354d0675627035407fa3",
-      "updatedUtc": "2026-12-23T06:21:25Z",
+      "sizeBytes": 1749768,
+      "sha256": "f27d2d74cd7f5e0d30083e14b8552415e1d3a3f885f6d9be6e793340a0a5ef5e",
+      "updatedUtc": "2026-12-23T23:25:29Z",
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cappadocia.webp",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/cappadocia.v3.scene",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/cappadocia.v4.scene",
       "location": {
         "name": {
           "en": "Göreme, Cappadocia, Türkiye",
@@ -1064,7 +1064,7 @@
       "id": "ha_long_bay",
       "season": "summer",
       "holidayId": null,
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/ha_long_bay.jpg",
       "defaultPrecipitation": "none",
@@ -1110,9 +1110,9 @@
         "zh": "晨雾碧水间的喀斯特峰林、缓行木质帆船、微漾水波与静谧水上渔村",
         "zh-hant": "晨霧碧水間的喀斯特峰林、緩行木質帆船、微漾水波與靜謐水上漁村"
       },
-      "sizeBytes": 1500719,
-      "sha256": "d5e6991a72db16a81c2a1df8e89abd0a7f60607356e571edb075715c3d6d45cb",
-      "updatedUtc": "2026-12-23T09:22:07Z",
+      "sizeBytes": 1507398,
+      "sha256": "316388dccf660cb2245f559a48e717382ca354e271d0cc0cfe3faf016fe7ae3a",
+      "updatedUtc": "2026-12-23T23:25:29Z",
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_ha_long_bay.webp",
       "location": {
         "name": {
@@ -1192,7 +1192,7 @@
       "id": "salar_de_uyuni",
       "season": "autumn",
       "holidayId": null,
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/salar_de_uyuni.jpg",
       "defaultPrecipitation": "none",
@@ -1238,9 +1238,9 @@
         "zh": "倒映暮云、初星与微风涟漪的无垠天空之镜盐沼",
         "zh-hant": "倒映暮雲、初星與微風漣漪的無垠天空之鏡鹽沼"
       },
-      "sizeBytes": 742244,
-      "sha256": "b1311884293df0fe6a82025b1cb24439239f9b51e22966fadd050531bf94a277",
-      "updatedUtc": "2026-12-23T06:21:25Z",
+      "sizeBytes": 748922,
+      "sha256": "4be5c61659cf1af2f19e7c4408ab03d497f3241641fbf5cd9e88adc26a52cc61",
+      "updatedUtc": "2026-12-23T23:25:29Z",
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_salar_de_uyuni.webp",
       "location": {
         "name": {
@@ -1256,7 +1256,7 @@
       "id": "reynisfjara",
       "season": "winter",
       "holidayId": null,
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/reynisfjara.jpg",
       "defaultPrecipitation": "none",
@@ -1302,9 +1302,9 @@
         "zh": "冰岛黑沙滩的六角玄武岩峭壁、海中岩柱、滚滚白浪与清冷海雾",
         "zh-hant": "冰島黑沙灘的六角玄武岩峭壁、海中岩柱、滾滾白浪與清冷海霧"
       },
-      "sizeBytes": 1413048,
-      "sha256": "20c80d13d7caf02c975f007f2946865022dcb0745b0562161ae62380dba56245",
-      "updatedUtc": "2026-12-23T09:22:07Z",
+      "sizeBytes": 1419728,
+      "sha256": "6393a3aab1d56c8487a7e9c468c450aa4b185fea7f515bc6406c76db4e55cf21",
+      "updatedUtc": "2026-12-23T23:25:29Z",
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_reynisfjara.webp",
       "location": {
         "name": {
@@ -1384,7 +1384,7 @@
       "id": "valensole_lavender",
       "season": "summer",
       "holidayId": null,
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/valensole_lavender.jpg",
       "defaultPrecipitation": "none",
@@ -1430,9 +1430,9 @@
         "zh": "普罗旺斯金色晚风中起伏的紫色薰衣草花海、石屋与柏树",
         "zh-hant": "普羅旺斯金色晚風中起伏的紫色薰衣草花海、石屋與柏樹"
       },
-      "sizeBytes": 1601027,
-      "sha256": "ef1830bf36ec3ed3447ee822c864073249049f7ca1db69d17f2d900f3e577156",
-      "updatedUtc": "2026-12-23T06:21:25Z",
+      "sizeBytes": 1607699,
+      "sha256": "28aaa36f2b6fcc852c6a42fda53f74890fa6e71a978c8444e10b6dd1f44c2835",
+      "updatedUtc": "2026-12-23T23:25:29Z",
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_valensole_lavender.webp",
       "location": {
         "name": {
@@ -1512,7 +1512,7 @@
       "id": "torres_del_paine",
       "season": "autumn",
       "holidayId": null,
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/torres_del_paine.jpg",
       "defaultPrecipitation": "none",
@@ -1558,9 +1558,9 @@
         "zh": "巴塔哥尼亚碧蓝冰湖之上的花岗岩尖峰、飞云、金草与漫步羊驼",
         "zh-hant": "巴塔哥尼亞碧藍冰湖之上的花崗岩尖峰、飛雲、金草與漫步羊駝"
       },
-      "sizeBytes": 1913688,
-      "sha256": "7b44a4e0f3d2dfa4945142d7fcd4961ca19f318e362faec43a827de4dcc1b6e5",
-      "updatedUtc": "2026-12-23T09:22:07Z",
+      "sizeBytes": 1920369,
+      "sha256": "6ec6e02fac548081a2a2a0d0419f12af62a8cc666089382011f98ada3b618c31",
+      "updatedUtc": "2026-12-23T23:25:29Z",
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_torres_del_paine.webp",
       "location": {
         "name": {
