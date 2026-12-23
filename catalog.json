@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-23T03:56:29Z",
+  "generatedUtc": "2026-12-23T05:12:35Z",
   "scenes": [
     {
       "id": "fjord",
@@ -346,8 +346,8 @@
       "holidayId": null,
       "version": 4,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 2724845,
-      "sha256": "76a5d12f72b6399aadfd44d9218ac589e45a2125a5d09b71e6c202dbf196f154",
+      "sizeBytes": 2755250,
+      "sha256": "a7c5e9c59fb0a74e7ccaabe1c6138f223639db5da771ea81efa8020c7c9a5045",
       "updatedUtc": "2026-12-12T02:18:18Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/desert_dunes.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_desert_dunes.jpg",
@@ -1074,8 +1074,8 @@
       "holidayId": null,
       "version": 5,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 5577244,
-      "sha256": "65a15cb247319e021b8edff062b67b15fc2714a6eb8a178b1f93d20db804c4d3",
+      "sizeBytes": 5536291,
+      "sha256": "829429b94ceaf5317bd23c166a64ff333c068d7cfd83a03201a2d8cd77f2771b",
       "updatedUtc": "2026-12-23T03:56:29Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/jiangnan_rain.v5.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_jiangnan_rain.jpg",
@@ -1457,12 +1457,12 @@
         "zh": "晨曦初照的精灵烟囱山谷，飘浮热气球、燃烧器微光与盘旋白鸽",
         "zh-hant": "晨曦初照的精靈煙囪山谷，飄浮熱氣球、燃燒器微光與盤旋白鴿"
       },
-      "sizeBytes": 1740300,
-      "sha256": "2762e234550160f7cefc3862638e2e21c1519178308e91620141e4e1f27cda8a",
+      "sizeBytes": 1744976,
+      "sha256": "ef473b4c84e3129ea969cf68a53ab9ebca035092ce4fabbdaedeb98a23d3137a",
       "updatedUtc": "2026-12-20T07:49:04Z",
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cappadocia.webp",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/cappadocia.v3.scene"
     }
   ],
-  "updatedUtc": "2026-12-23T03:56:29Z"
+  "updatedUtc": "2026-12-23T05:12:35Z"
 }

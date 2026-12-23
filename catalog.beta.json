@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-23T03:56:29Z",
+  "generatedUtc": "2026-12-23T05:12:35Z",
   "scenes": [
     {
       "id": "fjord",
@@ -346,8 +346,8 @@
       "holidayId": null,
       "version": 4,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 2724845,
-      "sha256": "76a5d12f72b6399aadfd44d9218ac589e45a2125a5d09b71e6c202dbf196f154",
+      "sizeBytes": 2755250,
+      "sha256": "a7c5e9c59fb0a74e7ccaabe1c6138f223639db5da771ea81efa8020c7c9a5045",
       "updatedUtc": "2026-12-12T02:18:18Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/desert_dunes.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_desert_dunes.jpg",
@@ -829,8 +829,8 @@
         "zh": "晨曦初照的精灵烟囱山谷，飘浮热气球、燃烧器微光与盘旋白鸽",
         "zh-hant": "晨曦初照的精靈煙囪山谷，飄浮熱氣球、燃燒器微光與盤旋白鴿"
       },
-      "sizeBytes": 1740300,
-      "sha256": "2762e234550160f7cefc3862638e2e21c1519178308e91620141e4e1f27cda8a",
+      "sizeBytes": 1744976,
+      "sha256": "ef473b4c84e3129ea969cf68a53ab9ebca035092ce4fabbdaedeb98a23d3137a",
       "updatedUtc": "2026-12-20T07:49:04Z",
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cappadocia.webp",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/cappadocia.v3.scene"
@@ -995,8 +995,8 @@
         "zh": "倒映暮云、初星与微风涟漪的无垠天空之镜盐沼",
         "zh-hant": "倒映暮雲、初星與微風漣漪的無垠天空之鏡鹽沼"
       },
-      "sizeBytes": 711112,
-      "sha256": "eed5d55c2854f677633c7b2beb32da51352b0ba89b14729be00bb9dc78010117",
+      "sizeBytes": 743994,
+      "sha256": "e988ed6ee2518490df5e35e634b2b22627942d22254eb5a5883c60d85a45f403",
       "updatedUtc": "2026-12-12T16:25:09Z",
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_salar_de_uyuni.webp"
     },
@@ -1050,8 +1050,8 @@
         "zh": "冰岛黑沙滩的六角玄武岩峭壁、海中岩柱、滚滚白浪与清冷海雾",
         "zh-hant": "冰島黑沙灘的六角玄武岩峭壁、海中岩柱、滾滾白浪與清冷海霧"
       },
-      "sizeBytes": 1355210,
-      "sha256": "dc2276c63ce1df575f7bb535d1c5292e0ab7d6f60cacf55100a166cb47ba820d",
+      "sizeBytes": 1413052,
+      "sha256": "776704ce60ff03972e0ca0a5a26e21178f8026a97754598e3a2ef8b8b509cb92",
       "updatedUtc": "2026-12-12T16:25:09Z",
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_reynisfjara.webp"
     },
@@ -1160,8 +1160,8 @@
         "zh": "普罗旺斯金色晚风中起伏的紫色薰衣草花海、石屋与柏树",
         "zh-hant": "普羅旺斯金色晚風中起伏的紫色薰衣草花海、石屋與柏樹"
       },
-      "sizeBytes": 1530514,
-      "sha256": "9e7651981facb849c204865f99c9f13adb90340c1b41f2c9d84adbbb4f6ffeff",
+      "sizeBytes": 1602772,
+      "sha256": "d2af419f3d7707c3e789f9db0fde8778bd65c16d10e87e9efd83c7bb3081ea71",
       "updatedUtc": "2026-12-12T16:25:09Z",
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_valensole_lavender.webp"
     },
@@ -1215,8 +1215,8 @@
         "zh": "覆雪北极山峰、舞动极光与半冻冰川湖面的静谧倒影",
         "zh-hant": "覆雪北極山峰、舞動極光與半凍冰川湖面的靜謐倒影"
       },
-      "sizeBytes": 1496636,
-      "sha256": "267af254430009b97c866f15f6165985c28ad1fd23aa7cea17933c10e020c1b4",
+      "sizeBytes": 1563679,
+      "sha256": "d00c84a7a0e8ce70e84e6bfd1ead5c4f3a0c26659501076e3a949dcfa73ca6c8",
       "updatedUtc": "2026-12-12T16:25:09Z",
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_lofoten_aurora.webp"
     },
@@ -1851,8 +1851,8 @@
       "holidayId": null,
       "version": 5,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 5577244,
-      "sha256": "65a15cb247319e021b8edff062b67b15fc2714a6eb8a178b1f93d20db804c4d3",
+      "sizeBytes": 5536291,
+      "sha256": "829429b94ceaf5317bd23c166a64ff333c068d7cfd83a03201a2d8cd77f2771b",
       "updatedUtc": "2026-12-23T03:56:29Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/jiangnan_rain.v5.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_jiangnan_rain.jpg",
@@ -2185,5 +2185,5 @@
       }
     }
   ],
-  "updatedUtc": "2026-12-23T03:56:29Z"
+  "updatedUtc": "2026-12-23T05:12:35Z"
 }
