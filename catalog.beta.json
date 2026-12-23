@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-23T05:12:35Z",
+  "generatedUtc": "2026-12-23T05:40:59Z",
   "scenes": [
     {
       "id": "fjord",
@@ -2183,7 +2183,61 @@
         "zh": "秋日阳光下的金色银杏长廊，微风拂动树冠落叶纷飞，黄昏公园路灯渐次亮起。",
         "zh-hant": "秋日陽光下的金色銀杏長廊，微風拂動樹冠落葉紛飛，黃昏公園路燈漸次亮起。"
       }
+    },
+    {
+      "id": "route66_highway",
+      "season": "autumn",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 743849,
+      "sha256": "6b87c7df47be5f7028605460983e6d07a418e57c3b8c77149b1479a475fbd2ce",
+      "updatedUtc": "2026-12-23T05:40:59Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/route66_highway.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_route66_highway.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": true,
+      "supportsSnow": false,
+      "supportsRain": false,
+      "pageOwnsAudio": true,
+      "title": {
+        "en": "Route 66 Desert Highway",
+        "zh": "66号沙漠公路",
+        "zh-hant": "66号沙漠公路"
+      },
+      "description": {
+        "en": "Low roadside view of an open American desert highway with vintage cars, rolling tumbleweeds, heat haze, and soaring eagles",
+        "zh": "美国西部沙漠公路低视角，老爷车驰过、沙蓬草随风翻滚、热浪微颤与高空盘旋雄鹰",
+        "zh-hant": "美国西部沙漠公路低视角，老爷车驰过、沙蓬草随风翻滚、热浪微颤与高空盘旋雄鹰"
+      }
+    },
+    {
+      "id": "cyber_penthouse",
+      "season": "winter",
+      "holidayId": null,
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "sizeBytes": 537413,
+      "sha256": "a38e4d6a0fedab1d93fbb0d5b0ab3c9b47f6ecd7df5e69c2ba0833fa2524ea82",
+      "updatedUtc": "2026-12-23T05:40:59Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/cyber_penthouse.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cyber_penthouse.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": true,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
+      "title": {
+        "en": "Cyberpunk High-Rise Loft",
+        "zh": "科幻高层公寓",
+        "zh-hant": "科幻高层公寓"
+      },
+      "description": {
+        "en": "Futuristic high-rise interior overlooking neon skyscrapers, flying cars, police drones, holographic desk, and autonomous indoor robots",
+        "zh": "科幻高层全景窗夜景，窗外飞行汽车与巡逻无人机警车穿梭，室内全息投影与滑行/步行机器人巡游",
+        "zh-hant": "科幻高层全景窗夜景，窗外飞行汽车与巡逻无人机警车穿梭，室内全息投影与滑行/步行机器人巡游"
+      }
     }
   ],
-  "updatedUtc": "2026-12-23T05:12:35Z"
+  "updatedUtc": "2026-12-23T03:56:29Z"
 }
