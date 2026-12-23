@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-23T21:00:46Z",
+  "generatedUtc": "2026-12-23T22:03:50Z",
   "scenes": [
     {
       "id": "fjord",
@@ -527,12 +527,12 @@
       "id": "victoria_harbour",
       "season": "autumn",
       "holidayId": null,
-      "version": 8,
+      "version": 9,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 5242464,
-      "sha256": "7cb2c658075332ac0f3c0c8fa1760420e45f2e0b2961d0ea4f2f5a4ae987c2d5",
-      "updatedUtc": "2026-12-20T08:10:21Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/victoria_harbour.v8.scene",
+      "sizeBytes": 5249549,
+      "sha256": "f2d63f206e85bce21bf3f615bcb9ce0ffa7254fc37d1d423b02ee13298999442",
+      "updatedUtc": "2026-12-23T22:03:50Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/victoria_harbour.v9.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_victoria_harbour.jpg",
       "fallbackImageEntry": "assets/victoria_harbour.jpg",
       "defaultPrecipitation": "none",
@@ -2629,11 +2629,11 @@
       "id": "route66_highway",
       "season": "autumn",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 3357118,
-      "sha256": "fc8b6d93fd38b4a42692743f24e9482e6d8858afd037529bb373e3fa2a7868d3",
-      "updatedUtc": "2026-12-23T08:20:05Z",
+      "sizeBytes": 3363205,
+      "sha256": "a96cec574a1a79edc56d4642394986bf129b2fd04ef502225cffc5eaf60c9470",
+      "updatedUtc": "2026-12-23T22:03:50Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/route66_highway.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_route66_highway.jpg",
       "defaultPrecipitation": "none",
@@ -2698,5 +2698,5 @@
       }
     }
   ],
-  "updatedUtc": "2026-12-23T21:00:46Z"
+  "updatedUtc": "2026-12-23T22:03:50Z"
 }
