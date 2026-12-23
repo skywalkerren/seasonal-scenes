@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-23T09:22:07Z",
+  "generatedUtc": "2026-12-23T21:00:46Z",
   "scenes": [
     {
       "id": "fjord",
@@ -26,7 +26,16 @@
         "en": "Lofoten stilt cabins, dancing northern lights, and fjord water",
         "zh": "罗弗敦红木屋、舞动极光与静谧峡湾夜雪"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_fjord.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_fjord.webp",
+      "location": {
+        "name": {
+          "en": "Lofoten Islands, Norway",
+          "zh": "挪威罗弗敦群岛"
+        },
+        "lat": 68.2086,
+        "lng": 13.8829,
+        "approximate": true
+      }
     },
     {
       "id": "alpine",
@@ -52,7 +61,16 @@
         "en": "Inspired by a night train on an Alpine viaduct",
         "zh": "灵感来自阿尔卑斯高架桥上的夜行列车"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_alpine.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_alpine.webp",
+      "location": {
+        "name": {
+          "en": "Landwasser Viaduct, Graubünden, Switzerland",
+          "zh": "瑞士格劳宾登兰德瓦瑟高架桥"
+        },
+        "lat": 46.6808,
+        "lng": 9.6761,
+        "approximate": true
+      }
     },
     {
       "id": "dongbei_lunar_new_year",
@@ -78,18 +96,27 @@
         "en": "Snow courtyard, spring couplets, and red lanterns",
         "zh": "雪院、春联、红灯笼与福字"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_dongbei_lunar_new_year.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_dongbei_lunar_new_year.webp",
+      "location": {
+        "name": {
+          "en": "Xuexiang, Mudanjiang, Heilongjiang, China",
+          "zh": "中国黑龙江牡丹江雪乡"
+        },
+        "lat": 44.4969,
+        "lng": 128.2575,
+        "approximate": true
+      }
     },
     {
       "id": "kyoto",
       "season": "spring",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 6642836,
-      "sha256": "cb1ab0c7a94728835e60fa3e76b083cd707921d450e1e1a4eae07938276596f4",
-      "updatedUtc": "2026-12-11T08:46:51Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/kyoto.scene",
+      "sizeBytes": 6671080,
+      "sha256": "b3a492723f4310a0043f096c9c8afd775ddb16f2baed29026d6b4260dcbf5974",
+      "updatedUtc": "2026-12-23T09:22:07Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/kyoto.v2.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kyoto.jpg",
       "defaultPrecipitation": "none",
       "dryDesktop": false,
@@ -104,7 +131,16 @@
         "en": "Inspired by a cherry-blossom canal in Kyoto",
         "zh": "灵感来自京都的樱花运河"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kyoto.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kyoto.webp",
+      "location": {
+        "name": {
+          "en": "Philosopher's Path, Kyoto, Japan",
+          "zh": "日本京都哲学之道"
+        },
+        "lat": 35.0268,
+        "lng": 135.7955,
+        "approximate": false
+      }
     },
     {
       "id": "watermill",
@@ -130,7 +166,16 @@
         "en": "Inspired by a meadow watermill and its creek",
         "zh": "灵感来自草地上的水车与溪流"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_watermill.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_watermill.webp",
+      "location": {
+        "name": {
+          "en": "Lower Slaughter, Cotswolds, England",
+          "zh": "英国科茨沃尔德下斯劳特"
+        },
+        "lat": 51.8986,
+        "lng": -1.7634,
+        "approximate": true
+      }
     },
     {
       "id": "amalfi",
@@ -156,7 +201,16 @@
         "en": "Lemon boughs, sunlit coast, and sea",
         "zh": "柠檬枝桠、阳光海岸与碧海"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_amalfi.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_amalfi.webp",
+      "location": {
+        "name": {
+          "en": "Amalfi Coast, Campania, Italy",
+          "zh": "意大利阿马尔菲海岸"
+        },
+        "lat": 40.634,
+        "lng": 14.6027,
+        "approximate": false
+      }
     },
     {
       "id": "engawa",
@@ -182,7 +236,16 @@
         "en": "Bamboo garden, summer rain, and wind chime",
         "zh": "竹林庭院、夏日骤雨与风铃"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_engawa.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_engawa.webp",
+      "location": {
+        "name": {
+          "en": "Kamakura, Kanagawa, Japan",
+          "zh": "日本神奈川镰仓"
+        },
+        "lat": 35.3192,
+        "lng": 139.5467,
+        "approximate": true
+      }
     },
     {
       "id": "sunflower",
@@ -208,18 +271,27 @@
         "en": "Sunset field and a passing coastal train",
         "zh": "日落花田与驶过的海滨列车"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_sunflower.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_sunflower.webp",
+      "location": {
+        "name": {
+          "en": "Kamakurakōkōmae, Shonan, Japan",
+          "zh": "日本湘南镰仓高校前"
+        },
+        "lat": 35.3067,
+        "lng": 139.5005,
+        "approximate": true
+      }
     },
     {
       "id": "cove",
       "season": "summer",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 4362786,
-      "sha256": "566010d9a440cb135cf0e9f7f59a7b1ac3e0baadff7acf2212a0186dd8de7a7c",
-      "updatedUtc": "2026-12-11T05:10:01Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/cove.scene",
+      "sizeBytes": 4384002,
+      "sha256": "c232fab24a53f5325035d0fad5e10415227ef1e999511bffabe24fd784ddb59c",
+      "updatedUtc": "2026-12-23T09:22:07Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/cove.v2.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cove.jpg",
       "defaultPrecipitation": "none",
       "dryDesktop": false,
@@ -234,7 +306,16 @@
         "en": "Milky Way, lighthouse, and glowing tide",
         "zh": "银河、灯塔与荧光海浪"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cove.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cove.webp",
+      "location": {
+        "name": {
+          "en": "Vaadhoo Island, Raa Atoll, Maldives",
+          "zh": "马尔代夫瓦度岛"
+        },
+        "lat": 5.4244,
+        "lng": 72.9905,
+        "approximate": true
+      }
     },
     {
       "id": "vermont",
@@ -260,7 +341,16 @@
         "en": "Autumn maples, red bridge, and creek",
         "zh": "秋日红枫、红木廊桥与溪流"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_vermont.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_vermont.webp",
+      "location": {
+        "name": {
+          "en": "Stowe, Vermont, USA",
+          "zh": "美国佛蒙特州斯托"
+        },
+        "lat": 44.4654,
+        "lng": -72.6874,
+        "approximate": false
+      }
     },
     {
       "id": "study",
@@ -286,7 +376,16 @@
         "en": "Rainy dormer window, lamp, and warm cider",
         "zh": "雨窗、绿罩台灯与热苹果酒"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_study.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_study.webp",
+      "location": {
+        "name": {
+          "en": "Oxford, England, UK",
+          "zh": "英国牛津"
+        },
+        "lat": 51.752,
+        "lng": -1.2577,
+        "approximate": true
+      }
     },
     {
       "id": "arashiyama",
@@ -312,7 +411,16 @@
         "en": "Maple path, stone lanterns, and water basin",
         "zh": "枫叶石阶、石灯笼与竹筒水钵"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_arashiyama.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_arashiyama.webp",
+      "location": {
+        "name": {
+          "en": "Arashiyama, Kyoto, Japan",
+          "zh": "日本京都岚山"
+        },
+        "lat": 35.0116,
+        "lng": 135.6762,
+        "approximate": false
+      }
     },
     {
       "id": "harvest",
@@ -338,7 +446,16 @@
         "en": "Golden moon, misty pier, and sky lanterns",
         "zh": "金色满月、雾气栈桥与天灯"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_harvest.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_harvest.webp",
+      "location": {
+        "name": {
+          "en": "Algonquin Park, Ontario, Canada",
+          "zh": "加拿大安大略阿冈昆公园"
+        },
+        "lat": 45.8372,
+        "lng": -78.3791,
+        "approximate": true
+      }
     },
     {
       "id": "desert_dunes",
@@ -395,18 +512,27 @@
         "zh": "随风流动的金色沙丘与大漠风沙声景",
         "zh-hant": "隨風流動的金色沙丘與大漠風沙聲景"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_desert_dunes.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_desert_dunes.webp",
+      "location": {
+        "name": {
+          "en": "Erg Chebbi, Merzouga, Morocco",
+          "zh": "摩洛哥梅尔祖卡撒哈拉沙丘"
+        },
+        "lat": 31.1497,
+        "lng": -3.9722,
+        "approximate": false
+      }
     },
     {
       "id": "victoria_harbour",
       "season": "autumn",
       "holidayId": null,
-      "version": 5,
+      "version": 8,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 3882774,
-      "sha256": "e6314f329f697158003031b3e1882b1de8f813a6d86539b83f58e1203ba7df57",
-      "updatedUtc": "2026-12-12T03:05:58Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/victoria_harbour.scene",
+      "sizeBytes": 5242464,
+      "sha256": "7cb2c658075332ac0f3c0c8fa1760420e45f2e0b2961d0ea4f2f5a4ae987c2d5",
+      "updatedUtc": "2026-12-20T08:10:21Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/victoria_harbour.v8.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_victoria_harbour.jpg",
       "fallbackImageEntry": "assets/victoria_harbour.jpg",
       "defaultPrecipitation": "none",
@@ -452,18 +578,27 @@
         "zh": "随时间流转的维多利亚港昼夜天际线、天星小轮与红帆船",
         "zh-hant": "隨時間流轉的維多利亞港晝夜天際線、天星小輪與紅帆船"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_victoria_harbour.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_victoria_harbour.webp",
+      "location": {
+        "name": {
+          "en": "Victoria Harbour, Hong Kong",
+          "zh": "中国香港维多利亚港"
+        },
+        "lat": 22.2855,
+        "lng": 114.1577,
+        "approximate": false
+      }
     },
     {
       "id": "amazon_rainforest",
       "season": "summer",
       "holidayId": null,
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 4355093,
-      "sha256": "2aa1ef16512468b02ea7a634152ee5948ad89291873b3c052ba88265c06dbc65",
-      "updatedUtc": "2026-12-12T02:18:18Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/amazon_rainforest.scene",
+      "sizeBytes": 4358214,
+      "sha256": "4a2fd952dc2cd2730c20d8958ad12bd05a6689efd11d904c8448b53d39af4cbd",
+      "updatedUtc": "2026-12-20T06:16:54Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/amazon_rainforest.v4.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_amazon_rainforest.jpg",
       "fallbackImageEntry": "assets/amazon_rainforest.jpg",
       "defaultPrecipitation": "none",
@@ -509,7 +644,16 @@
         "zh": "蜿蜒的亚马孙支流、巨树与王莲，伴随金刚鹦鹉、巨嘴鸟与粉红河豚",
         "zh-hant": "蜿蜒的亞馬遜支流、巨樹與王蓮，伴隨金剛鸚鵡、巨嘴鳥與粉紅河豚"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_amazon_rainforest.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_amazon_rainforest.webp",
+      "location": {
+        "name": {
+          "en": "Manaus, Amazonas, Brazil",
+          "zh": "巴西马瑙斯亚马孙雨林"
+        },
+        "lat": -3.119,
+        "lng": -60.0217,
+        "approximate": false
+      }
     },
     {
       "id": "town",
@@ -537,7 +681,16 @@
         "zh": "漫步的行人、温暖市集灯火、摇曳花环与圣诞飞雪",
         "zh-hant": "漫步的行人、溫暖市集燈火、搖曳花環與聖誕飛雪"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_town.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_town.webp",
+      "location": {
+        "name": {
+          "en": "Colmar, Alsace, France",
+          "zh": "法国阿尔萨斯科尔马"
+        },
+        "lat": 48.0794,
+        "lng": 7.3585,
+        "approximate": true
+      }
     },
     {
       "id": "cabin",
@@ -563,7 +716,16 @@
         "en": "Inspired by a snowbound cabin in the mountains",
         "zh": "灵感来自山中被雪覆盖的小屋"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cabin.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cabin.webp",
+      "location": {
+        "name": {
+          "en": "Rovaniemi, Lapland, Finland",
+          "zh": "芬兰拉普兰罗瓦涅米"
+        },
+        "lat": 66.5039,
+        "lng": 25.7294,
+        "approximate": true
+      }
     },
     {
       "id": "fireside",
@@ -589,18 +751,27 @@
         "en": "Inspired by a cottage hearth, with snow beyond the window",
         "zh": "灵感来自小屋壁炉，雪只落在窗外"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_fireside.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_fireside.webp",
+      "location": {
+        "name": {
+          "en": "Zermatt, Valais, Switzerland",
+          "zh": "瑞士瓦莱州采尔马特"
+        },
+        "lat": 46.0207,
+        "lng": 7.7491,
+        "approximate": true
+      }
     },
     {
       "id": "newyear",
       "season": "winter",
       "holidayId": "new_year",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 3262464,
-      "sha256": "6b78f72fbb23db9b0d77472e899fafbcb8a39d3e8bcdd123a716e7f3d3d197d7",
-      "updatedUtc": "2026-12-15T04:16:21Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/newyear.scene",
+      "sizeBytes": 3273432,
+      "sha256": "f5b10b2ccf767f651b08d7c81c8e6f61f18b91b04d3838503e2246580218af52",
+      "updatedUtc": "2026-12-23T08:20:05Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/newyear.v4.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_newyear.jpg",
       "defaultPrecipitation": "snow",
       "dryDesktop": false,
@@ -615,7 +786,16 @@
         "en": "Midnight rooftop stage, 3D drone show, balloons & live countdown",
         "zh": "午夜屋顶舞台、3D无人机光影秀、气球与实时倒计时"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_newyear.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_newyear.webp",
+      "location": {
+        "name": {
+          "en": "Victoria Harbour, Hong Kong",
+          "zh": "中国香港维多利亚港"
+        },
+        "lat": 22.2855,
+        "lng": 114.1577,
+        "approximate": true
+      }
     },
     {
       "id": "conservatory",
@@ -641,7 +821,16 @@
         "en": "Inspired by a glass conservatory and a rainy garden",
         "zh": "灵感来自玻璃温室和雨中的花园"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_conservatory.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_conservatory.webp",
+      "location": {
+        "name": {
+          "en": "Kew Gardens, London, UK",
+          "zh": "英国伦敦邱园温室"
+        },
+        "lat": 51.4787,
+        "lng": -0.2956,
+        "approximate": true
+      }
     },
     {
       "id": "wisteria",
@@ -667,7 +856,16 @@
         "en": "Inspired by a wisteria pond at blue hour",
         "zh": "灵感来自蓝调时分的紫藤池"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_wisteria.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_wisteria.webp",
+      "location": {
+        "name": {
+          "en": "Ashikaga Flower Park, Tochigi, Japan",
+          "zh": "日本栃木足利花卉公园"
+        },
+        "lat": 36.3149,
+        "lng": 139.5197,
+        "approximate": true
+      }
     },
     {
       "id": "seine_bistro",
@@ -724,6 +922,15 @@
         "ko": "따뜻한 파리의 조명과 가로등, 일렁이는 센강의 반영, 황혼 속 흩날리는 장미 꽃잎",
         "zh": "巴黎暮色下的塞纳河畔酒馆，暖金串灯、古董街灯与河面粼粼波光交织，花瓣随晚风轻扬",
         "zh-hant": "巴黎暮色下的塞納河畔酒館，暖金串燈、古董街燈與河面粼粼波光交織，花瓣隨晚風輕揚"
+      },
+      "location": {
+        "name": {
+          "en": "Left Bank, Seine River, Paris, France",
+          "zh": "法国巴黎塞纳河左岸"
+        },
+        "lat": 48.853,
+        "lng": 2.3499,
+        "approximate": false
       }
     },
     {
@@ -781,7 +988,16 @@
         "zh": "秋盆河畔丝绸花灯缀满鹅黄古宅，木舟轻荡碧波，盏盏纸莲河灯随流漂曳",
         "zh-hant": "秋盆河畔絲綢花燈綴滿鵝黃古宅，木舟輕盪碧波，盞盞紙蓮河燈隨流漂曳"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_hoi_an.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_hoi_an.webp",
+      "location": {
+        "name": {
+          "en": "Hoi An Ancient Town, Quang Nam, Vietnam",
+          "zh": "越南广南会安古镇"
+        },
+        "lat": 15.8801,
+        "lng": 108.338,
+        "approximate": false
+      }
     },
     {
       "id": "seville_courtyard",
@@ -838,6 +1054,15 @@
         "ko": "햇살 가득한 안달루시아 아치와 코발트 타일, 대리석 분수, 오렌지 나무와 흩날리는 하얀 꽃잎",
         "zh": "安达卢西亚阳光穿透摩尔雕花拱廊与钴蓝瓷砖，大理石喷泉潺潺，柑橘满枝、洁白橙花瓣轻舞",
         "zh-hant": "安達盧西亞陽光穿透摩爾雕花拱廊與鈷藍瓷磚，大理石噴泉潺潺，柑橘滿枝、潔白橙花瓣輕舞"
+      },
+      "location": {
+        "name": {
+          "en": "Santa Cruz, Seville, Andalusia, Spain",
+          "zh": "西班牙安达卢西亚塞维利亚"
+        },
+        "lat": 37.3861,
+        "lng": -5.9922,
+        "approximate": false
       }
     },
     {
@@ -895,6 +1120,15 @@
         "ko": "아침 노을이 비치는 운하와 네덜란드 풍차, 끝없이 펼쳐진 형형색색의 튤립 밭",
         "zh": "晨光洒满荷兰古老木风车与镜面运河，七彩郁金香花海随春风起伏，春燕掠过粉金天际",
         "zh-hant": "晨光灑滿荷蘭古老木風車與鏡面運河，七彩鬱金香花海隨春風起伏，春燕掠過粉金天際"
+      },
+      "location": {
+        "name": {
+          "en": "Lisse & Kinderdijk, South Holland, Netherlands",
+          "zh": "荷兰南荷兰省利瑟郁金香花田"
+        },
+        "lat": 52.27,
+        "lng": 4.5464,
+        "approximate": false
       }
     },
     {
@@ -952,6 +1186,15 @@
         "ko": "졸졸 흐르는 시냇물과 돌다리 곁 꿀빛 석조 코티지, 수선화와 사과꽃, 아침 안개",
         "zh": "英格兰蜂蜜色石屋静立潺潺溪桥畔，晨雾轻笼金黄水仙与苹果花枝，炊烟袅袅升起",
         "zh-hant": "英格蘭蜂蜜色石屋靜立潺潺溪橋畔，晨霧輕籠金黃水仙與蘋果花枝，炊煙裊裊升起"
+      },
+      "location": {
+        "name": {
+          "en": "Bibury, Cotswolds, England, UK",
+          "zh": "英国科茨沃尔德拜伯里"
+        },
+        "lat": 51.758,
+        "lng": -1.8327,
+        "approximate": false
       }
     },
     {
@@ -1009,6 +1252,15 @@
         "ko": "황금빛 노을 속 분홍 사암 아치와 메리골드 화환, 황동 등불, 흩날리는 파스텔 홀리 색가루",
         "zh": "夕阳金光洒满斋浦尔粉色砂岩庭院，万寿菊花环与黄铜灯笼摇曳，柔和彩粉随微风轻舞",
         "zh-hant": "夕陽金光灑滿齋浦爾粉色砂岩庭院，萬壽菊花環與黃銅燈籠搖曳，柔和彩粉隨微風輕舞"
+      },
+      "location": {
+        "name": {
+          "en": "Jaipur, Rajasthan, India",
+          "zh": "印度拉贾斯坦斋浦尔"
+        },
+        "lat": 26.9124,
+        "lng": 75.7873,
+        "approximate": false
       }
     },
     {
@@ -1066,6 +1318,15 @@
         "ko": "깎아지른 스위스 알프스 절벽과 슈타우프바흐 폭포 물안개, 야생화 초원과 목조 샬레",
         "zh": "瑞士阿尔卑斯绝壁飞瀑化作银色水雾，翠绿山谷野花摇曳、木屋错落，雨燕盘旋晴空",
         "zh-hant": "瑞士阿爾卑斯絕壁飛瀑化作銀色水霧，翠綠山谷野花搖曳、木屋錯落，雨燕盤旋晴空"
+      },
+      "location": {
+        "name": {
+          "en": "Lauterbrunnen Valley, Bernese Oberland, Switzerland",
+          "zh": "瑞士伯尔尼高地劳特布龙嫩山谷"
+        },
+        "lat": 46.5935,
+        "lng": 7.9091,
+        "approximate": false
       }
     },
     {
@@ -1123,6 +1384,15 @@
         "ko": "봄안개 낀 강남 수향의 수양버들과 돌다리, 오봉선과 처마 끝 등불, 수면 위 빗방울 파문",
         "zh": "烟雨微蒙的江南古镇河道，垂柳拂过石拱桥，乌篷船静泊岸边，暖灯映波、雨点漾开层层涟漪",
         "zh-hant": "煙雨微蒙的江南古鎮河道，垂柳拂過石拱橋，烏篷船靜泊岸邊，暖燈映波、雨點漾開層層漣漪"
+      },
+      "location": {
+        "name": {
+          "en": "Wuzhen, Jiaxing, Zhejiang, China",
+          "zh": "中国浙江嘉兴乌镇水乡"
+        },
+        "lat": 30.745,
+        "lng": 120.4864,
+        "approximate": true
       }
     },
     {
@@ -1180,6 +1450,15 @@
         "ko": "분홍 종이 등불이 비추는 밤 벚꽃 터널과 잔잔한 운하 위 꽃잎의 반영",
         "zh": "粉暖提灯点亮夜樱拱廊，灯影与落樱倒映墨色河面，花瓣随夜风轻盈飘落",
         "zh-hant": "粉暖提燈點亮夜櫻拱廊，燈影與落櫻倒映墨色河面，花瓣隨夜風輕盈飄落"
+      },
+      "location": {
+        "name": {
+          "en": "Meguro River, Tokyo, Japan",
+          "zh": "日本东京目黑川"
+        },
+        "lat": 35.6443,
+        "lng": 139.6991,
+        "approximate": false
       }
     },
     {
@@ -1236,6 +1515,15 @@
         "ko": "안개 낀 계곡으로 쏟아지는 햇살 가득한 폭포와 영롱한 무지개.",
         "zh": "阳光照耀下的高山飞瀑倾泻入雾谷，水雾折射出流动彩虹与自然瀑声。",
         "zh-hant": "陽光照耀下的高山飛瀑傾瀉入霧谷，水霧折射出流動彩虹與自然瀑聲。"
+      },
+      "location": {
+        "name": {
+          "en": "Skógafoss, South Iceland",
+          "zh": "冰岛南部斯科加瀑布"
+        },
+        "lat": 63.5321,
+        "lng": -19.5113,
+        "approximate": true
       }
     },
     {
@@ -1292,6 +1580,15 @@
         "ko": "반짝이는 푸른 바다와 여름 언덕을 스쳐 지나가는 감성 해안 열차 창가.",
         "zh": "阳光洒满的复古列车车窗，伴随节奏铁轨声掠过碧蓝海岸与夏日青山。",
         "zh-hant": "陽光灑滿的復古列車車窗，伴隨節奏鐵軌聲掠過碧藍海岸與夏日青山。"
+      },
+      "location": {
+        "name": {
+          "en": "Enoshima Electric Railway, Kamakura, Japan",
+          "zh": "日本镰仓江之电海滨线"
+        },
+        "lat": 35.3067,
+        "lng": 139.5005,
+        "approximate": true
       }
     },
     {
@@ -1349,7 +1646,16 @@
         "zh": "阳光穿透湛蓝深海，波光粼粼间海豚优雅游弋、礁鲨从容巡游、成群银色小鱼灵动穿梭",
         "zh-hant": "陽光穿透湛藍深海，波光粼粼間海豚優雅游弋、礁鯊從容巡游、成群銀色小魚靈動穿梭"
       },
-      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_deep_ocean.webp"
+      "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_deep_ocean.webp",
+      "location": {
+        "name": {
+          "en": "Rock Islands, Palau, Pacific Ocean",
+          "zh": "帕劳洛克群岛西太平洋海域"
+        },
+        "lat": 7.25,
+        "lng": 134.3833,
+        "approximate": true
+      }
     },
     {
       "id": "ginkgo",
@@ -1405,6 +1711,15 @@
         "ko": "가을바람에 일렁이는 황금빛 은행나무 터널과 흩날리는 낙엽, 해 질 녘 켜지는 가로등.",
         "zh": "秋日阳光下的金色银杏长廊，微风拂动树冠落叶纷飞，黄昏公园路灯渐次亮起。",
         "zh-hant": "秋日陽光下的金色銀杏長廊，微風拂動樹冠落葉紛飛，黃昏公園路燈漸次亮起。"
+      },
+      "location": {
+        "name": {
+          "en": "Meiji Jingu Gaien, Tokyo, Japan",
+          "zh": "日本东京明治神宫外苑"
+        },
+        "lat": 35.6728,
+        "lng": 139.7175,
+        "approximate": false
       }
     },
     {
@@ -1461,8 +1776,17 @@
       "sha256": "6a3d2c4f5fd0dc1a9ba5d60d7663cb1889c0c83abf57354d0675627035407fa3",
       "updatedUtc": "2026-12-23T06:21:25Z",
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cappadocia.webp",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/cappadocia.v3.scene"
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/cappadocia.v3.scene",
+      "location": {
+        "name": {
+          "en": "Göreme, Cappadocia, Türkiye",
+          "zh": "土耳其卡帕多奇亚格雷梅"
+        },
+        "lat": 38.6431,
+        "lng": 34.8289,
+        "approximate": false
+      }
     }
   ],
-  "updatedUtc": "2026-12-23T05:12:35Z"
+  "updatedUtc": "2026-12-23T21:00:46Z"
 }
