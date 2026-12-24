@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-24T09:24:55Z",
+  "generatedUtc": "2026-12-24T16:29:49Z",
   "scenes": [
     {
       "id": "fjord",
@@ -872,11 +872,11 @@
       "id": "seine_bistro",
       "season": "winter",
       "holidayId": null,
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 5386678,
-      "sha256": "94942031fc5a259469b786560b28362773f338fb5b37b3bdc81f394aef30cfcd",
-      "updatedUtc": "2026-12-23T09:22:07Z",
+      "sizeBytes": 5303523,
+      "sha256": "855af9bf6582b5c1c921b38e3d951b593a0cf170d4fe67fe9825c91c423bbf45",
+      "updatedUtc": "2026-12-24T16:29:49Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/seine_bistro.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_seine_bistro.jpg",
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_seine_bistro.webp",
