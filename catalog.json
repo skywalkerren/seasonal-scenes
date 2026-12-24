@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-23T22:03:50Z",
+  "generatedUtc": "2026-12-24T09:24:55Z",
   "scenes": [
     {
       "id": "fjord",
@@ -527,11 +527,11 @@
       "id": "victoria_harbour",
       "season": "autumn",
       "holidayId": null,
-      "version": 9,
+      "version": 10,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 5249549,
-      "sha256": "f2d63f206e85bce21bf3f615bcb9ce0ffa7254fc37d1d423b02ee13298999442",
-      "updatedUtc": "2026-12-23T22:03:50Z",
+      "sizeBytes": 5216172,
+      "sha256": "f5057d08238d2cdcb062068a3c50c39953bae1662a83dc66a2e23dc04281bc9d",
+      "updatedUtc": "2026-12-24T09:24:55Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/victoria_harbour.v9.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_victoria_harbour.jpg",
       "fallbackImageEntry": "assets/victoria_harbour.jpg",
@@ -587,7 +587,8 @@
         "lat": 22.2855,
         "lng": 114.1577,
         "approximate": false
-      }
+      },
+      "supports24h": true
     },
     {
       "id": "amazon_rainforest",
