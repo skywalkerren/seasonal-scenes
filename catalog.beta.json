@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-24T02:55:05Z",
+  "generatedUtc": "2026-12-24T03:47:50Z",
   "scenes": [
     {
       "id": "fjord",
@@ -587,7 +587,8 @@
         "lat": 22.2855,
         "lng": 114.1577,
         "approximate": false
-      }
+      },
+      "supports24h": true
     },
     {
       "id": "amazon_rainforest",
@@ -937,13 +938,13 @@
       "id": "zhangjiajie",
       "season": "spring",
       "holidayId": null,
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/zhangjiajie.jpg",
       "defaultPrecipitation": "none",
       "dryDesktop": true,
       "supportsSnow": false,
-      "supportsRain": false,
+      "supportsRain": true,
       "pageOwnsAudio": true,
       "title": {
         "en": "Zhangjiajie",
@@ -983,9 +984,9 @@
         "zh": "晨雾云海中的石英砂岩石柱，飞瀑、崖松、猕猴与盘旋山鹰",
         "zh-hant": "晨霧雲海中的石英砂岩石柱，飛瀑、崖松、獼猴與盤旋山鷹"
       },
-      "sizeBytes": 1612215,
-      "sha256": "9243137a2685e427e4077ba9c12cc3e6333b4624bf3acd6d7bbc237d4c4ff62c",
-      "updatedUtc": "2026-12-18T12:20:01Z",
+      "sizeBytes": 25628027,
+      "sha256": "4da368a5fb8ae91da4edd14603e5df8998cfd0b1e9a1ab151348eb7e8855fdec",
+      "updatedUtc": "2026-12-24T03:47:50Z",
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_zhangjiajie.webp",
       "location": {
         "name": {
@@ -1921,7 +1922,8 @@
         "lat": 48.853,
         "lng": 2.3499,
         "approximate": false
-      }
+      },
+      "supports24h": true
     },
     {
       "id": "jaipur_holi",
@@ -2579,7 +2581,8 @@
         "lat": 35.3067,
         "lng": 139.5005,
         "approximate": true
-      }
+      },
+      "supports24h": true
     },
     {
       "id": "ginkgo",
@@ -2722,7 +2725,7 @@
       "id": "antelope_canyon",
       "season": "autumn",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/antelope_canyon.jpg",
       "defaultPrecipitation": "none",
@@ -2777,9 +2780,9 @@
         "lng": -111.3743,
         "approximate": false
       },
-      "sizeBytes": 8690093,
-      "sha256": "ce1ae7daec47fb3ad49619b9fc328f1c3e93c40ddd3eed3f8178872d24968ae6",
-      "updatedUtc": "2026-12-24T00:20:17Z",
+      "sizeBytes": 8702705,
+      "sha256": "4f05240713636c2a3fdc1e74752e1b74982f4ffe901d64b5c903bb4ec0c549f2",
+      "updatedUtc": "2026-12-24T03:47:50Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/antelope_canyon.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_antelope_canyon.jpg"
     },
@@ -2787,7 +2790,7 @@
       "id": "grand_prismatic",
       "season": "autumn",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/grand_prismatic.jpg",
       "defaultPrecipitation": "none",
@@ -2842,9 +2845,9 @@
         "lng": -110.8382,
         "approximate": false
       },
-      "sizeBytes": 8073670,
-      "sha256": "c4b9b25a65410fcc7eeabf264eaf28cf9b49c85d2613901701f8d803ba68a644",
-      "updatedUtc": "2026-12-24T00:20:17Z",
+      "sizeBytes": 8086297,
+      "sha256": "d76fc666668052f3b2577ff78d791bf0e2c1cc77b120331a8fdcb72f8519b475",
+      "updatedUtc": "2026-12-24T03:47:50Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/grand_prismatic.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_grand_prismatic.jpg"
     },
@@ -2852,7 +2855,7 @@
       "id": "antarctica_penguins",
       "season": "winter",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/antarctica_penguins.jpg",
       "defaultPrecipitation": "none",
@@ -2907,9 +2910,9 @@
         "lng": -57.1833,
         "approximate": false
       },
-      "sizeBytes": 6802933,
-      "sha256": "8dd05ca20d099299413a940c1607970df83796a63bc7ddcb0d3aa4182bc8d845",
-      "updatedUtc": "2026-12-24T00:20:17Z",
+      "sizeBytes": 6815546,
+      "sha256": "f8e079353fb56c098141fcb29aba31b72a46b66c0ba70910a8cc6c37db78b8e8",
+      "updatedUtc": "2026-12-24T03:47:50Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/antarctica_penguins.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_antarctica_penguins.jpg"
     },
@@ -2917,7 +2920,7 @@
       "id": "iguazu_falls",
       "season": "summer",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/iguazu_falls.jpg",
       "defaultPrecipitation": "none",
@@ -2972,9 +2975,9 @@
         "lng": -54.4367,
         "approximate": false
       },
-      "sizeBytes": 9431289,
-      "sha256": "1cbc4d803c039765b1937c0d40d107c1ee58e4f9b84390af0945221404fcacb6",
-      "updatedUtc": "2026-12-24T00:20:17Z",
+      "sizeBytes": 9443912,
+      "sha256": "a5d4e5b2752bb3137f2ebe4d9e04fbf4b98f80a874356f6e8ead0cdc616b0411",
+      "updatedUtc": "2026-12-24T03:47:50Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/iguazu_falls.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_iguazu_falls.jpg"
     },
@@ -2982,7 +2985,7 @@
       "id": "banff_moraine",
       "season": "autumn",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/banff_moraine.jpg",
       "defaultPrecipitation": "none",
@@ -3037,9 +3040,9 @@
         "lng": -116.186,
         "approximate": false
       },
-      "sizeBytes": 7838020,
-      "sha256": "6c9d3b07ac72f64be8a1e0a40f89e94052aaa5c45d2637bd68ec6116c8226dbf",
-      "updatedUtc": "2026-12-24T00:20:17Z",
+      "sizeBytes": 7850643,
+      "sha256": "24026b347fbcc3ddddc4ab523cf7c93434ebf4f909d8be91e1c8c989458e17e6",
+      "updatedUtc": "2026-12-24T03:47:50Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/banff_moraine.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_banff_moraine.jpg"
     },
@@ -3047,7 +3050,7 @@
       "id": "machu_picchu",
       "season": "spring",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/machu_picchu.jpg",
       "defaultPrecipitation": "none",
@@ -3102,9 +3105,9 @@
         "lng": -72.545,
         "approximate": false
       },
-      "sizeBytes": 6955799,
-      "sha256": "2b67848ece11d0bbd457696e9c8059296f395d7e88fa2c1bc405d75d712c71f4",
-      "updatedUtc": "2026-12-24T00:20:17Z",
+      "sizeBytes": 6968418,
+      "sha256": "7489feb1fc54bb470386304a0d7b03971cdf38f5fb6850ff349e2f27a62533a7",
+      "updatedUtc": "2026-12-24T03:47:50Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/machu_picchu.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_machu_picchu.jpg"
     },
@@ -3112,7 +3115,7 @@
       "id": "petra_treasury",
       "season": "autumn",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/petra_treasury.jpg",
       "defaultPrecipitation": "none",
@@ -3167,9 +3170,9 @@
         "lng": 35.4517,
         "approximate": false
       },
-      "sizeBytes": 8619350,
-      "sha256": "30f17b01c3e01e09dbe563cc11927def2017696363eeca925c641367a8aa307c",
-      "updatedUtc": "2026-12-24T00:20:17Z",
+      "sizeBytes": 8631964,
+      "sha256": "a662f1fa689eeb26bd32b420dbbfcbc78edd29141a4f4481f6b068d87fcfbf96",
+      "updatedUtc": "2026-12-24T03:47:50Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/petra_treasury.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_petra_treasury.jpg"
     },
@@ -3177,7 +3180,7 @@
       "id": "galapagos_coast",
       "season": "summer",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/galapagos_coast.jpg",
       "defaultPrecipitation": "none",
@@ -3232,9 +3235,9 @@
         "lng": -90.3128,
         "approximate": false
       },
-      "sizeBytes": 8958606,
-      "sha256": "57d945a883368c2d4833986e960c521ff705cd8d2e86d8ea56247f5269f4c81a",
-      "updatedUtc": "2026-12-24T00:20:17Z",
+      "sizeBytes": 8971227,
+      "sha256": "b977d7918cc8a897467a5a685d5e8755e9b98f6c5147df01f386fb1bbf74fbfa",
+      "updatedUtc": "2026-12-24T03:47:50Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/galapagos_coast.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_galapagos_coast.jpg"
     },
@@ -3242,7 +3245,7 @@
       "id": "baikal_ice",
       "season": "winter",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/baikal_ice.jpg",
       "defaultPrecipitation": "none",
@@ -3297,9 +3300,9 @@
         "lng": 107.35,
         "approximate": false
       },
-      "sizeBytes": 7292285,
-      "sha256": "9757d583aa3b86730d95baede94b1d43fd534ed7165af55a3a32fbc0d2d83d09",
-      "updatedUtc": "2026-12-24T00:20:17Z",
+      "sizeBytes": 7304913,
+      "sha256": "7e7470e4b559ad0b4aba80f9be3af785cb6d0ed3ae8f3d44db6311bfb6231068",
+      "updatedUtc": "2026-12-24T03:47:50Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/baikal_ice.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_baikal_ice.jpg"
     },
@@ -3307,7 +3310,7 @@
       "id": "namib_deadvlei",
       "season": "summer",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/namib_deadvlei.jpg",
       "defaultPrecipitation": "none",
@@ -3362,9 +3365,9 @@
         "lng": 15.2923,
         "approximate": false
       },
-      "sizeBytes": 6434674,
-      "sha256": "78f1e44c01601a228fb20d3599c3b820e1240e93500e2ac17b3c6328a42b24fa",
-      "updatedUtc": "2026-12-24T00:20:17Z",
+      "sizeBytes": 6447296,
+      "sha256": "73050515addf90dcc70ffe40947b12cae44291df662c8ba6c919767b62b8deea",
+      "updatedUtc": "2026-12-24T03:47:50Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/namib_deadvlei.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_namib_deadvlei.jpg"
     },
@@ -3372,7 +3375,7 @@
       "id": "great_barrier_reef",
       "season": "summer",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/great_barrier_reef.jpg",
       "defaultPrecipitation": "none",
@@ -3427,9 +3430,9 @@
         "lng": 147.6992,
         "approximate": false
       },
-      "sizeBytes": 10956002,
-      "sha256": "b36cab3bb0e7eee65dfdc0651fdd1f4f6d5d5f46d7d2666ce37393580ef50a59",
-      "updatedUtc": "2026-12-24T00:20:17Z",
+      "sizeBytes": 10968609,
+      "sha256": "ac3c8c140be24bc47c37edd99bd54946337dd3d773b26e12500a4f651a1a6531",
+      "updatedUtc": "2026-12-24T03:47:50Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/great_barrier_reef.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_great_barrier_reef.jpg"
     },
@@ -3437,7 +3440,7 @@
       "id": "socotra_dragon_blood",
       "season": "spring",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/socotra_dragon_blood.jpg",
       "defaultPrecipitation": "none",
@@ -3492,9 +3495,9 @@
         "lng": 53.95,
         "approximate": false
       },
-      "sizeBytes": 8172797,
-      "sha256": "013893b9a221aab6e43a12581a823519dedcdb5d5686fb5726a0bffd9a4d076f",
-      "updatedUtc": "2026-12-24T00:20:17Z",
+      "sizeBytes": 8185414,
+      "sha256": "061576c2938148e1d73e637666a13f24f466456aadc8f919cfa67e1d59618ff9",
+      "updatedUtc": "2026-12-24T03:47:50Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/socotra_dragon_blood.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_socotra_dragon_blood.jpg"
     },
@@ -3502,7 +3505,7 @@
       "id": "pamukkale_terraces",
       "season": "spring",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/pamukkale_terraces.jpg",
       "defaultPrecipitation": "none",
@@ -3557,9 +3560,9 @@
         "lng": 29.1211,
         "approximate": false
       },
-      "sizeBytes": 6690657,
-      "sha256": "51a11af54aafe92d3163ac00d25794937c9b389a4f0b972bb3539aef8dbde35c",
-      "updatedUtc": "2026-12-24T00:20:17Z",
+      "sizeBytes": 6703294,
+      "sha256": "c8bff4be114b25225aa0cfbd88acc539038102fbef13d155fb3276d7b66724a3",
+      "updatedUtc": "2026-12-24T03:47:50Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/pamukkale_terraces.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_pamukkale_terraces.jpg"
     },
@@ -3567,7 +3570,7 @@
       "id": "mount_bromo",
       "season": "winter",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/mount_bromo.jpg",
       "defaultPrecipitation": "none",
@@ -3622,9 +3625,9 @@
         "lng": 112.953,
         "approximate": false
       },
-      "sizeBytes": 5610095,
-      "sha256": "23840e6c480fc69e9b3ac5764b88197ec258a17f33b2494c23d21fee415ed1f6",
-      "updatedUtc": "2026-12-24T00:20:17Z",
+      "sizeBytes": 5622726,
+      "sha256": "a0d471e620cab5a0cef2538525dbd25c3a88490a741dac6d16a8c82a47561028",
+      "updatedUtc": "2026-12-24T03:47:50Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/mount_bromo.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_mount_bromo.jpg"
     }
