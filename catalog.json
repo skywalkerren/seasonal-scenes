@@ -23,8 +23,23 @@
         "zh": "北欧极光峡湾"
       },
       "description": {
-        "en": "Lofoten stilt cabins, dancing northern lights, and fjord water",
-        "zh": "罗弗敦红木屋、舞动极光与静谧峡湾夜雪"
+        "en": "Lofoten red stilt cabins under dancing aurora ribbons, snow-draped peaks, and shimmering Arctic fjord reflections",
+        "en-gb": "Lofoten red stilt cabins under dancing aurora ribbons, snow-draped peaks, and shimmering Arctic fjord reflections",
+        "fr": "Cabanes rouges sur pilotis des Lofoten sous des aurores boréales dansantes, sommets enneigés et reflets du fjord arctique",
+        "de": "Rote Stelzenhütten auf den Lofoten unter tanzenden Polarlichtern, verschneiten Gipfeln und glitzernden Fjordspiegelungen",
+        "es": "Cabañas rojas sobre pilotes en Lofoten bajo auroras boreales danzantes, picos nevados y reflejos del fiordo ártico",
+        "pt": "Cabanas vermelhas sobre palafitas em Lofoten sob auroras boreais dançantes, picos nevados e reflexos no fiorde ártico",
+        "pt-br": "Cabanas vermelhas sobre palafitas em Lofoten sob auroras boreais dançantes, picos nevados e reflexos no fiorde ártico",
+        "it": "Capanne rosse su palafitte alle Lofoten sotto aurore boreali danzanti, cime innevate e riflessi sul fiordo artico",
+        "nl": "Rode paalhutten op de Lofoten onder dansend noorderlicht, besneeuwde toppen en glinsterende fjordweerspiegelingen",
+        "pl": "Czerwone domki na palach na Lofotach pod tańczącą zorzą polarną, ośnieżonymi szczytami i odbiciami arktycznego fiordu",
+        "ru": "Красные домики на сваях на Лофотенах под танцующим северным сиянием, заснеженными пиками и отражениями фьорда",
+        "tr": "Dans eden kuzey ışıkları, karlı zirveler ve parıldayan arktik fiyort yansımaları altında Lofoten kırmızı kazıklı kulübeleri",
+        "ar": "أكواخ لوفوتن الحمراء على ركائز تحت أشرطة الشفق القطبي الراقصة والقمم الثلجية وانعكاسات المضيق القطبي",
+        "ja": "揺らめくオーロラと雪山の下、極北のフィヨルドに映り込むロフォーテンの赤い高床式漁師小屋",
+        "ko": "춤추는 오로라와 설산 아래 북극 피오르드 수면에 비치는 로포텐의 붉은 수상 오두막",
+        "zh": "罗弗敦红色木屋立于北极峡湾之上，舞动极光、雪峰倒影与静谧夜雪随风流转",
+        "zh-hant": "羅弗敦紅色木屋立於北極峽灣之上，舞動極光、雪峰倒影與靜謐夜雪隨風流轉"
       },
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_fjord.webp",
       "location": {
@@ -58,8 +73,23 @@
         "zh": "夜行列车"
       },
       "description": {
-        "en": "Inspired by a night train on an Alpine viaduct",
-        "zh": "灵感来自阿尔卑斯高架桥上的夜行列车"
+        "en": "Snowy Alpine stone viaduct with a glowing night express train, drifting snow flurries, and crisp mountain starlight",
+        "en-gb": "Snowy Alpine stone viaduct with a glowing night express train, drifting snow flurries, and crisp mountain starlight",
+        "fr": "Viaduc alpin enneigé traversé par un train de nuit illuminé, flocons dérivants et ciel étoilé de montagne",
+        "de": "Verschneites Alpen-Steinviadukt mit beleuchtetem Nachtzug, treibendem Schneegestöber und klarem Bergsternenhimmel",
+        "es": "Viaducto alpino nevado con un tren nocturno iluminado, nieve cayendo suavemente y cielo estrellado de montaña",
+        "pt": "Viaduto alpino nevado com um comboio noturno iluminado, flocos de neve suaves e céu estrelado de montanha",
+        "pt-br": "Viaduto alpino nevado com um trem noturno iluminado, flocos de neve suaves e céu estrelado de montanha",
+        "it": "Viadotto alpino innevato con un treno notturno illuminato, fiocchi di neve leggeri e cielo stellato di montagna",
+        "nl": "Besneeuwd Alpenviaduct met een verlichte nachttrein, dwarrelende sneeuwvlokken en heldere bergsterrenhemel",
+        "pl": "Ośnieżony alpejski wiadukt z rozświetlonym pociągiem nocnym, wirującymi płatkami śniegu i górskim rozgwieżdżonym niebem",
+        "ru": "Заснеженный альпийский виадук с огнями ночного экспресса, падающим снегом и чистым горным звёздным небом",
+        "tr": "Işıklı gece ekspres treni, süzülen kar taneleri ve berrak dağ yıldızları altında karlı Alp taş viyadüğü",
+        "ar": "جسر حجري ثلجي في جبال الألب يعبره قطار ليلي مضيء وسط تساقط الثلوج وسماء جبلية مرصعة بالنجوم",
+        "ja": "雪降るアルプスの石造り高架橋を走る灯りのともる夜行列車と、澄み渡る満天の星空",
+        "ko": "눈 내리는 알프스 석조 고가교 위를 달리는 불빛 가득한 야간 열차와 맑은 산악 밤하늘",
+        "zh": "阿尔卑斯雪夜石拱高架桥，温暖车窗灯火的夜行列车穿雪驶过，伴随飘雪与清澈星穹",
+        "zh-hant": "阿爾卑斯雪夜石拱高架橋，溫暖車窗燈火的夜行列車穿雪駛過，伴隨飄雪與清澈星穹"
       },
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_alpine.webp",
       "location": {
@@ -93,8 +123,23 @@
         "zh": "东北过年"
       },
       "description": {
-        "en": "Snow courtyard, spring couplets, and red lanterns",
-        "zh": "雪院、春联、红灯笼与福字"
+        "en": "Snowy Northeast China courtyard dressed in red lanterns, spring couplets, drifting snow, and festive Lunar New Year fireworks",
+        "en-gb": "Snowy Northeast China courtyard dressed in red lanterns, spring couplets, drifting snow, and festive Lunar New Year fireworks",
+        "fr": "Cour enneigée du nord-est de la Chine ornée de lanternes rouges, couplets printaniers, neige douce et feux d'artifice du Nouvel An lunaire",
+        "de": "Verschneiter Hof im Nordosten Chinas mit roten Laternen, Neujahrsspruchbändern, leisem Schneefall und festlichem Feuerwerk",
+        "es": "Patio nevado del noreste de China decorado con farolillos rojos, coplas primaverales, nieve y fuegos artificiales del Año Nuevo Lunar",
+        "pt": "Pátio nevado do nordeste da China com lanternas vermelhas, dísticos festivos, neve suave e fogo de artifício do Ano Novo Lunar",
+        "pt-br": "Pátio nevado do nordeste da China com lanternas vermelhas, dísticos festivos, neve suave e fogos do Ano Novo Lunar",
+        "it": "Cortile innevato della Cina nordorientale con lanterne rosse, distici beneauguranti, neve e fuochi del Capodanno lunare",
+        "nl": "Besneeuwde binnenplaats in Noordoost-China met rode lantaarns, lenteverzen, sneeuwvlokken en vuurwerk voor Chinees Nieuwjaar",
+        "pl": "Ośnieżony dziedziniec północno-wschodnich Chin z czerwonymi lampionami, noworocznymi napisami, śniegiem i fajerwerkami",
+        "ru": "Заснеженный двор северо-восточного Китая с красными фонарями, новогодними надписями, снегом и праздничными салютами",
+        "tr": "Kırmızı fenerler, bahar beyitleri, yağan kar ve Ay Yeni Yılı havai fişekleriyle süslü Kuzeydoğu Çin karlı avlusu",
+        "ar": "فناء ثلجي في شمال شرق الصين مزين بالفوانيس الحمراء وأبيات الربيع والثلوج المتساقطة وألعاب السنة القمرية النارية",
+        "ja": "赤い提灯と春聯が彩る中国東北の雪中庭、舞う雪と旧正月の華やかな花火",
+        "ko": "붉은 등불과 춘련으로 장식된 중국 동북의 눈 덮인 마당, 흩날리는 눈발과 설날 불꽃놀이",
+        "zh": "东北雪夜农家小院，红灯笼与喜庆春联映雪生辉，伴随飘雪、炊烟与新春烟花",
+        "zh-hant": "東北雪夜農家小院，紅燈籠與喜慶春聯映雪生輝，伴隨飄雪、炊煙與新春煙花"
       },
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_dongbei_lunar_new_year.webp",
       "location": {
@@ -128,8 +173,23 @@
         "zh": "京都"
       },
       "description": {
-        "en": "Inspired by a cherry-blossom canal in Kyoto",
-        "zh": "灵感来自京都的樱花运河"
+        "en": "Kyoto cherry-blossom canal with drifting sakura petals, stone footbridge, glowing machiya lanterns, and rippling spring water",
+        "en-gb": "Kyoto cherry-blossom canal with drifting sakura petals, stone footbridge, glowing machiya lanterns, and rippling spring water",
+        "fr": "Canal aux cerisiers en fleurs de Kyoto avec pétales de sakura dérivants, pont de pierre, lanternes machiya et eau printanière",
+        "de": "Kyotos Kirschblütenkanal mit treibenden Sakurablüten, Steinbrücke, leuchtenden Machiya-Laternen und sanft kräuselndem Wasser",
+        "es": "Canal de cerezos en flor en Kioto con pétalos de sakura a la deriva, puente de piedra, faroles machiya y agua ondulante",
+        "pt": "Canal de cerejeiras em flor em Quioto com pétalas de sakura flutuantes, ponte de pedra, lanternas machiya e água ondulante",
+        "pt-br": "Canal de cerejeiras em flor em Quioto com pétalas de sakura flutuantes, ponte de pedra, lanternas machiya e água ondulante",
+        "it": "Canale dei ciliegi in fiore a Kyoto con petali di sakura nell'aria, ponte in pietra, lanterne machiya e acqua increspata",
+        "nl": "Kersenbloesemkanaal in Kyoto met dwarrelende sakurablaadjes, stenen bruggetje, warme machiya-lantaarns en kabbelend water",
+        "pl": "Kanał kwitnących wiśni w Kioto z unoszącymi się płatkami sakury, kamiennym mostkiem, lampionami machiya i falującą wodą",
+        "ru": "Канал цветущей сакуры в Киото с кружащимися лепестками, каменным мостиком, фонарями матия и рябью весенней воды",
+        "tr": "Süzülen sakura yaprakları, taş köprü, parlayan machiya fenerleri ve dalgalanan bahar suyuyla Kyoto kiraz çiçeği kanalı",
+        "ar": "قناة أزهار الكرز في كيوتو مع بتلات الساكورا المتطايرة والجسر الحجري وفوانيس ماتشيا المتوهجة ومياه الربيع المتموجة",
+        "ja": "舞い散る桜吹雪、石橋、町家の灯りと揺れる水面が織りなす京都の春の運河",
+        "ko": "흩날리는 벚꽃잎과 돌다리, 은은한 마치야 등불과 잔물결이 어우러진 교토의 봄 운하",
+        "zh": "京都春日樱花运河，漫天飘落的樱花瓣、石桥、町家灯笼与泛起涟漪的清澈水道",
+        "zh-hant": "京都春日櫻花運河，漫天飄落的櫻花瓣、石橋、町家燈籠與泛起漣漪的清澈水道"
       },
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kyoto.webp",
       "location": {
@@ -163,8 +223,23 @@
         "zh": "水车"
       },
       "description": {
-        "en": "Inspired by a meadow watermill and its creek",
-        "zh": "灵感来自草地上的水车与溪流"
+        "en": "Sunlit countryside meadow watermill with a turning wooden wheel, sparkling creek, swaying wildflowers, and fluttering butterflies",
+        "en-gb": "Sunlit countryside meadow watermill with a turning wooden wheel, sparkling creek, swaying wildflowers, and fluttering butterflies",
+        "fr": "Moulin à eau dans une prairie ensoleillée avec roue en bois tournante, ruisseau scintillant, fleurs sauvages et papillons",
+        "de": "Sonnige Wiesen-Wassermühle mit drehendem Holzrad, glitzerndem Bach, wiegenden Wildblumen und flatternden Schmetterlingen",
+        "es": "Molino de agua en una pradera soleada con rueda de madera girando, arroyo cristalino, flores silvestres y mariposas",
+        "pt": "Moinho de água num prado ensolarado com roda de madeira a girar, ribeiro cintilante, flores silvestres e borboletas",
+        "pt-br": "Moinho de água em um prado ensolarado com roda de madeira girando, riacho cintilante, flores silvestres e borboletas",
+        "it": "Mulino ad acqua in un prato soleggiato con ruota in legno rotante, ruscello scintillante, fiori di campo e farfalle",
+        "nl": "Zonnige watermolen in een bloemenweide met draaiend houten rad, sprankelende beek, wiegende bloemen en vlinders",
+        "pl": "Słoneczny młyn wodny na łące z obracającym się drewnianym kołem, lśniącym strumieniem, polnymi kwiatami i motylami",
+        "ru": "Солнечная луговая водяная мельница с вращающимся деревянным колесом, искрящимся ручьём, полевыми цветами и бабочками",
+        "tr": "Dönen ahşap çarkı, pırıldayan deresi, salınan kır çiçekleri ve kelebekleriyle güneşli kır çayırı su değirmeni",
+        "ar": "طاحونة مائية في مرج مشمس بعجلة خشبية دوارة وجدول متلألئ وزهور برية متمايلة وفراشات ترفرف",
+        "ja": "陽光を浴びて回る木製水車、きらめく小川、揺れる野花と舞う蝶が彩る牧歌的な草原",
+        "ko": "햇살 아래 돌아가는 나무 물레방아, 반짝이는 개울, 흔들리는 들꽃과 나비가 어우러진 목초지",
+        "zh": "阳光草甸间的古朴水车磨坊，缓缓转动的木轮、澄澈溪流、摇曳野花与翩跹彩蝶",
+        "zh-hant": "陽光草甸間的古樸水車磨坊，緩緩轉動的木輪、澄澈溪流、搖曳野花與翩躚彩蝶"
       },
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_watermill.webp",
       "location": {
@@ -198,8 +273,23 @@
         "zh": "阿马尔菲露台"
       },
       "description": {
-        "en": "Lemon boughs, sunlit coast, and sea",
-        "zh": "柠檬枝桠、阳光海岸与碧海"
+        "en": "Sun-drenched Amalfi lemon terrace overlooking cliffside villas, sparkling Tyrrhenian swells, drifting clouds, and coastal breeze",
+        "en-gb": "Sun-drenched Amalfi lemon terrace overlooking cliffside villas, sparkling Tyrrhenian swells, drifting clouds, and coastal breeze",
+        "fr": "Terrasse de citronniers d'Amalfi surplombant les villas côtières, houle tyrrhénienne scintillante, nuages dérivants et brise marine",
+        "de": "Sonnendurchflutete Amalfi-Zitronenterrasse über Klippenvillen, glitzernden Wellen des Tyrrhenischen Meeres und Meeresbrise",
+        "es": "Terraza de limoneros en Amalfi sobre villas costeras, oleaje brillante del mar Tirreno, nubes suaves y brisa marina",
+        "pt": "Terraço de limoeiros em Amalfi sobre vilas na falésia, ondas cintilantes do mar Tirreno, nuvens suaves e brisa costeira",
+        "pt-br": "Terraço de limoeiros em Amalfi sobre vilas na falésia, ondas cintilantes do mar Tirreno, nuvens suaves e brisa costeira",
+        "it": "Terrazza di limoni ad Amalfi affacciata su ville a picco, onde scintillanti del Tirreno, nuvole leggere e brezza marina",
+        "nl": "Zonovergoten citroenterras aan de Amalfikust met klifvilla's, glinsterende Tyrreense golven, wolken en zeebries",
+        "pl": "Słoneczny taras cytrynowy w Amalfi z widokiem na klifowe wille, lśniące fale Morza Tyrreńskiego, obłoki i morską bryzę",
+        "ru": "Солнечная лимонная терраса Амальфи с видом на виллы на скалах, искрящиеся волны Тирренского моря, облака и морской бриз",
+        "tr": "Yamaç villalarına, parıldayan Tiren dalgalarına, süzülen bulutlara ve deniz meltemine bakan güneşli Amalfi limon terası",
+        "ar": "شرفة ليمون مشمسة في أمالفي تطل على الفيلات الساحلية وأمواج البحر التيراني المتلألئة والغيوم ونسيم البحر",
+        "ja": "レモンの枝越しに断崖の街並みときらめくティレニア海の波、流れる雲と海風を望むアマルフィ海岸",
+        "ko": "레몬 가지 너머 절벽 마을과 반짝이는 티레니아해 물결, 흐르는 구름과 바닷바람이 어우러진 아말피 해안",
+        "zh": "阿马尔菲阳光柠檬露台，远眺悬崖海滨村落，实时渲染的地中海涌浪白沫、流云与24小时海天光影",
+        "zh-hant": "阿瑪爾菲陽光檸檬露台，遠眺懸崖海濱村落，即時渲染的地中海湧浪白沫、流雲與24小時海天光影"
       },
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_amalfi.webp",
       "location": {
@@ -233,8 +323,23 @@
         "zh": "缘侧夏雨"
       },
       "description": {
-        "en": "Bamboo garden, summer rain, and wind chime",
-        "zh": "竹林庭院、夏日骤雨与风铃"
+        "en": "Japanese wooden engawa veranda overlooking a lush bamboo garden with summer rain showers, swaying glass furin wind chime, and dripping eaves",
+        "en-gb": "Japanese wooden engawa veranda overlooking a lush bamboo garden with summer rain showers, swaying glass furin wind chime, and dripping eaves",
+        "fr": "Véranda japonaise engawa donnant sur un jardin de bambous sous une averse d'été, carillon en verre furin et gouttes sous l'avant-toit",
+        "de": "Japanische Holzveranda Engawa mit Blick auf einen Bambusgarten im Sommerregen, wiegendem Glaswindspiel und tropfendem Dach",
+        "es": "Veranda japonesa engawa frente a un jardín de bambú bajo la lluvia de verano, campanilla de vidrio furin y gotas del alero",
+        "pt": "Varanda japonesa engawa virada para um jardim de bambu sob chuva de verão, sino de vento furin e gotas no beiral",
+        "pt-br": "Varanda japonesa engawa voltada para um jardim de bambu sob chuva de verão, sino de vento furin e gotas no beiral",
+        "it": "Veranda giapponese engawa affacciata su un giardino di bambù sotto la pioggia estiva, campanella furin e gocce dalla grondaia",
+        "nl": "Japanse houten engawa-veranda met uitzicht op een bamboetuin in de zomerregen, wiegende glazen windgong en druppelende dakrand",
+        "pl": "Japońska drewniana weranda engawa z widokiem na bambusowy ogród w letnim deszczu, szklanym dzwonkiem furin i kroplami z okapu",
+        "ru": "Японская деревянная веранда энгава с видом на бамбуковый сад под летним дождём, стеклянным колокольчиком фурин и капелью",
+        "tr": "Yaz yağmuru altındaki bambu bahçesine, salınan cam furin rüzgar çanına ve damlayan saçaklara bakan Japon ahşap engawa verandası",
+        "ar": "شرفة إنغاوا اليابانية الخشبية تطل على حديقة خيزران تحت أمطار الصيف وجرس رياح زجاجي متمايل وقطرات المطر",
+        "ja": "夏の驟雨に濡れる竹林庭園、揺れるガラス風鈴と軒先の雨粒を眺める日本家屋の縁側",
+        "ko": "여름 소나기가 내리는 대나무 정원, 흔들리는 유리 풍경과 처마 끝 빗방울을 바라보는 일본식 툇마루",
+        "zh": "日式木质缘侧长廊，外望翠竹庭院与夏日骤雨，玻璃风铃随风轻摆、檐下雨滴涟漪层层",
+        "zh-hant": "日式木質緣側長廊，外望翠竹庭院與夏日驟雨，玻璃風鈴隨風輕擺、簷下雨滴漣漪層層"
       },
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_engawa.webp",
       "location": {
@@ -268,8 +373,23 @@
         "zh": "向日葵道口"
       },
       "description": {
-        "en": "Sunset field and a passing coastal train",
-        "zh": "日落花田与驶过的海滨列车"
+        "en": "Golden sunset sunflower field swaying in warm breeze as a coastal commuter train glides past the glowing horizon",
+        "en-gb": "Golden sunset sunflower field swaying in warm breeze as a coastal commuter train glides past the glowing horizon",
+        "fr": "Champ de tournesols au coucher du soleil ondulant dans la brise chaude tandis qu'un train côtier longe l'horizon doré",
+        "de": "Goldenes Sonnenblumenfeld im Abendrot, das sich im warmen Wind wiegt, während ein Küstenzug am Horizont vorbeigleitet",
+        "es": "Campo dorado de girasoles al atardecer meciéndose en la brisa mientras un tren costero recorre el horizonte luminoso",
+        "pt": "Campo dourado de girassóis ao pôr do sol balançando na brisa quente enquanto um comboio costeiro desliza no horizonte",
+        "pt-br": "Campo dourado de girassóis ao pôr do sol balançando na brisa quente enquanto um trem costeiro desliza no horizonte",
+        "it": "Campo dorato di girasoli al tramonto ondeggiante nella brezza calda mentre un treno costiero scorre all'orizzonte",
+        "nl": "Gouden zonnebloemveld bij zonsondergang in de warme bries terwijl een kusttrein langs de gloeiende horizon glijdt",
+        "pl": "Złote pole słoneczników o zachodzie słońca kołyszące się na wietrze, gdy nadmorski pociąg mknie wzdłuż horyzontu",
+        "ru": "Золотое поле подсолнухов на закате, колышущееся на тёплом ветру, пока прибрежный поезд скользит вдоль горизонта",
+        "tr": "Sıcak esintide salınan altın gün batımı ayçiçeği tarlası ve parıldayan ufukta süzülen sahil treni",
+        "ar": "حقل عباد شمس ذهبي عند الغروب يتمايل في النسيم الدافئ بينما يمر قطار ساحلي على طول الأفق المتوهج",
+        "ja": "夕焼けに染まる向日葵畑が暖かな風に揺れ、きらめく海辺の線路を列車が駆け抜ける夏の情景",
+        "ko": "노을빛 해바라기 밭이 따뜻한 바람에 흔들리고 빛나는 수평선 너머로 해안 열차가 지나가는 여름 풍경",
+        "zh": "金色夕阳下的漫山向日葵花田随暖风摇曳，海滨列车沿着晚霞地平线缓缓驶过",
+        "zh-hant": "金色夕陽下的漫山向日葵花田隨暖風搖曳，海濱列車沿著晚霞地平線緩緩駛過"
       },
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_sunflower.webp",
       "location": {
@@ -303,8 +423,23 @@
         "zh": "星空荧光湾"
       },
       "description": {
-        "en": "Milky Way, lighthouse, and glowing tide",
-        "zh": "银河、灯塔与荧光海浪"
+        "en": "Midnight coastal cove beneath a vivid Milky Way, sweeping lighthouse beam, and bioluminescent blue waves lapping the shore",
+        "en-gb": "Midnight coastal cove beneath a vivid Milky Way, sweeping lighthouse beam, and bioluminescent blue waves lapping the shore",
+        "fr": "Crique côtière de minuit sous une Voie lactée éclatante, faisceau de phare tournant et vagues bleues bioluminescentes",
+        "de": "Mitternächtliche Küstenbucht unter klarer Milchstraße, kreisendem Leuchtturmstrahl und biolumineszenten blauen Wellen",
+        "es": "Cala costera a medianoche bajo una Vía Láctea brillante, haz giratorio del faro y olas azules bioluminiscentes",
+        "pt": "Enseada costeira à meia-noite sob uma Via Láctea nítida, feixe giratório do farol e ondas azuis bioluminescentes",
+        "pt-br": "Enseada costeira à meia-noite sob uma Via Láctea nítida, feixe giratório do farol e ondas azuis bioluminescentes",
+        "it": "Baia costiera a mezzanotte sotto una Via Lattea nitida, fascio rotante del faro e onde blu bioluminescenti",
+        "nl": "Middernachtelijke kustbaai onder een heldere Melkweg, draaiende vuurtorenstraal en bioluminescente blauwe golven",
+        "pl": "Nocna zatoka pod wyraźną Drogą Mleczną, snop światła latarni morskiej i bioluminescencyjne błękitne fale",
+        "ru": "Полуночная прибрежная бухта под ярким Млечным Путём, луч маяка и биолюминесцентные голубые волны у берега",
+        "tr": "Parlak Samanyolu, dönen deniz feneri ışığı ve kıyıya vuran biyolüminesans mavi dalgalarla gece yarısı sahil koyu",
+        "ar": "خليج ساحلي في منتصف الليل تحت درب التبانة الساطع وشعاع المنارة الدوار والأمواج الزرقاء المتوهجة حيوياً",
+        "ja": "満天の天の川の下、灯台の回転光と青く光る夜光虫の波が打ち寄せる真夜中の入り江",
+        "ko": "선명한 은하수 아래 등대 불빛이 회전하고 푸른 발광 파도가 밀려드는 한밤의 해안 만",
+        "zh": "璀璨银河笼罩下的午夜海湾，旋转灯塔光束划破夜空，荧光蓝眼泪海浪轻拍礁岸",
+        "zh-hant": "璀璨銀河籠罩下的午夜海灣，旋轉燈塔光束劃破夜空，螢光藍眼淚海浪輕拍礁岸"
       },
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cove.webp",
       "location": {
@@ -338,8 +473,23 @@
         "zh": "红木廊桥"
       },
       "description": {
-        "en": "Autumn maples, red bridge, and creek",
-        "zh": "秋日红枫、红木廊桥与溪流"
+        "en": "New England red covered bridge framed by blazing autumn maples, drifting fallen leaves, and a babbling rocky creek",
+        "en-gb": "New England red covered bridge framed by blazing autumn maples, drifting fallen leaves, and a babbling rocky creek",
+        "fr": "Pont couvert rouge de Nouvelle-Angleterre encadré d'érables flamboyants, feuilles d'automne tombantes et ruisseau rocheux",
+        "de": "Rote überdachte Brücke in Neuengland umrahmt von leuchtendem Herbstahorn, fallendem Laub und murmelndem Bach",
+        "es": "Puente cubierto rojo de Nueva Inglaterra rodeado de arces otoñales intensos, hojas cayendo y un arroyo rocoso",
+        "pt": "Ponte coberta vermelha da Nova Inglaterra rodeada de áceres outonais vibrantes, folhas a cair e ribeiro rochoso",
+        "pt-br": "Ponte coberta vermelha da Nova Inglaterra cercada por bordos outonais vibrantes, folhas caindo e riacho rochoso",
+        "it": "Ponte coperto rosso del New England incorniciato da aceri autunnali infuocati, foglie cadenti e ruscello roccioso",
+        "nl": "Rode overdekte brug in New England omringd door vurige herfstesdoorns, dwarrelende bladeren en een kabbelende beek",
+        "pl": "Czerwony kryty most w Nowej Anglii pośród płonących jesiennych klonów, spadających liści i kamienistego potoku",
+        "ru": "Красный крытый мост Новой Англии в обрамлении пылающих осенних клёнов, падающей листвы и журчащего ручья",
+        "tr": "Alev kırmızısı sonbahar akçaağaçları, dökülen yapraklar ve şırıldayan kayalık dereyle çevrili New England kırmızı kapalı köprüsü",
+        "ar": "جسر نيو إنغلاند الخشبي الأحمر المغطى محاطاً بأشجار القيقب الخريفية المتوهجة وأوراق الشجر المتساقطة وجدول صخري",
+        "ja": "燃えるような紅葉の楓に彩られたニューイングランドの赤い屋根付き橋、舞い落ちる枯葉とせせらぎ",
+        "ko": "붉게 물든 단풍나무와 흩날리는 낙엽, 졸졸 흐르는 계곡물에 둘러싸인 뉴잉글랜드의 붉은 지붕 다리",
+        "zh": "佛蒙特秋日红木廊桥，漫山红枫与飘落秋叶随风起舞，桥下清澈溪水潺潺流淌",
+        "zh-hant": "佛蒙特秋日紅木廊橋，漫山紅楓與飄落秋葉隨風起舞，橋下清澈溪水潺潺流淌"
       },
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_vermont.webp",
       "location": {
@@ -373,8 +523,23 @@
         "zh": "秋雨阁楼书房"
       },
       "description": {
-        "en": "Rainy dormer window, lamp, and warm cider",
-        "zh": "雨窗、绿罩台灯与热苹果酒"
+        "en": "Cozy attic study beside a rain-streaked dormer window, warm green banker's lamp, steaming spiced cider, and gentle storm pattering",
+        "en-gb": "Cosy attic study beside a rain-streaked dormer window, warm green banker's lamp, steaming spiced cider, and gentle storm pattering",
+        "fr": "Bureau mansardé chaleureux près d'une lucarne ruisselante de pluie, lampe verte de banquier, cidre chaud fumant et pluie douce",
+        "de": "Gemütliches Dachgeschoss-Arbeitszimmer am regennassen Gaubenfenster, grüne Bankerlampe, dampfender Apfelwein und sanfter Regen",
+        "es": "Acogedor estudio abuhardillado junto a una ventana con lluvia, lámpara verde cálida, sidra especiada humeante y lluvia suave",
+        "pt": "Escritório acolhedor no sótão junto a uma janela chuvosa, candeeiro verde quente, sidra fumegante e chuva suave",
+        "pt-br": "Escritório aconchegante no sótão junto a uma janela chuvosa, luminária verde quente, cidra fumegante e chuva suave",
+        "it": "Accogliente studio in mansarda accanto a un abbaino rigato di pioggia, lampada verde calda, sidro fumante e pioggia lieve",
+        "nl": "Knusse zolderwerkkamer bij een regennat dakraam, warme groene bankierslamp, dampende cider en zacht tikkende regen",
+        "pl": "Przytulny gabinet na poddaszu przy oknie z kroplami deszczu, ciepła zielona lampka, parujący cydr i kojący deszcz",
+        "ru": "Уютный мансардный кабинет у залитого дождём окна, тёплая зелёная лампа, дымящийся пряный сидр и мягкий стук дождя",
+        "tr": "Yağmur damlalı çatı penceresi, sıcak yeşil masa lambası, tüten baharatlı elma şarabı ve hafif yağmur sesiyle sıcacık çalışma odası",
+        "ar": "غرفة دراسة دافئة في العلية بجانب نافذة تبللها الأمطار ومصباح أخضر دافئ وعصير تفاح ساخن يتصاعد منه البخار",
+        "ja": "雨粒が伝う屋根裏のドーマー窓、温かな緑のバンカーズランプと湯気の立つホットサイダーがある静かな書斎",
+        "ko": "빗방울이 흐르는 다락방 창가, 따뜻한 초록 뱅커스 램프와 김이 모락모락 나는 애플 사이다가 있는 아늑한 서재",
+        "zh": "秋雨滴落的阁楼书房，暖光绿罩台灯与袅袅热气的肉桂苹果酒，窗外雨丝轻敲玻璃",
+        "zh-hant": "秋雨滴落的閣樓書房，暖光綠罩台燈與裊裊熱氣的肉桂蘋果酒，窗外雨絲輕敲玻璃"
       },
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_study.webp",
       "location": {
@@ -408,8 +573,23 @@
         "zh": "红叶古寺小径"
       },
       "description": {
-        "en": "Maple path, stone lanterns, and water basin",
-        "zh": "枫叶石阶、石灯笼与竹筒水钵"
+        "en": "Kyoto Arashiyama autumn maple pathway with glowing stone lanterns, dripping bamboo tsukubai water basin, and drifting crimson leaves",
+        "en-gb": "Kyoto Arashiyama autumn maple pathway with glowing stone lanterns, dripping bamboo tsukubai water basin, and drifting crimson leaves",
+        "fr": "Sentier d'érables d'automne à Arashiyama avec lanternes de pierre illuminées, bassin tsukubai en bambou et feuilles pourpres",
+        "de": "Herbstlicher Ahornpfad in Arashiyama mit leuchtenden Steinlaternen, tropfendem Bambus-Wasserbecken und treibendem roten Laub",
+        "es": "Sendero otoñal de arces en Arashiyama con linternas de piedra iluminadas, fuente de bambú tsukubai y hojas carmesí",
+        "pt": "Trilho outonal de áceres em Arashiyama com lanternas de pedra acesas, fonte de bambu tsukubai e folhas carmesim",
+        "pt-br": "Trilha outonal de bordos em Arashiyama com lanternas de pedra acesas, fonte de bambu tsukubai e folhas carmesim",
+        "it": "Sentiero autunnale di aceri ad Arashiyama con lanterne di pietra accese, vasca tsukubai in bambù e foglie cremisi",
+        "nl": "Herfstpad met esdoorns in Arashiyama met verlichte stenen lantaarns, bamboe waterbekken en dwarrelende rode bladeren",
+        "pl": "Jesienna ścieżka klonowa w Arashiyama ze świecącymi kamiennymi latarniami, bambusową misą tsukubai i czerwonymi liśćmi",
+        "ru": "Осенняя кленовая тропа Арасиямы с тёплыми каменными фонарями, бамбуковой чашей цукубай и кружащимися алыми листьями",
+        "tr": "Parlayan taş fenerleri, damlayan bambu tsukubai su havuzu ve süzülen kızıl yapraklarıyla Kyoto Arashiyama sonbahar akçaağaç yolu",
+        "ar": "ممر القيقب الخريفي في أراشيياما بكيوتو مع الفوانيس الحجرية المضيئة وحوض الماء المصنوع من الخيزران والأوراق القرمزية المتطايرة",
+        "ja": "灯りのともる石灯籠、水滴が波紋を広げる竹の蹲踞、舞い散る紅葉が織りなす京都・嵐山の石畳",
+        "ko": "은은한 석등과 물방울이 떨어지는 대나무 수반, 흩날리는 붉은 단풍잎이 어우러진 교토 아라시야마 돌길",
+        "zh": "京都岚山红叶石阶小径，暖光石灯笼、滴水成涟的竹筒水钵与随风飘落的绯红枫叶",
+        "zh-hant": "京都嵐山紅葉石階小徑，暖光石燈籠、滴水成漣的竹筒水缽與隨風飄落的緋紅楓葉"
       },
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_arashiyama.webp",
       "location": {
@@ -443,8 +623,23 @@
         "zh": "秋月雾湖"
       },
       "description": {
-        "en": "Golden moon, misty pier, and sky lanterns",
-        "zh": "金色满月、雾气栈桥与天灯"
+        "en": "Golden harvest full moon over a misty wooden lake pier, rising glowing sky lanterns, and tranquil shimmering water reflections",
+        "en-gb": "Golden harvest full moon over a misty wooden lake pier, rising glowing sky lanterns, and tranquil shimmering water reflections",
+        "fr": "Pleine lune dorée des moissons sur une jetée brumeuse, lanternes célestes lumineuses s'élevant et reflets paisibles sur le lac",
+        "de": "Goldener Erntevollmond über einem nebligen Holzsteg, aufsteigende Himmelslaternen und ruhige Spiegelungen im See",
+        "es": "Luna llena dorada de cosecha sobre un muelle brumoso, farolillos celestes ascendiendo y reflejos tranquilos en el lago",
+        "pt": "Lua cheia dourada sobre um cais de madeira enevoado, lanternas celestes a subir e reflexos serenos no lago",
+        "pt-br": "Lua cheia dourada sobre um píer de madeira enevoado, lanternas celestes subindo e reflexos serenos no lago",
+        "it": "Luna piena dorata su un pontile avvolto nella nebbia, lanterne volanti luminose e riflessi quieti sul lago",
+        "nl": "Gouden oogstvolle maan boven een mistige houten steiger, opstijgende wensballonnen en verstilde weerspiegelingen in het meer",
+        "pl": "Złota pełnia księżyca nad zamglonym drewnianym pomostem, unoszące się lampiony i spokojne odbicia na tafli jeziora",
+        "ru": "Золотое полнолуние над туманным деревянным пирсом, взмывающие небесные фонарики и тихие отражения на глади озера",
+        "tr": "Sisli ahşap göl iskelesi üzerinde altın hasat dolunayı, yükselen dilek fenerleri ve dingin göl yansımaları",
+        "ar": "بدر الحصاد الذهبي فوق رصيف بحيرة ضبابي مع فوانيس السماء المضيئة الصاعدة وانعكاسات المياه الهادئة",
+        "ja": "霧の漂う木製桟橋の上に昇る黄金の満月、夜空へ舞い上がる天灯と穏やかな湖面の映り込み",
+        "ko": "안개 낀 나무 부두 위로 떠오른 황금빛 보름달, 밤하늘로 날아오르는 풍등과 잔잔한 호수 물결",
+        "zh": "金色满月高悬于薄雾木栈桥之上，祈福天灯冉冉升空，湖面映出静谧流光倒影",
+        "zh-hant": "金色滿月高懸於薄霧木棧橋之上，祈福天燈冉冉升空，湖面映出靜謐流光倒影"
       },
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_harvest.webp",
       "location": {
@@ -678,9 +873,23 @@
         "zh-hant": "聖誕小鎮廣場"
       },
       "description": {
-        "en": "Strolling villagers, glowing market stalls, festive garlands, and snowfall",
-        "zh": "漫步的行人、温暖市集灯火、摇曳花环与圣诞飞雪",
-        "zh-hant": "漫步的行人、溫暖市集燈火、搖曳花環與聖誕飛雪"
+        "en": "Festive European Christmas market square with glowing timber stalls, swaying evergreen garlands, strolling silhouettes, and gentle snowfall",
+        "en-gb": "Festive European Christmas market square with glowing timber stalls, swaying evergreen garlands, strolling silhouettes, and gentle snowfall",
+        "fr": "Place de marché de Noël européen avec chalets illuminés, guirlandes de sapin oscillantes, promeneurs et neige douce",
+        "de": "Festlicher europäischer Weihnachtsmarktplatz mit leuchtenden Holzständen, schwingenden Tannengirlanden, Spaziergängern und Schneefall",
+        "es": "Plaza navideña europea con puestos de madera iluminados, guirnaldas festivas meciéndose, paseantes y nieve suave",
+        "pt": "Praça de mercado de Natal europeu com bancas de madeira iluminadas, grinaldas festivas, transeuntes e neve suave",
+        "pt-br": "Praça de mercado de Natal europeu com barracas de madeira iluminadas, guirlandas festivas, visitantes e neve suave",
+        "it": "Piazza del mercatino di Natale europeo con bancarelle illuminate, ghirlande oscillanti, passanti e leggera nevicata",
+        "nl": "Sfeervol Europees kerstmarktplein met verlichte houten kraampjes, wiegende guirlandes, wandelaars en zachte sneeuwval",
+        "pl": "Świąteczny europejski jarmark bożonarodzeniowy ze świecącymi straganami, girlandami, spacerowiczami i lekkim śniegiem",
+        "ru": "Праздничная европейская рождественская ярмарка с тёплыми огнями лавок, качающимися гирляндами, прохожими и мягким снегопадом",
+        "tr": "Işıklı ahşap tezgahları, salınan çam çelenkleri, gezinen ziyaretçileri ve yumuşak kar yağışıyla Avrupa Noel pazarı meydanı",
+        "ar": "ساحة سوق عيد الميلاد الأوروبية الاحتفالية بأكشاكها الخشبية المضيئة وأكاليل الصنوبر المتمايلة والمارة وتساقط الثلوج اللطيف",
+        "ja": "温かな灯りの木造屋台、揺れるもみの木ガーランド、行き交う人影と優しい雪が彩るヨーロッパのクリスマス市",
+        "ko": "따뜻한 불빛의 목조 상점, 흔들리는 크리스마스 화환, 거니는 사람들과 포근한 눈발이 어우러진 유럽 크리스마스 광장",
+        "zh": "欧洲圣诞市集广场，温暖木屋摊位、摇曳松枝花环、漫步行人与冬夜轻盈飞雪",
+        "zh-hant": "歐洲聖誕市集廣場，溫暖木屋攤位、搖曳松枝花環、漫步行人與冬夜輕盈飛雪"
       },
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_town.webp",
       "location": {
@@ -714,8 +923,23 @@
         "zh": "小屋"
       },
       "description": {
-        "en": "Inspired by a snowbound cabin in the mountains",
-        "zh": "灵感来自山中被雪覆盖的小屋"
+        "en": "Snowbound alpine log cabin glowing with warm hearth windows, curling chimney smoke, frosted pines, and quiet mountain snowfall",
+        "en-gb": "Snowbound alpine log cabin glowing with warm hearth windows, curling chimney smoke, frosted pines, and quiet mountain snowfall",
+        "fr": "Chalet alpin enneigé aux fenêtres chaleureusement éclairées, fumée de cheminée, sapins givrés et chute de neige paisible",
+        "de": "Verschneite Berghütte mit warm leuchtenden Fenstern, aufsteigendem Kaminrauch, verschneiten Kiefern und leisem Schneefall",
+        "es": "Cabaña alpina rodeada de nieve con ventanas cálidamente iluminadas, humo de chimenea, pinos helados y nevada tranquila",
+        "pt": "Cabana alpina coberta de neve com janelas acolhedoras, fumo da chaminé, pinheiros gelados e neve serena",
+        "pt-br": "Cabana alpina coberta de neve com janelas acolhedoras, fumaça na chaminé, pinheiros gelados e neve serena",
+        "it": "Baita alpina innevata con finestre calde e accese, fumo dal camino, pini imbiancati e silenziosa nevicata",
+        "nl": "Ingesneeuwde berghut met warm verlichte ramen, kringelende schoorsteenrook, besneeuwde dennen en stille sneeuwval",
+        "pl": "Zasypana śniegiem górska chata z ciepłym światłem w oknach, dymem z komina, oszronionymi sosnami i cichym śniegiem",
+        "ru": "Заснеженная горная хижина с тёплым светом в окнах, вьющимся дымком из трубы, заиндевелыми соснами и тихим снегопадом",
+        "tr": "Sıcak şömine ışıklı pencereleri, tüten bacası, karlı çamları ve sakin dağ kar yağışıyla karla kaplı dağ kulübesi",
+        "ar": "كوخ جبلي محاط بالثلوج يتوهج بنوافذ دافئة ودخان مدخنة متصاعد وأشجار صنوبر متجمدة وتساقط ثلوج هادئ",
+        "ja": "暖かな窓明かりと煙突から立ち昇る煙、雪化粧の松林に静かに雪が降り積もる山間の丸太小屋",
+        "ko": "따뜻한 창가 불빛과 굴뚝 연기, 눈 덮인 소나무 숲 사이로 고요히 눈이 내리는 산속 통나무 오두막",
+        "zh": "深山雪夜原木小屋，暖黄窗灯与袅袅炊烟相映，雾凇松林间静静飘落冬雪",
+        "zh-hant": "深山雪夜原木小屋，暖黃窗燈與裊裊炊煙相映，霧凇松林間靜靜飄落冬雪"
       },
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cabin.webp",
       "location": {
@@ -749,8 +973,23 @@
         "zh": "壁炉"
       },
       "description": {
-        "en": "Inspired by a cottage hearth, with snow beyond the window",
-        "zh": "灵感来自小屋壁炉，雪只落在窗外"
+        "en": "Intimate stone cottage hearth with crackling live fireplace flames, glowing embers, warm timber interior, and snow drifting outside the window",
+        "en-gb": "Intimate stone cottage hearth with crackling live fireplace flames, glowing embers, warm timber interior, and snow drifting outside the window",
+        "fr": "Âtre chaleureux de cottage en pierre avec flammes crépitantes, braises rougeoyantes et neige tombant doucement dehors",
+        "de": "Gemütlicher Steinkamin im Cottage mit knisternden Flammen, glühender Glut, warmem Holzinterieur und Schneefall vor dem Fenster",
+        "es": "Hogar acogedor de piedra con llamas vivas crepitantes, brasas cálidas, interior de madera y nieve cayendo tras la ventana",
+        "pt": "Lareira acolhedora de pedra com chamas vivas a crepitar, brasas quentes e neve a cair lá fora pela janela",
+        "pt-br": "Lareira aconchegante de pedra com chamas vivas crepitando, brasas quentes e neve caindo lá fora pela janela",
+        "it": "Focolare in pietra di un cottage con fiamme scoppiettanti, braci ardenti, interni in legno e neve fuori dalla finestra",
+        "nl": "Knusse stenen cottagehaard met knisperende vlammen, gloeiende kooltjes, warm houten interieur en sneeuw buiten het raam",
+        "pl": "Przytulny kamienny kominek z trzaskającym ogniem, żarzącym się węglem, ciepłym drewnem i śniegiem za oknem",
+        "ru": "Уютный каменный камин с живым потрескивающим пламенем, тлеющими углями, тёплым деревом и снегопадом за окном",
+        "tr": "Çıtırdayan canlı şömine alevleri, kor közler, sıcak ahşap iç mekan ve pencere dışında yağan karla samimi taş kır evi ocağı",
+        "ar": "مدفأة كوخ حجري دافئة بلهب حي متراقص وجمر متوهج وتصميم خشبي حميمي بينما تتساقط الثلوج خارج النافذة",
+        "ja": "パチパチと揺らめく暖炉の炎と熾火、温もりある室内と窓の外に舞う雪を対比させた冬のリビング",
+        "ko": "타닥거리는 벽난로 불꽃과 붉은 숯불, 아늑한 실내 너머 창밖으로 눈이 내리는 겨울 오두막",
+        "zh": "温馨石砌小屋壁炉，跃动火焰与微红余烬噼啪作响，窗外冬雪纷飞而屋内暖意融融",
+        "zh-hant": "溫馨石砌小屋壁爐，躍動火焰與微紅餘燼劈啪作響，窗外冬雪紛飛而屋內暖意融融"
       },
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_fireside.webp",
       "location": {
@@ -784,8 +1023,23 @@
         "zh": "跨年之夜 2026→2027"
       },
       "description": {
-        "en": "Midnight rooftop stage, 3D drone show, balloons & live countdown",
-        "zh": "午夜屋顶舞台、3D无人机光影秀、气球与实时倒计时"
+        "en": "Midnight city rooftop celebration featuring a synchronized 3D drone light show, rising balloons, dazzling fireworks, and live New Year countdown",
+        "en-gb": "Midnight city rooftop celebration featuring a synchronised 3D drone light show, rising balloons, dazzling fireworks, and live New Year countdown",
+        "fr": "Célébration urbaine sur un toit à minuit avec spectacle de drones 3D, ballons lumineux, feux d'artifice et compte à rebours en direct",
+        "de": "Mitternachtsfeier auf einer Dachterrasse mit 3D-Drohnen-Lichtshow, aufsteigenden Ballons, Feuerwerk und Live-Countdown",
+        "es": "Celebración urbana de medianoche en una azotea con espectáculo de drones 3D, globos flotantes, fuegos artificiales y cuenta atrás en vivo",
+        "pt": "Celebração de meia-noite num terraço urbano com espetáculo de drones 3D, balões, fogo de artifício e contagem decrescente ao vivo",
+        "pt-br": "Celebração de meia-noite em um terraço urbano com show de drones 3D, balões, fogos de artifício e contagem regressiva ao vivo",
+        "it": "Festa di mezzanotte su una terrazza cittadina con spettacolo di droni 3D, palloncini, fuochi d'artificio e conto alla rovescia dal vivo",
+        "nl": "Middernachtelijk dakterrasfeest met een 3D-dronelichtshow, opstijgende ballonnen, vuurwerk en live nieuwjaarstimer",
+        "pl": "Sylwestrowe przyjęcie na dachu z pokazem dronów 3D, unoszącymi się balonami, fajerwerkami i odliczaniem na żywo",
+        "ru": "Полуночный праздник на крыше мегаполиса с 3D-шоу дронов, воздушными шарами, фейерверками и живым обратным отсчётом",
+        "tr": "Senkronize 3B drone ışık gösterisi, yükselen balonlar, göz kamaştırıcı havai fişekler ve canlı geri sayımla gece yarısı çatı kutlaması",
+        "ar": "احتفال منتصف الليل على سطح مدينة مع عرض أضواء طائرات مسيرة ثلاثية الأبعاد وبالونات صاعدة وألعاب نارية وعد تنازلي مباشر",
+        "ja": "3Dドローンショー、舞い上がるバルーン、華やかな花火とリアルタイムカウントダウンが彩る都会の年越しルーフトップ",
+        "ko": "3D 드론 라이트 쇼, 떠오르는 풍선, 화려한 불꽃놀이와 실시간 카운트다운이 펼쳐지는 도심 루프탑 새해 축제",
+        "zh": "午夜都市屋顶跨年舞台，同步3D无人机光影矩阵、升空气球、绚烂烟花与实时跨年倒计时",
+        "zh-hant": "午夜都市屋頂跨年舞台，同步3D無人機光影矩陣、升空氣球、絢爛煙花與即時跨年倒數計時"
       },
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_newyear.webp",
       "location": {
@@ -819,8 +1073,23 @@
         "zh": "温室"
       },
       "description": {
-        "en": "Inspired by a glass conservatory and a rainy garden",
-        "zh": "灵感来自玻璃温室和雨中的花园"
+        "en": "Victorian glass conservatory filled with lush botanical ferns and orchids as rain trails down the panes over a misty garden",
+        "en-gb": "Victorian glass conservatory filled with lush botanical ferns and orchids as rain trails down the panes over a misty garden",
+        "fr": "Verrière victorienne remplie de fougères et d'orchidées luxuriantes tandis que la pluie ruisselle sur les vitres face au jardin brumeux",
+        "de": "Viktorianisches Glasgewächshaus voller Farne und Orchideen, während Regen über die Scheiben auf den nebligen Garten perlt",
+        "es": "Invernadero victoriano de cristal lleno de helechos y orquídeas mientras la lluvia resbala por los paneles sobre un jardín brumoso",
+        "pt": "Estufa vitoriana de vidro repleta de fetos e orquídeas enquanto a chuva escorre pelos vidros sobre um jardim enevoado",
+        "pt-br": "Estufa vitoriana de vidro repleta de samambaias e orquídeas enquanto a chuva escorre pelos vidros sobre um jardim enevoado",
+        "it": "Serra vittoriana in vetro colma di felci e orchidee rigogliose mentre la pioggia scorre sui vetri su un giardino velato di nebbia",
+        "nl": "Victoriaanse glazen serre vol varens en orchideeën terwijl regendruppels langs het glas glijden boven een mistige tuin",
+        "pl": "Wiktoriańska szklana oranżeria pełna paproci i orchidei, gdy deszcz spływa po szybach nad zamglonym ogrodem",
+        "ru": "Викторианская стеклянная оранжерея с пышными папоротниками и орхидеями, пока дождь стекает по стёклам над туманным садом",
+        "tr": "Sisli bahçe üzerinde camlardan süzülen yağmur damlaları eşliğinde yemyeşil eğrelti otları ve orkidelerle dolu Viktorya dönemi cam serası",
+        "ar": "دفيئة زجاجية فيكتورية مليئة بالسرخسيات وبساتين الفاكهة الوارفة بينما تنساب قطرات المطر على الزجاج فوق حديقة ضبابية",
+        "ja": "瑞々しいシダや蘭が茂るヴィクトリア朝ガラス温室、雨粒が伝う窓越しに霧の庭園を望む静謐な空間",
+        "ko": "싱그러운 양치식물과 난초가 가득한 빅토리아풍 유리 온실, 안개 낀 정원 너머 유리창을 타고 흐르는 빗방울",
+        "zh": "维多利亚风格玻璃花房，蕨类与兰花郁郁葱葱，窗面雨痕滑落，外望雾雨朦胧的花园",
+        "zh-hant": "維多利亞風格玻璃花房，蕨類與蘭花鬱鬱蔥蔥，窗面雨痕滑落，外望霧雨朦朧的花園"
       },
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_conservatory.webp",
       "location": {
@@ -854,8 +1123,23 @@
         "zh": "紫藤池"
       },
       "description": {
-        "en": "Inspired by a wisteria pond at blue hour",
-        "zh": "灵感来自蓝调时分的紫藤池"
+        "en": "Blue-hour wisteria trellis dripping violet blossoms over a tranquil koi pond with drifting petals, fireflies, and rippling reflections",
+        "en-gb": "Blue-hour wisteria trellis dripping violet blossoms over a tranquil koi pond with drifting petals, fireflies, and rippling reflections",
+        "fr": "Tonnelle de glycines à l'heure bleue surplombant un bassin calme avec pétales dérivants, lucioles et reflets ondulants",
+        "de": "Glyzinienlaube zur blauen Stunde über einem ruhigen Koiteich mit treibenden Blüten, Glühwürmchen und sanften Spiegelungen",
+        "es": "Pérgola de glicinias en la hora azul sobre un estanque tranquilo con pétalos flotantes, luciérnagas y reflejos ondulantes",
+        "pt": "Pérgula de glicínias na hora azul sobre um lago tranquilo com pétalas flutuantes, pirilampos e reflexos suaves",
+        "pt-br": "Pérgola de glicínias na hora azul sobre um lago tranquilo com pétalas flutuantes, vaga-lumes e reflexos suaves",
+        "it": "Pergolato di glicini all'ora blu sopra un laghetto tranquillo con petali fluttuanti, lucciole e riflessi increspati",
+        "nl": "Blauweregenprieel tijdens het blauwe uur boven een rustige koivijver met dwarrelende blaadjes, vuurvliegjes en weerspiegelingen",
+        "pl": "Pergola z glicyniami o błękitnej godzinie nad spokojnym stawem z opadającymi płatkami, świetlikami i falującymi odbiciami",
+        "ru": "Беседка глициний в синий час над тихим прудом с кружащимися фиолетовыми лепестками, светлячками и рябью отражений",
+        "tr": "Süzülen mor taç yaprakları, ateş böcekleri ve dalgalanan yansımalarla mavi saatte sakin gölet üzerindeki morsalkım çardağı",
+        "ar": "عريشة ويستيريا بنفسجية في الساعة الزرقاء فوق بركة هادئة مع بتلات متطايرة ويراعات مضيئة وانعكاسات متموجة",
+        "ja": "ブルーアワーの静かな池に垂れ下がる藤棚、舞う花びら、淡く光る蛍と揺れる水面の映り込み",
+        "ko": "블루아워의 고요한 연못 위로 드리워진 등나무 꽃터널, 흩날리는 꽃잎과 반딧불이, 잔물결 반영",
+        "zh": "蓝调暮色下的垂瀑紫藤花架，紫瓣轻落静谧池塘，萤火点点与泛涟倒影交织如梦",
+        "zh-hant": "藍調暮色下的垂瀑紫藤花架，紫瓣輕落靜謐池塘，螢火點點與泛漣倒影交織如夢"
       },
       "animatedThumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_wisteria.webp",
       "location": {
