@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-27T02:45:09Z",
+  "generatedUtc": "2026-12-27T14:37:27Z",
   "scenes": [
     {
       "id": "fjord",
@@ -656,12 +656,12 @@
       "id": "desert_dunes",
       "season": "summer",
       "holidayId": null,
-      "version": 5,
+      "version": 6,
       "minAppVersion": "1.0.0",
-      "sizeBytes": 2760704,
-      "sha256": "d1d4bf9215868afa20d858a8657c826bba65b9d876aad57cda1d4a6b3e5a98c3",
-      "updatedUtc": "2026-12-23T23:25:29Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/desert_dunes.v5.scene",
+      "sizeBytes": 2761088,
+      "sha256": "5f97ec69abe26453478c9bc160ee99204152b8e0e03502f70e1c9c8499ee35ed",
+      "updatedUtc": "2026-12-27T14:37:27Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/desert_dunes.v6.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_desert_dunes.jpg",
       "fallbackImageEntry": "assets/desert_dunes.jpg",
       "defaultPrecipitation": "none",
