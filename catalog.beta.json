@@ -4809,8 +4809,15 @@
     },
     {
       "id": "summer_meadow_sky_gaze",
-      "version": 1,
       "season": "summer",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/summer_meadow_sky_gaze.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Sunlit Wildflower Meadow, Creative POV",
         "en-gb": "Sunlit Wildflower Meadow, Creative POV",
@@ -4849,20 +4856,32 @@
         "zh": "夏日午后躺在野花草丛中仰望蔚蓝天空：四周雏菊与薰衣草随风轻摇，蝴蝶与蜜蜂在花环间飞舞，远处银色客机缓缓划过留下渐散的白色航迹云。",
         "zh-hant": "夏日午後躺在野花草叢中仰望蔚藍天空：四周雛菊與薰衣草隨風輕搖，蝴蝶與蜜蜂在花環間飛舞，遠處銀色客機緩緩劃過留下漸散的白色航跡雲。"
       },
+      "sizeBytes": 1797690,
+      "sha256": "94a6d527947692aeb74819184cd4d5e5f829a6a3f2a2770b8a2e651be515da13",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/summer_meadow_sky_gaze.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_summer_meadow_sky_gaze.jpg",
       "location": {
+        "name": {
+          "en": "Alpine Wildflower Meadow, Switzerland",
+          "zh": "瑞士阿尔卑斯高山花海"
+        },
         "lat": 46.8182,
         "lng": 8.2275,
         "approximate": true
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/summer_meadow_sky_gaze.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_summer_meadow_sky_gaze.jpg",
-      "sizeBytes": 1797690,
-      "sha256": "94a6d527947692aeb74819184cd4d5e5f829a6a3f2a2770b8a2e651be515da13"
+      }
     },
     {
       "id": "ghibli_summer_hillside",
-      "version": 1,
       "season": "summer",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/ghibli_summer_hillside.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Summer Coastal Hillside, Painterly Anime",
         "en-gb": "Summer Coastal Hillside, Painterly Anime",
@@ -4901,20 +4920,32 @@
         "zh": "宫崎骏手绘水彩风格的盛夏海滨山坡：巨大积雨云耸立在蔚蓝海面之上，石屋、木风车与花田相映，红白道口信号灯闪烁，复古绿白单节海滨电车缓缓驶过弯道。",
         "zh-hant": "宮崎駿手繪水彩風格的盛夏海濱山坡：巨大積雨雲聳立在蔚藍海面之上，石屋、木風車與花田相映，紅白道口信號燈閃爍，復古綠白單節海濱電車緩緩駛過彎道。"
       },
+      "sizeBytes": 1376826,
+      "sha256": "c3cc720691d5edaf06ea352706c39716a279de140bbdf5504a2fd3c83cdbcebd",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/ghibli_summer_hillside.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_ghibli_summer_hillside.jpg",
       "location": {
+        "name": {
+          "en": "Kamakura Coastal Hillside, Japan",
+          "zh": "日本镰仓海滨山坡"
+        },
         "lat": 35.3067,
         "lng": 139.5008,
         "approximate": true
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/ghibli_summer_hillside.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_ghibli_summer_hillside.jpg",
-      "sizeBytes": 1376826,
-      "sha256": "c3cc720691d5edaf06ea352706c39716a279de140bbdf5504a2fd3c83cdbcebd"
+      }
     },
     {
       "id": "banff_lake_louise_winter",
-      "version": 1,
       "season": "winter",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/banff_lake_louise_winter.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": true,
+      "supportsRain": false,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Lake Louise Winter Dusk, Banff, Canada",
         "en-gb": "Lake Louise Winter Dusk, Banff, Canada",
@@ -4953,20 +4984,32 @@
         "zh": "落基山维多利亚冰川脚下冰封的露易丝湖：覆雪云杉枝桠框住漫天轻雪，暮色中湖畔费尔蒙城堡酒店的暖黄窗灯映照雪原。",
         "zh-hant": "洛磯山維多利亞冰川腳下冰封的露易絲湖：覆雪雲杉枝椏框住漫天輕雪，暮色中湖畔費爾蒙城堡酒店的暖黃窗燈映照雪原。"
       },
+      "sizeBytes": 1364646,
+      "sha256": "c40e4f06ae87f75714c5effa7a4f857f7c9f0e22bfce02940ddbf5e3d23dfca0",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/banff_lake_louise_winter.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_banff_lake_louise_winter.jpg",
       "location": {
+        "name": {
+          "en": "Lake Louise, Banff, Canada",
+          "zh": "加拿大班夫露易丝湖"
+        },
         "lat": 51.4167,
         "lng": -116.2167,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/banff_lake_louise_winter.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_banff_lake_louise_winter.jpg",
-      "sizeBytes": 1364646,
-      "sha256": "c40e4f06ae87f75714c5effa7a4f857f7c9f0e22bfce02940ddbf5e3d23dfca0"
+      }
     },
     {
       "id": "kanas_moon_bay",
-      "version": 1,
       "season": "autumn",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/kanas_moon_bay.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Kanas Lake Moon Bay, Xinjiang, China",
         "en-gb": "Kanas Lake Moon Bay, Xinjiang, China",
@@ -5005,20 +5048,32 @@
         "zh": "阿尔泰雪峰下金黄白桦与落叶松环抱翡翠般的S形喀纳斯河：山谷晨雾缭绕，白桦金叶飘落，前景草坡上几匹骏马悠然低头食草。",
         "zh-hant": "阿爾泰雪峰下金黃白樺與落葉松環抱翡翠般的S形喀納斯河：山谷晨霧繚繞，白樺金葉飄落，前景草坡上幾匹駿馬悠然低頭食草。"
       },
+      "sizeBytes": 1677879,
+      "sha256": "524104d675dc7f7481af135e47f442db53b0e630e31a693a6c27d8a72511f6d6",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/kanas_moon_bay.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kanas_moon_bay.jpg",
       "location": {
+        "name": {
+          "en": "Kanas Lake Moon Bay, Xinjiang, China",
+          "zh": "中国新疆喀纳斯月亮湾"
+        },
         "lat": 48.6686,
         "lng": 87.0319,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/kanas_moon_bay.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kanas_moon_bay.jpg",
-      "sizeBytes": 1677879,
-      "sha256": "524104d675dc7f7481af135e47f442db53b0e630e31a693a6c27d8a72511f6d6"
+      }
     },
     {
       "id": "tuscany_val_dorcia",
-      "version": 1,
       "season": "spring",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/tuscany_val_dorcia.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Val d'Orcia Cypress Dawn, Tuscany, Italy",
         "en-gb": "Val d'Orcia Cypress Dawn, Tuscany, Italy",
@@ -5057,20 +5112,32 @@
         "zh": "春日金色晨曦洒满托斯卡纳奥尔恰谷：丝柏夹道的蜿蜒土路通向山顶石砌农庄，山谷晨雾缓缓流动，飞鸟盘旋，前景红罂粟花海随风轻摆。",
         "zh-hant": "春日金色晨曦灑滿托斯卡納奧爾恰谷：絲柏夾道的蜿蜒土路通向山頂石砌農莊，山谷晨霧緩緩流動，飛鳥盤旋，前景紅罌粟花海隨風輕擺。"
       },
+      "sizeBytes": 560999,
+      "sha256": "f31ef1f9f04dd4a4265d2a84717147f96e8eb50a2ad8ee7a95e4127d935a8de0",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/tuscany_val_dorcia.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_tuscany_val_dorcia.jpg",
       "location": {
+        "name": {
+          "en": "Val d'Orcia, Tuscany, Italy",
+          "zh": "意大利托斯卡纳奥尔恰谷"
+        },
         "lat": 43.0764,
         "lng": 11.6787,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/tuscany_val_dorcia.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_tuscany_val_dorcia.jpg",
-      "sizeBytes": 560999,
-      "sha256": "f31ef1f9f04dd4a4265d2a84717147f96e8eb50a2ad8ee7a95e4127d935a8de0"
+      }
     },
     {
       "id": "rainy_train_window_night",
-      "version": 1,
       "season": "autumn",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/rainy_train_window_night.jpg",
+      "defaultPrecipitation": "rain",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Rainy Sleeper Train Window, Creative POV",
         "en-gb": "Rainy Sleeper Train Window, Creative POV",
@@ -5109,20 +5176,32 @@
         "zh": "秋日雨夜复古木质卧铺车厢的第一人称视角：雨滴与细雨痕顺着车窗玻璃滑落，窗外柔和暖光斑掠过，窗台暖黄黄铜台灯旁热茶袅袅升起白雾。",
         "zh-hant": "秋日雨夜復古木質臥鋪車廂的第一人稱視角：雨滴與細雨痕順著車窗玻璃滑落，窗外柔和暖光斑掠過，窗台暖黃黃銅檯燈旁熱茶嫋嫋升起白霧。"
       },
+      "sizeBytes": 876131,
+      "sha256": "e95ea52335bf3167b90b784ef4b9fa335de527cb7254ce7671d7a6f5ae160f76",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/rainy_train_window_night.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_rainy_train_window_night.jpg",
       "location": {
+        "name": {
+          "en": "Night Sleeper Train, Honshu, Japan",
+          "zh": "日本本州夜间卧铺列车"
+        },
         "lat": 46.5422,
         "lng": 7.9821,
         "approximate": true
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/rainy_train_window_night.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_rainy_train_window_night.jpg",
-      "sizeBytes": 876131,
-      "sha256": "e95ea52335bf3167b90b784ef4b9fa335de527cb7254ce7671d7a6f5ae160f76"
+      }
     },
     {
       "id": "cherry_blossom_canopy_gaze",
-      "version": 1,
       "season": "spring",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/cherry_blossom_canopy_gaze.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Cherry Blossom Canopy Gaze, Creative POV",
         "en-gb": "Cherry Blossom Canopy Gaze, Creative POV",
@@ -5161,20 +5240,32 @@
         "zh": "春日躺在盛放的染井吉野樱花树下 180° 仰望晴空：花枝在微风中轻摇，阳光穿透花瓣洒落，漫天淡粉落樱缓缓旋落。",
         "zh-hant": "春日躺在盛放的染井吉野櫻花樹下 180° 仰望晴空：花枝在微風中輕搖，陽光穿透花瓣灑落，漫天淡粉落櫻緩緩旋落。"
       },
+      "sizeBytes": 2201523,
+      "sha256": "00e40ee4f33fb2288a225d0b615f8a34ff38505e23f3e065d75cca2842d0a6f0",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/cherry_blossom_canopy_gaze.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cherry_blossom_canopy_gaze.jpg",
       "location": {
+        "name": {
+          "en": "Philosopher's Path, Kyoto, Japan",
+          "zh": "日本京都哲学之道"
+        },
         "lat": 35.6852,
         "lng": 139.71,
         "approximate": true
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/cherry_blossom_canopy_gaze.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cherry_blossom_canopy_gaze.jpg",
-      "sizeBytes": 2201523,
-      "sha256": "00e40ee4f33fb2288a225d0b615f8a34ff38505e23f3e065d75cca2842d0a6f0"
+      }
     },
     {
       "id": "kyoto_arashiyama_autumn",
-      "version": 1,
       "season": "autumn",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/kyoto_arashiyama_autumn.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Arashiyama Autumn & Togetsukyo Bridge, Kyoto",
         "en-gb": "Arashiyama Autumn & Togetsukyo Bridge, Kyoto",
@@ -5213,20 +5304,32 @@
         "zh": "层林尽染的京都岚山红枫与横跨桂川的木质渡月桥：挂着暖光提灯的传统屋形船悠然划过翡翠河面，红叶随秋风缓缓飘落。",
         "zh-hant": "層林盡染的京都嵐山紅楓與橫跨桂川的木質渡月橋：掛著暖光提燈的傳統屋形船悠然劃過翡翠河面，紅葉隨秋風緩緩飄落。"
       },
+      "sizeBytes": 1669410,
+      "sha256": "3d76ab8cee5dab134c86c47bc5ab9f69e0e552f7e160fb400ac907dd5d342884",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/kyoto_arashiyama_autumn.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kyoto_arashiyama_autumn.jpg",
       "location": {
+        "name": {
+          "en": "Arashiyama & Togetsukyo Bridge, Kyoto, Japan",
+          "zh": "日本京都岚山渡月桥"
+        },
         "lat": 35.0129,
         "lng": 135.6777,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/kyoto_arashiyama_autumn.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kyoto_arashiyama_autumn.jpg",
-      "sizeBytes": 1669410,
-      "sha256": "3d76ab8cee5dab134c86c47bc5ab9f69e0e552f7e160fb400ac907dd5d342884"
+      }
     },
     {
       "id": "santorini_oia_sunset",
-      "version": 1,
       "season": "summer",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/santorini_oia_sunset.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Oia Blue Domes Sunset, Santorini, Greece",
         "en-gb": "Oia Blue Domes Sunset, Santorini, Greece",
@@ -5265,20 +5368,32 @@
         "zh": "爱琴海悬崖之巅圣托里尼伊亚小镇的金色日落：白墙蓝顶教堂与摇曳的三角梅沐浴在余晖中，海面泛起金色碎光，一叶白帆缓缓驶过火山口海湾。",
         "zh-hant": "愛琴海懸崖之巔聖托里尼伊亞小鎮的金色日落：白牆藍頂教堂與搖曳的三角梅沐浴在餘暉中，海面泛起金色碎光，一葉白帆緩緩駛過火山口海灣。"
       },
+      "sizeBytes": 1324300,
+      "sha256": "23721e9747a6352d3ea967e582558a3bce342d8250b0ad0468f97a2ed08fbd79",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/santorini_oia_sunset.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_santorini_oia_sunset.jpg",
       "location": {
+        "name": {
+          "en": "Oia, Santorini, Greece",
+          "zh": "希腊圣托里尼伊亚"
+        },
         "lat": 36.4618,
         "lng": 25.3753,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/santorini_oia_sunset.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_santorini_oia_sunset.jpg",
-      "sizeBytes": 1324300,
-      "sha256": "23721e9747a6352d3ea967e582558a3bce342d8250b0ad0468f97a2ed08fbd79"
+      }
     },
     {
       "id": "iceland_kirkjufell_winter",
-      "version": 1,
       "season": "winter",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/iceland_kirkjufell_winter.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": true,
+      "supportsRain": false,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Mount Kirkjufell & Aurora Falls, Iceland",
         "en-gb": "Mount Kirkjufell & Aurora Falls, Iceland",
@@ -5317,20 +5432,32 @@
         "zh": "冰岛冬夜被白雪覆盖的教会山与半冰封的层叠瀑布：碧绿极光在繁星夜空中脉动流转，瀑布水雾升腾，北极细雪悄然飘落。",
         "zh-hant": "冰島冬夜被白雪覆蓋的教會山與半冰封的層疊瀑布：碧綠極光在繁星夜空中脈動流轉，瀑布水霧升騰，北極細雪悄然飄落。"
       },
+      "sizeBytes": 484991,
+      "sha256": "243aa44816913b24569990625a74aa6e52aea1f9562b633554eff06be00be035",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/iceland_kirkjufell_winter.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_iceland_kirkjufell_winter.jpg",
       "location": {
+        "name": {
+          "en": "Mount Kirkjufell, Snæfellsnes, Iceland",
+          "zh": "冰岛斯奈山半岛教会山"
+        },
         "lat": 64.9245,
         "lng": -23.3125,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/iceland_kirkjufell_winter.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_iceland_kirkjufell_winter.jpg",
-      "sizeBytes": 484991,
-      "sha256": "243aa44816913b24569990625a74aa6e52aea1f9562b633554eff06be00be035"
+      }
     },
     {
       "id": "ghibli_autumn_windmill_town",
-      "version": 1,
       "season": "autumn",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/ghibli_autumn_windmill_town.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Autumn Windmill Bakery Town, Painterly Anime",
         "en-gb": "Autumn Windmill Bakery Town, Painterly Anime",
@@ -5369,20 +5496,32 @@
         "zh": "宫崎骏手绘水彩风格的金色秋日山城：暖光四溢的石砌面包房烟囱袅袅升起炊烟，山顶古风车与红瓦石阶沐浴夕阳，秋叶飘舞、白鸽掠过暮空。",
         "zh-hant": "宮崎駿手繪水彩風格的金色秋日山城：暖光四溢的石砌麵包房煙囪嫋嫋升起炊煙，山頂古風車與紅瓦石階沐浴夕陽，秋葉飄舞、白鴿掠過暮空。"
       },
+      "sizeBytes": 1412501,
+      "sha256": "feb14f5bd265828acd4fd1ea5ac7f92a14533fdc1051ac61ba381c78cc3d2f9c",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/ghibli_autumn_windmill_town.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_ghibli_autumn_windmill_town.jpg",
       "location": {
+        "name": {
+          "en": "Colmar Hillside Village, Alsace, France",
+          "zh": "法国阿尔萨斯山城小镇"
+        },
         "lat": 48.0794,
         "lng": 7.3585,
         "approximate": true
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/ghibli_autumn_windmill_town.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_ghibli_autumn_windmill_town.jpg",
-      "sizeBytes": 1412501,
-      "sha256": "feb14f5bd265828acd4fd1ea5ac7f92a14533fdc1051ac61ba381c78cc3d2f9c"
+      }
     },
     {
       "id": "snowy_kotatsu_engawa",
-      "version": 1,
       "season": "winter",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/snowy_kotatsu_engawa.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": true,
+      "supportsRain": false,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Snowy Kyoto Engawa Veranda, Creative POV",
         "en-gb": "Snowy Kyoto Engawa Veranda, Creative POV",
@@ -5421,20 +5560,32 @@
         "zh": "坐在温润木质京都缘侧透过敞开的障子门静赏雪庭：庭院外轻雪纷飞、雪见石灯笼透出暖黄烛火，身旁木地板上的手捧抹茶碗升起袅袅热气。",
         "zh-hant": "坐在溫潤木質京都緣側透過敞開的障子門靜賞雪庭：庭院外輕雪紛飛、雪見石燈籠透出暖黃燭火，身旁木地板上的手捧抹茶碗升起嫋嫋熱氣。"
       },
+      "sizeBytes": 1222223,
+      "sha256": "06cd8790128397fd688acb9d1f1b8e6c763abe9094ac9ee89cfc12598dffc3b2",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/snowy_kotatsu_engawa.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_snowy_kotatsu_engawa.jpg",
       "location": {
+        "name": {
+          "en": "Higashiyama Garden Veranda, Kyoto, Japan",
+          "zh": "日本京都东山日式庭院"
+        },
         "lat": 35.0116,
         "lng": 135.7681,
         "approximate": true
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/snowy_kotatsu_engawa.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_snowy_kotatsu_engawa.jpg",
-      "sizeBytes": 1222223,
-      "sha256": "06cd8790128397fd688acb9d1f1b8e6c763abe9094ac9ee89cfc12598dffc3b2"
+      }
     },
     {
       "id": "amalfi_positano_summer",
-      "version": 1,
       "season": "summer",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/amalfi_positano_summer.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Positano Cliffside Bay, Amalfi Coast, Italy",
         "en-gb": "Positano Cliffside Bay, Amalfi Coast, Italy",
@@ -5473,20 +5624,32 @@
         "zh": "阳光灿烂的阿马尔菲波西塔诺悬崖糖果色小镇：右上角明黄柠檬枝随海风摇曳，碧蓝地中海面波光粼粼，两艘意式彩色木船悠然驶过海湾。",
         "zh-hant": "陽光燦爛的阿馬爾菲波西塔諾懸崖糖果色小鎮：右上角明黃檸檬枝隨海風搖曳，碧藍地中海面波光粼粼，兩艘義式彩色木船悠然駛過海灣。"
       },
+      "sizeBytes": 1555925,
+      "sha256": "3d5a4241e2cd790bdba8bfc5cde1b97652862a13e6bc5449d8a76690be939ab4",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/amalfi_positano_summer.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_amalfi_positano_summer.jpg",
       "location": {
+        "name": {
+          "en": "Positano, Amalfi Coast, Italy",
+          "zh": "意大利阿马尔菲波西塔诺"
+        },
         "lat": 40.6281,
         "lng": 14.485,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/amalfi_positano_summer.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_amalfi_positano_summer.jpg",
-      "sizeBytes": 1555925,
-      "sha256": "3d5a4241e2cd790bdba8bfc5cde1b97652862a13e6bc5449d8a76690be939ab4"
+      }
     },
     {
       "id": "new_england_stowe_autumn",
-      "version": 1,
       "season": "autumn",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/new_england_stowe_autumn.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Stowe Autumn Church & Green Mountains, Vermont",
         "en-gb": "Stowe Autumn Church & Green Mountains, Vermont",
@@ -5525,20 +5688,32 @@
         "zh": "新英格兰秋色最盛的佛蒙特斯托小镇：白色尖顶教堂矗立在火红与金黄的糖枫林中，山谷晨雾袅袅流淌，枫叶随晨风缓缓飘落。",
         "zh-hant": "新英格蘭秋色最盛的佛蒙特斯托小鎮：白色尖頂教堂矗立在火紅與金黃的糖楓林中，山谷晨霧嫋嫋流淌，楓葉隨晨風緩緩飄落。"
       },
+      "sizeBytes": 1716647,
+      "sha256": "76c3adb81edb8c74f7cbcfcb748e230fc6e0fe3774ff55dff309197865ef2152",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/new_england_stowe_autumn.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_new_england_stowe_autumn.jpg",
       "location": {
+        "name": {
+          "en": "Stowe, Vermont, USA",
+          "zh": "美国佛蒙特州斯托"
+        },
         "lat": 44.4654,
         "lng": -72.6874,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/new_england_stowe_autumn.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_new_england_stowe_autumn.jpg",
-      "sizeBytes": 1716647,
-      "sha256": "76c3adb81edb8c74f7cbcfcb748e230fc6e0fe3774ff55dff309197865ef2152"
+      }
     },
     {
       "id": "provence_lavender_valensole",
-      "version": 1,
       "season": "summer",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/provence_lavender_valensole.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Valensole Lavender Sunset, Provence, France",
         "en-gb": "Valensole Lavender Sunset, Provence, France",
@@ -5577,20 +5752,32 @@
         "zh": "普罗旺斯瓦朗索勒高原一望无际的紫色薰衣草花垄延伸向落日余晖中的石屋与孤橡：花浪轻摇，蜜蜂与白蝶在花丛间穿行采蜜。",
         "zh-hant": "普羅旺斯瓦朗索勒高原一望無際的紫色薰衣草花壟延伸向落日餘暉中的石屋與孤橡：花浪輕搖，蜜蜂與白蝶在花叢間穿行採蜜。"
       },
+      "sizeBytes": 530760,
+      "sha256": "9ac5ac874723e7631789694d1bd16f2697c63355cdefaf0f7b3ce67e2ac8e604",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/provence_lavender_valensole.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_provence_lavender_valensole.jpg",
       "location": {
+        "name": {
+          "en": "Valensole Plateau, Provence, France",
+          "zh": "法国普罗旺斯瓦朗索勒高原"
+        },
         "lat": 43.838,
         "lng": 5.9839,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/provence_lavender_valensole.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_provence_lavender_valensole.jpg",
-      "sizeBytes": 530760,
-      "sha256": "9ac5ac874723e7631789694d1bd16f2697c63355cdefaf0f7b3ce67e2ac8e604"
+      }
     },
     {
       "id": "underwater_kelp_sunbeams",
-      "version": 1,
       "season": "summer",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/underwater_kelp_sunbeams.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": false,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Sunlit Kelp Forest Canopy",
         "en-gb": "Sunlit Kelp Forest Canopy",
@@ -5629,20 +5816,32 @@
         "zh": "潜入夏日澄澈海底仰望高耸的金色巨藻穹顶，粼粼海面洒下摇曳的丁达尔光柱，晶莹气泡缓缓升腾，橙红加里波第鱼与银色鱼群在藻叶间悠然穿梭。",
         "zh-hant": "潛入夏日澄澈海底仰望高聳的金色巨藻穹頂，粼粼海面灑下搖曳的丁達爾光柱，晶瑩氣泡緩緩升騰，橙紅加里波第魚與銀色魚群在藻葉間悠然穿梭。"
       },
+      "sizeBytes": 1460373,
+      "sha256": "1aa90a1e263e4588a19d26518636c413b67a9afe47cfb9d9e5611e582cac4097",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/underwater_kelp_sunbeams.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_underwater_kelp_sunbeams.jpg",
       "location": {
+        "name": {
+          "en": "Monterey Bay Kelp Forest, California, USA",
+          "zh": "美国加州蒙特雷湾海藻林"
+        },
         "lat": 36.6183,
         "lng": -121.9015,
         "approximate": true
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/underwater_kelp_sunbeams.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_underwater_kelp_sunbeams.jpg",
-      "sizeBytes": 1460373,
-      "sha256": "1aa90a1e263e4588a19d26518636c413b67a9afe47cfb9d9e5611e582cac4097"
+      }
     },
     {
       "id": "floating_lantern_river_boat",
-      "version": 1,
       "season": "autumn",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/floating_lantern_river_boat.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Autumn Lantern River Boat",
         "en-gb": "Autumn Lantern River Boat",
@@ -5681,20 +5880,32 @@
         "zh": "置身古朴木船船头的第一视角，在蓝调秋夜缓缓行过远山古塔间的平静江面，四周盏盏暖金河灯随波摇曳，天际孔明灯携星火缓缓升空。",
         "zh-hant": "置身古樸木船船頭的第一視角，在藍調秋夜緩緩行過遠山古塔間的平靜江面，四周盞盞暖金河燈隨波搖曳，天際孔明燈攜星火緩緩升空。"
       },
+      "sizeBytes": 831593,
+      "sha256": "26df1e1a0bde1a5dac9d0434c2b198b7256bc4e367ee60e7ac80e76ded11410e",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/floating_lantern_river_boat.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_floating_lantern_river_boat.jpg",
       "location": {
+        "name": {
+          "en": "Thu Bon River, Hoi An, Vietnam",
+          "zh": "越南会安秋盆河"
+        },
         "lat": 27.9491,
         "lng": 109.5993,
         "approximate": true
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/floating_lantern_river_boat.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_floating_lantern_river_boat.jpg",
-      "sizeBytes": 831593,
-      "sha256": "26df1e1a0bde1a5dac9d0434c2b198b7256bc4e367ee60e7ac80e76ded11410e"
+      }
     },
     {
       "id": "queenstown_lupin_lake",
-      "version": 1,
       "season": "spring",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/queenstown_lupin_lake.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Lake Tekapo Lupin Shore, New Zealand",
         "en-gb": "Lake Tekapo Lupin Shore, New Zealand",
@@ -5733,20 +5944,32 @@
         "zh": "南半球盛春的特卡波湖畔，紫粉交织的鲁冰花穗在雪山微风中轻摇，乳蓝冰川湖面波光粼粼，好牧羊人石教堂静立岸边，彩蝶与山鸟穿梭其间。",
         "zh-hant": "南半球盛春的特卡波湖畔，紫粉交織的魯冰花穗在雪山微風中輕搖，乳藍冰川湖面波光粼粼，好牧羊人石教堂靜立岸邊，彩蝶與山鳥穿梭其間。"
       },
+      "sizeBytes": 1588253,
+      "sha256": "e24ad2cd181fa73e8275100e2112206aca93f1830a15edfa61930c6aea33fd93",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/queenstown_lupin_lake.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_queenstown_lupin_lake.jpg",
       "location": {
+        "name": {
+          "en": "Lake Tekapo, South Island, New Zealand",
+          "zh": "新西兰南岛特卡波湖"
+        },
         "lat": -44.0034,
         "lng": 170.4823,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/queenstown_lupin_lake.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_queenstown_lupin_lake.jpg",
-      "sizeBytes": 1588253,
-      "sha256": "e24ad2cd181fa73e8275100e2112206aca93f1830a15edfa61930c6aea33fd93"
+      }
     },
     {
       "id": "patagonia_fitz_roy",
-      "version": 1,
       "season": "autumn",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/patagonia_fitz_roy.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Mount Fitz Roy Autumn Tarn, Patagonia",
         "en-gb": "Mount Fitz Roy Autumn Tarn, Patagonia",
@@ -5785,20 +6008,32 @@
         "zh": "巴塔哥尼亚清晨日照金山映红菲茨罗伊花岗岩尖峰，倒映于澄澈冰川湖面；漫山深红南美山毛榉随风摇曳，安第斯神鹰盘旋天际，两只原驼在苔藓草岸悠然觅食。",
         "zh-hant": "巴塔哥尼亞清晨日照金山映紅菲茨羅伊花崗岩尖峰，倒映於澄澈冰川湖面；漫山深紅南美山毛櫸隨風搖曳，安第斯神鷹盤旋天際，兩隻原駝在苔蘚草岸悠然覓食。"
       },
+      "sizeBytes": 1396991,
+      "sha256": "43fea1b8783f875c3f8b289ba91cc4c779a243679425cb536778121c0eda5c04",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/patagonia_fitz_roy.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_patagonia_fitz_roy.jpg",
       "location": {
+        "name": {
+          "en": "Mount Fitz Roy, El Chaltén, Argentina",
+          "zh": "阿根廷巴塔哥尼亚菲茨罗伊峰"
+        },
         "lat": -49.2712,
         "lng": -73.0432,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/patagonia_fitz_roy.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_patagonia_fitz_roy.jpg",
-      "sizeBytes": 1396991,
-      "sha256": "43fea1b8783f875c3f8b289ba91cc4c779a243679425cb536778121c0eda5c04"
+      }
     },
     {
       "id": "amsterdam_autumn_canal",
-      "version": 1,
       "season": "autumn",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/amsterdam_autumn_canal.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Brouwersgracht Autumn Canal, Amsterdam",
         "en-gb": "Brouwersgracht Autumn Canal, Amsterdam",
@@ -5837,20 +6072,32 @@
         "zh": "金秋黄昏的阿姆斯特丹布劳沃斯运河，阶梯山墙红砖老宅与三孔砖桥灯串在暮色水面上投下暖金倒影，两岸金黄榆树落叶纷飞，一只白天鹅在静谧运河中悠然划过。",
         "zh-hant": "金秋黃昏的阿姆斯特丹布勞沃斯運河，階梯山牆紅磚老宅與三孔磚橋燈串在暮色水面上投下暖金倒影，兩岸金黃榆樹落葉紛飛，一隻白天鵝在靜謐運河中悠然劃過。"
       },
+      "sizeBytes": 1003939,
+      "sha256": "8aae58b3324a32806144a42f0e27890a96527a06a6bc28d93eb69d9267b87d4c",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/amsterdam_autumn_canal.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_amsterdam_autumn_canal.jpg",
       "location": {
+        "name": {
+          "en": "Brouwersgracht Canal, Amsterdam, Netherlands",
+          "zh": "荷兰阿姆斯特丹布劳沃斯运河"
+        },
         "lat": 52.3802,
         "lng": 4.8886,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/amsterdam_autumn_canal.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_amsterdam_autumn_canal.jpg",
-      "sizeBytes": 1003939,
-      "sha256": "8aae58b3324a32806144a42f0e27890a96527a06a6bc28d93eb69d9267b87d4c"
+      }
     },
     {
       "id": "matterhorn_riffelsee",
-      "version": 1,
       "season": "winter",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/matterhorn_riffelsee.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": true,
+      "supportsRain": false,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Matterhorn & Riffelsee Ridge, Zermatt",
         "en-gb": "Matterhorn & Riffelsee Ridge, Zermatt",
@@ -5889,20 +6136,32 @@
         "zh": "冬日清晨玫瑰金朝霞映红采尔马特马特洪峰标志性金字塔雪顶，峰巅旗云雪雾随风飘散，两只弯角阿尔卑斯北山羊在前景雪脊间从容漫步觅食。",
         "zh-hant": "冬日清晨玫瑰金朝霞映紅采爾馬特馬特洪峰標誌性金字塔雪頂，峰巔旗雲雪霧隨風飄散，兩隻彎角阿爾卑斯北山羊在前景雪脊間從容漫步覓食。"
       },
+      "sizeBytes": 1129945,
+      "sha256": "3c9740f3ba11da663068d71cc31885e509f62b7cc5e1d8c54ed8eece6df27d44",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/matterhorn_riffelsee.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_matterhorn_riffelsee.jpg",
       "location": {
+        "name": {
+          "en": "Riffelsee & Matterhorn, Zermatt, Switzerland",
+          "zh": "瑞士采尔马特马特洪峰"
+        },
         "lat": 45.9763,
         "lng": 7.6586,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/matterhorn_riffelsee.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_matterhorn_riffelsee.jpg",
-      "sizeBytes": 1129945,
-      "sha256": "3c9740f3ba11da663068d71cc31885e509f62b7cc5e1d8c54ed8eece6df27d44"
+      }
     },
     {
       "id": "plitvice_emerald_falls",
-      "version": 1,
       "season": "summer",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/plitvice_emerald_falls.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Plitvice Emerald Waterfalls, Croatia",
         "en-gb": "Plitvice Emerald Waterfalls, Croatia",
@@ -5941,20 +6200,32 @@
         "zh": "夏日繁茂翠林间，层层钙华瀑布飞泻入清澈见底的绿松石矿泉池，水雾轻扬，原木栈道旁清泉中游弋着鳟鱼，蓝绿蜻蜓在水面轻盈盘旋。",
         "zh-hant": "夏日繁茂翠林間，層層鈣華瀑布飛瀉入清澈見底的綠松石礦泉池，水霧輕揚，原木棧道旁清泉中游弋著鱒魚，藍綠蜻蜓在水面輕盈盤旋。"
       },
+      "sizeBytes": 1843004,
+      "sha256": "9af7fbd5ecedc5a08f8633b3cd4c4e0b3164a497b03dcb71f4112697d11d5dbd",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/plitvice_emerald_falls.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_plitvice_emerald_falls.jpg",
       "location": {
+        "name": {
+          "en": "Plitvice Lakes National Park, Croatia",
+          "zh": "克罗地亚普利特维采湖群国家公园"
+        },
         "lat": 44.8654,
         "lng": 15.582,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/plitvice_emerald_falls.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_plitvice_emerald_falls.jpg",
-      "sizeBytes": 1843004,
-      "sha256": "9af7fbd5ecedc5a08f8633b3cd4c4e0b3164a497b03dcb71f4112697d11d5dbd"
+      }
     },
     {
       "id": "alhambra_spring_gardens",
-      "version": 1,
       "season": "spring",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/alhambra_spring_gardens.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Generalife Spring Gardens, Alhambra",
         "en-gb": "Generalife Spring Gardens, Alhambra",
@@ -5993,20 +6264,32 @@
         "zh": "透过精雕摩尔式三连拱门望向格拉纳达水渠庭院，对称水池中拱形喷泉水珠飞溅、涟漪微漾，两侧春玫瑰花瓣轻舞，燕子掠过雪山晴空，入暮拱廊暖灯点亮。",
         "zh-hant": "透過精雕摩爾式三連拱門望向格拉納達水渠庭院，對稱水池中拱形噴泉水珠飛濺、漣漪微漾，兩側春玫瑰花瓣輕舞，燕子掠過雪山晴空，入暮拱廊暖燈點亮。"
       },
+      "sizeBytes": 1433997,
+      "sha256": "12a9bddc6b47bfb399efdf3677b27b82ad931ab9482c03b9272621c9f9b6aba8",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/alhambra_spring_gardens.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_alhambra_spring_gardens.jpg",
       "location": {
+        "name": {
+          "en": "Generalife Gardens, Alhambra, Granada, Spain",
+          "zh": "西班牙格拉纳达阿尔罕布拉宫"
+        },
         "lat": 37.1773,
         "lng": -3.5856,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/alhambra_spring_gardens.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_alhambra_spring_gardens.jpg",
-      "sizeBytes": 1433997,
-      "sha256": "12a9bddc6b47bfb399efdf3677b27b82ad931ab9482c03b9272621c9f9b6aba8"
+      }
     },
     {
       "id": "nikko_kegon_autumn",
-      "version": 1,
       "season": "autumn",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/nikko_kegon_autumn.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Kegon Falls Autumn Gorge, Nikko",
         "en-gb": "Kegon Falls Autumn Gorge, Nikko",
@@ -6045,20 +6328,32 @@
         "zh": "高达97米的日光华严瀑布自柱状节理玄武岩绝壁飞泻而下，两侧红枫如火燃烧，瀑底水雾翻涌升腾，前景红枫枝叶随风轻摇，片片枫叶飘落峡谷。",
         "zh-hant": "高達97公尺的日光華嚴瀑布自柱狀節理玄武岩絕壁飛瀉而下，兩側紅楓如火燃燒，瀑底水霧翻湧升騰，前景紅楓枝葉隨風輕搖，片片楓葉飄落峽谷。"
       },
+      "sizeBytes": 1913064,
+      "sha256": "900f8fe84eec2ccdc3b749af6e399b6264a4fe2ebe4202691713419c4ed53b15",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/nikko_kegon_autumn.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_nikko_kegon_autumn.jpg",
       "location": {
+        "name": {
+          "en": "Kegon Falls, Nikko, Tochigi, Japan",
+          "zh": "日本栃木县日光华严瀑布"
+        },
         "lat": 36.738,
         "lng": 139.502,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/nikko_kegon_autumn.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_nikko_kegon_autumn.jpg",
-      "sizeBytes": 1913064,
-      "sha256": "900f8fe84eec2ccdc3b749af6e399b6264a4fe2ebe4202691713419c4ed53b15"
+      }
     },
     {
       "id": "harbin_ice_lanterns",
-      "version": 1,
       "season": "winter",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/harbin_ice_lanterns.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": true,
+      "supportsRain": false,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Harbin Ice & Snow World, China",
         "en-gb": "Harbin Ice & Snow World, China",
@@ -6097,20 +6392,32 @@
         "zh": "严冬星夜下的哈尔滨冰雪大世界，晶莹剔透的冰雕城堡与重檐冰塔绽放宝石蓝、紫罗兰与琥珀金彩光，雪花与钻石尘冰晶漫天飞舞，夜空不时绽放绚丽烟花。",
         "zh-hant": "嚴冬星夜下的哈爾濱冰雪大世界，晶瑩剔透的冰雕城堡與重簷冰塔綻放寶石藍、紫羅蘭與琥珀金彩光，雪花與鑽石塵冰晶漫天飛舞，夜空不時綻放絢麗煙花。"
       },
+      "sizeBytes": 653728,
+      "sha256": "405459d76fc31cac2d5062f520c2d9a140346e29237a685eb0b7ffc062e0da85",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/harbin_ice_lanterns.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_harbin_ice_lanterns.jpg",
       "location": {
+        "name": {
+          "en": "Harbin Ice-Snow World, Heilongjiang, China",
+          "zh": "中国黑龙江哈尔滨冰雪大世界"
+        },
         "lat": 45.7815,
         "lng": 126.5572,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/harbin_ice_lanterns.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_harbin_ice_lanterns.jpg",
-      "sizeBytes": 653728,
-      "sha256": "405459d76fc31cac2d5062f520c2d9a140346e29237a685eb0b7ffc062e0da85"
+      }
     },
     {
       "id": "faroe_mulafossur",
-      "version": 1,
       "season": "summer",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/faroe_mulafossur.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Múlafossur Cliff Waterfall, Faroe Islands",
         "en-gb": "Múlafossur Cliff Waterfall, Faroe Islands",
@@ -6149,20 +6456,32 @@
         "zh": "法罗群岛盛夏翠绿的玄武岩断崖上，加萨达鲁瀑布凌空直泻入深蓝北大西洋激起漫天海雾，海鸟盘旋长空，两只法罗绵羊在前景草坡悠然漫步食草。",
         "zh-hant": "法羅群島盛夏翠綠的玄武岩斷崖上，加薩達魯瀑布凌空直瀉入深藍北大西洋激起漫天海霧，海鳥盤旋長空，兩隻法羅綿羊在前景草坡悠然漫步食草。"
       },
+      "sizeBytes": 1280713,
+      "sha256": "fe2013083bbaf21b0bb53d2b4fd65b1acbf96daac63cf7d606fb6fe25d8d9c5c",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/faroe_mulafossur.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_faroe_mulafossur.jpg",
       "location": {
+        "name": {
+          "en": "Gásadalur & Múlafossur, Faroe Islands",
+          "zh": "法罗群岛加萨达鲁悬崖瀑布"
+        },
         "lat": 62.1066,
         "lng": -7.4362,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/faroe_mulafossur.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_faroe_mulafossur.jpg",
-      "sizeBytes": 1280713,
-      "sha256": "fe2013083bbaf21b0bb53d2b4fd65b1acbf96daac63cf7d606fb6fe25d8d9c5c"
+      }
     },
     {
       "id": "mont_saint_michel",
-      "version": 1,
       "season": "summer",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/mont_saint_michel.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Mont-Saint-Michel Tidal Bay, France",
         "en-gb": "Mont-Saint-Michel Tidal Bay, France",
@@ -6201,20 +6520,32 @@
         "zh": "诺曼底落日余晖洒满潮汐滩涂与蜿蜒水道，圣米歇尔山哥特式尖塔巍然矗立，水面金光闪烁，前景盐沼青草随海风起伏，海鸥盘旋，古堡暮色灯火渐次亮起。",
         "zh-hant": "諾曼第落日餘暉灑滿潮汐灘塗與蜿蜒水道，聖米歇爾山哥德式尖塔巍然矗立，水面金光閃爍，前景鹽沼青草隨海風起伏，海鷗盤旋，古堡暮色燈火漸次亮起。"
       },
+      "sizeBytes": 1030768,
+      "sha256": "2029db3ba53355540e985cb2bb1a9f420aa9b421b928cba267a72075c253bbc5",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/mont_saint_michel.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_mont_saint_michel.jpg",
       "location": {
+        "name": {
+          "en": "Mont-Saint-Michel, Normandy, France",
+          "zh": "法国诺曼底圣米歇尔山"
+        },
         "lat": 48.6361,
         "lng": -1.5115,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/mont_saint_michel.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_mont_saint_michel.jpg",
-      "sizeBytes": 1030768,
-      "sha256": "2029db3ba53355540e985cb2bb1a9f420aa9b421b928cba267a72075c253bbc5"
+      }
     },
     {
       "id": "yellowstone_geyser_winter",
-      "version": 1,
       "season": "winter",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/yellowstone_geyser_winter.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": true,
+      "supportsRain": false,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Yellowstone Winter Geothermal Basin",
         "en-gb": "Yellowstone Winter Geothermal Basin",
@@ -6253,20 +6584,32 @@
         "zh": "严冬朝阳照耀黄石冰火奇观，雾凇松林环抱中蓝绿与赭黄交织的地热温泉腾起滚滚白雾，轻雪纷飞，两头美洲野牛在前景厚雪岸上迈步缓行。",
         "zh-hant": "嚴冬朝陽照耀黃石冰火奇觀，霧淞松林環抱中藍綠與赭黃交織的地熱溫泉騰起滾滾白霧，輕雪紛飛，兩頭美洲野牛在前景厚雪岸上邁步緩行。"
       },
+      "sizeBytes": 1007146,
+      "sha256": "2c75ed1cc83475bfbeca5151cf7e716d94bc676aa196b66ee4e6d21ef876b992",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/yellowstone_geyser_winter.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_yellowstone_geyser_winter.jpg",
       "location": {
+        "name": {
+          "en": "Upper Geyser Basin, Yellowstone, Wyoming, USA",
+          "zh": "美国怀俄明州黄石国家公园"
+        },
         "lat": 44.4605,
         "lng": -110.8281,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/yellowstone_geyser_winter.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_yellowstone_geyser_winter.jpg",
-      "sizeBytes": 1007146,
-      "sha256": "2c75ed1cc83475bfbeca5151cf7e716d94bc676aa196b66ee4e6d21ef876b992"
+      }
     },
     {
       "id": "khiva_silk_road_dusk",
-      "version": 1,
       "season": "autumn",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/khiva_silk_road_dusk.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Itchan Kala Silk Road Dusk, Khiva",
         "en-gb": "Itchan Kala Silk Road Dusk, Khiva",
@@ -6305,20 +6648,32 @@
         "zh": "丝绸之路绿洲古城希瓦迎来琥珀色秋日黄昏，松石蓝琉璃砖砌成的卡尔塔米诺宣礼塔矗立于土黄穹顶与古城墙之间，拱门黄铜壁灯暖光微曳，金色尘埃与暮燕轻掠长空。",
         "zh-hant": "絲綢之路綠洲古城希瓦迎來琥珀色秋日黃昏，松石藍琉璃磚砌成的卡爾塔米諾宣禮塔矗立於土黃穹頂與古城牆之間，拱門黃銅壁燈暖光微曳，金色塵埃與暮燕輕掠長空。"
       },
+      "sizeBytes": 992796,
+      "sha256": "1066f55e0a5801abc73e80414f7fa3cc31dbb11ff63bb02dbff4b9b5737b073c",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/khiva_silk_road_dusk.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_khiva_silk_road_dusk.jpg",
       "location": {
+        "name": {
+          "en": "Itchan Kala, Khiva, Uzbekistan",
+          "zh": "乌兹别克斯坦希瓦伊钦卡拉古城"
+        },
         "lat": 41.3775,
         "lng": 60.3594,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/khiva_silk_road_dusk.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_khiva_silk_road_dusk.jpg",
-      "sizeBytes": 992796,
-      "sha256": "1066f55e0a5801abc73e80414f7fa3cc31dbb11ff63bb02dbff4b9b5737b073c"
+      }
     },
     {
       "id": "washington_tidal_basin",
-      "version": 1,
       "season": "spring",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/washington_tidal_basin.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Tidal Basin Cherry Blossoms, Washington, D.C.",
         "en-gb": "Tidal Basin Cherry Blossoms, Washington, D.C.",
@@ -6357,20 +6712,32 @@
         "zh": "粉蓝春晨洒满华盛顿潮汐湖，前景盛放的染井吉野樱花枝随风轻曳、落英缤纷，对岸洁白大理石杰斐逊纪念堂清晰倒映湖面，两只绿头鸭划开细碎晨光水纹。",
         "zh-hant": "粉藍春晨灑滿華盛頓潮汐湖，前景盛放的染井吉野櫻花枝隨風輕曳、落英繽紛，對岸潔白大理石傑佛遜紀念堂清晰倒映湖面，兩隻綠頭鴨劃開細碎晨光水紋。"
       },
+      "sizeBytes": 852541,
+      "sha256": "1d9280f78f4c01c569455f5d7ad7f201a505791905907b21eabffff9c5e21217",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/washington_tidal_basin.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_washington_tidal_basin.jpg",
       "location": {
+        "name": {
+          "en": "Tidal Basin, Washington, D.C., USA",
+          "zh": "美国华盛顿特区潮汐湖"
+        },
         "lat": 38.8842,
         "lng": -77.0387,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/washington_tidal_basin.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_washington_tidal_basin.jpg",
-      "sizeBytes": 852541,
-      "sha256": "1d9280f78f4c01c569455f5d7ad7f201a505791905907b21eabffff9c5e21217"
+      }
     },
     {
       "id": "yosemite_tunnel_view",
-      "version": 1,
       "season": "autumn",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/yosemite_tunnel_view.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Yosemite Tunnel View Autumn",
         "en-gb": "Yosemite Tunnel View Autumn",
@@ -6409,20 +6776,32 @@
         "tr": "Altın saat ışığındaki El Capitan ve Half Dome granit duvarları, sonbahar ormanı ve sisli Bridalveil Şelalesi.",
         "ar": "جدران الجرانيت الذهبية لإل كابيتان وهاف دوم ترتفع فوق غابات الخريف وشلال برايدلفيل المحاط بالضباب."
       },
+      "sizeBytes": 1351727,
+      "sha256": "fad3997a64602a212122ab20458e94f3568906b2f665e7f2e11d40db757b3226",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/yosemite_tunnel_view.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_yosemite_tunnel_view.jpg",
       "location": {
+        "name": {
+          "en": "Tunnel View, Yosemite National Park, California, USA",
+          "zh": "美国加州优胜美地隧道观景台"
+        },
         "lat": 37.7156,
         "lng": -119.677,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/yosemite_tunnel_view.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_yosemite_tunnel_view.jpg",
-      "sizeBytes": 1351727,
-      "sha256": "fad3997a64602a212122ab20458e94f3568906b2f665e7f2e11d40db757b3226"
+      }
     },
     {
       "id": "jigokudani_snow_monkeys",
-      "version": 1,
       "season": "winter",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/jigokudani_snow_monkeys.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": true,
+      "supportsRain": false,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Jigokudani Snow Monkey Onsen",
         "en-gb": "Jigokudani Snow Monkey Onsen",
@@ -6461,20 +6840,32 @@
         "tr": "Nagano'nun karlı sedir kanyonunda buharı tüten doğal kaplıcada kar taneleri altında ısınan kar maymunları.",
         "ar": "ينبوع معدني ساخن يتصاعد منه البخار في وادٍ ثلجي بأشجار الأرز في ناغانو حيث تستجم قردة الثلج."
       },
+      "sizeBytes": 1292667,
+      "sha256": "5da8e08279454ede44e20caad1f77010306157b2eee02e141f48e16da0d0372f",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/jigokudani_snow_monkeys.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_jigokudani_snow_monkeys.jpg",
       "location": {
+        "name": {
+          "en": "Jigokudani Monkey Park, Nagano, Japan",
+          "zh": "日本长野地狱谷野猿公苑"
+        },
         "lat": 36.7327,
         "lng": 138.4622,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/jigokudani_snow_monkeys.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_jigokudani_snow_monkeys.jpg",
-      "sizeBytes": 1292667,
-      "sha256": "5da8e08279454ede44e20caad1f77010306157b2eee02e141f48e16da0d0372f"
+      }
     },
     {
       "id": "milford_sound_fiord",
-      "version": 1,
       "season": "summer",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/milford_sound_fiord.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Milford Sound Summer Fjord",
         "en-gb": "Milford Sound Summer Fjord",
@@ -6513,20 +6904,32 @@
         "tr": "Ayna gibi durgun fiyort sularının üzerinde yükselen Mitre Peak ve yağmur ormanı uçurumlarından dökülen şelaleler.",
         "ar": "قمة مايتر الشاهقة فوق مياه المضيق الساكنة بينما تنحدر شلالات فضية من منحدرات الغابات المطيرة."
       },
+      "sizeBytes": 961331,
+      "sha256": "237821403dddb02eb0aae052c7b541926d99997b6295600bdea8bfb80a90e0a2",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/milford_sound_fiord.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_milford_sound_fiord.jpg",
       "location": {
+        "name": {
+          "en": "Milford Sound, Fiordland, New Zealand",
+          "zh": "新西兰峡湾国家公园米尔福德峡湾"
+        },
         "lat": -44.6414,
         "lng": 167.8974,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/milford_sound_fiord.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_milford_sound_fiord.jpg",
-      "sizeBytes": 961331,
-      "sha256": "237821403dddb02eb0aae052c7b541926d99997b6295600bdea8bfb80a90e0a2"
+      }
     },
     {
       "id": "azores_sete_cidades",
-      "version": 1,
       "season": "spring",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/azores_sete_cidades.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Azores Sete Cidades Twin Lakes",
         "en-gb": "Azores Sete Cidades Twin Lakes",
@@ -6565,20 +6968,32 @@
         "tr": "Yemyeşil volkanik kalderada zümrüt Lagoa Verde ve safir Lagoa Azul, ön planda açan mavi ortancalar.",
         "ar": "بحيرة لاغوا فيردي الزمردية ولاغوا أزول الياقوتية داخل فوهة بركانية خضراء تحيط بها أزهار الكوبية الزرقاء."
       },
+      "sizeBytes": 1217891,
+      "sha256": "0bf85d0cd570e451a0a99f7ebe2c9ae0c570e5674c82a907eccfdbf4c801151b",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/azores_sete_cidades.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_azores_sete_cidades.jpg",
       "location": {
+        "name": {
+          "en": "Sete Cidades, São Miguel, Azores, Portugal",
+          "zh": "葡萄牙亚速尔群岛七城火山湖"
+        },
         "lat": 37.8404,
         "lng": -25.7945,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/azores_sete_cidades.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_azores_sete_cidades.jpg",
-      "sizeBytes": 1217891,
-      "sha256": "0bf85d0cd570e451a0a99f7ebe2c9ae0c570e5674c82a907eccfdbf4c801151b"
+      }
     },
     {
       "id": "central_park_bow_bridge",
-      "version": 1,
       "season": "autumn",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/central_park_bow_bridge.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Central Park Bow Bridge Autumn",
         "en-gb": "Central Park Bow Bridge Autumn",
@@ -6617,20 +7032,32 @@
         "tr": "Kızıl akçaağaçlar ve Manhattan yansımaları arasında ayna gibi gölün üzerinde uzanan dökme demir Bow Bridge.",
         "ar": "جسر القوس الحديدي الأنيق فوق البحيرة الساكنة وسط أشجار القيقب القرمزية وانعكاسات مانهاتن."
       },
+      "sizeBytes": 834490,
+      "sha256": "d538ef859eff344d10277394d4a2b25f79ee74ecbfa372d92ac763daab4297c5",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/central_park_bow_bridge.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_central_park_bow_bridge.jpg",
       "location": {
+        "name": {
+          "en": "Bow Bridge, Central Park, New York, USA",
+          "zh": "美国纽约中央公园弓桥"
+        },
         "lat": 40.7757,
         "lng": -73.9718,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/central_park_bow_bridge.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_central_park_bow_bridge.jpg",
-      "sizeBytes": 834490,
-      "sha256": "d538ef859eff344d10277394d4a2b25f79ee74ecbfa372d92ac763daab4297c5"
+      }
     },
     {
       "id": "grand_canyon_south_rim",
-      "version": 1,
       "season": "autumn",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/grand_canyon_south_rim.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Grand Canyon South Rim Sunset",
         "en-gb": "Grand Canyon South Rim Sunset",
@@ -6669,20 +7096,32 @@
         "tr": "Sonbahar altın saatinde parlayan kızıl kumtaşı kayalıkları ve sıcak hava akımlarında süzülen akbabalar.",
         "ar": "هضاب الحجر الرملي القرمزية والمغرية تتوهج في ساعة الغروب بينما تحلق النسور فوق الوادي العميق."
       },
+      "sizeBytes": 1237197,
+      "sha256": "fa72e0521274f539f7842d5c8d2a4a58dd906ef5af84fa16e095006f0cd87b8e",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/grand_canyon_south_rim.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_grand_canyon_south_rim.jpg",
       "location": {
+        "name": {
+          "en": "South Rim, Grand Canyon, Arizona, USA",
+          "zh": "美国亚利桑那州大峡谷南缘"
+        },
         "lat": 36.0544,
         "lng": -112.1401,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/grand_canyon_south_rim.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_grand_canyon_south_rim.jpg",
-      "sizeBytes": 1237197,
-      "sha256": "fa72e0521274f539f7842d5c8d2a4a58dd906ef5af84fa16e095006f0cd87b8e"
+      }
     },
     {
       "id": "scottish_skye_quiraing",
-      "version": 1,
       "season": "summer",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/scottish_skye_quiraing.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Isle of Skye Quiraing Highlands",
         "en-gb": "Isle of Skye Quiraing Highlands",
@@ -6721,20 +7160,32 @@
         "tr": "Zümrüt yamaçlar, mor fundalıklar ve bazalt zirveler; parlayan göletler ve otlayan İskoç koyunları.",
         "ar": "تلال زمردية وأزهار خلنج أرجوانية وقمم بازلتية تطل على بحيرات اسكتلندية متلألئة وأغنام ترعى بهدوء."
       },
+      "sizeBytes": 1299500,
+      "sha256": "3c5e35c0f72a74e535bc05fdd06b8cfee8bafd76aa4c8a136996d38a9b9147c8",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/scottish_skye_quiraing.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_scottish_skye_quiraing.jpg",
       "location": {
+        "name": {
+          "en": "The Quiraing, Isle of Skye, Scotland, UK",
+          "zh": "英国苏格兰天空岛奎朗山"
+        },
         "lat": 57.6436,
         "lng": -6.2655,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/scottish_skye_quiraing.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_scottish_skye_quiraing.jpg",
-      "sizeBytes": 1299500,
-      "sha256": "3c5e35c0f72a74e535bc05fdd06b8cfee8bafd76aa4c8a136996d38a9b9147c8"
+      }
     },
     {
       "id": "kiruna_reindeer_tundra",
-      "version": 1,
       "season": "winter",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/kiruna_reindeer_tundra.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": true,
+      "supportsRain": false,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Kiruna Arctic Reindeer Tundra",
         "en-gb": "Kiruna Arctic Reindeer Tundra",
@@ -6773,20 +7224,32 @@
         "tr": "Laponya karları üzerinde pembe-altın kutup alacakaranlığı, hafif kuzey ışıkları ve sırt boyunca yürüyen ren geyikleri.",
         "ar": "شفق قطبي وردي ذهبي وأضواء شفق خافتة فوق ثلوج لابلاند بينما تعبر حيوانات الرنة القطبية التلال المتجمدة."
       },
+      "sizeBytes": 844624,
+      "sha256": "61eae5eeecb13e1db112d2255c79785f83a389e4561292d8b4c931d6d1997060",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/kiruna_reindeer_tundra.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kiruna_reindeer_tundra.jpg",
       "location": {
+        "name": {
+          "en": "Kiruna, Swedish Lapland, Sweden",
+          "zh": "瑞典拉普兰基律纳"
+        },
         "lat": 67.8558,
         "lng": 20.2253,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/kiruna_reindeer_tundra.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kiruna_reindeer_tundra.jpg",
-      "sizeBytes": 844624,
-      "sha256": "61eae5eeecb13e1db112d2255c79785f83a389e4561292d8b4c931d6d1997060"
+      }
     },
     {
       "id": "mu_cang_chai_gold",
-      "version": 1,
       "season": "autumn",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/mu_cang_chai_gold.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Mù Cang Chải Golden Terraces",
         "en-gb": "Mù Cang Chải Golden Terraces",
@@ -6825,20 +7288,32 @@
         "tr": "Sabah melteminde dalgalanan altın hasat pirinç terasları ve Vietnam dağ vadilerinde süzülen gümüş sis.",
         "ar": "مدرجات الأرز الذهبية تتموج مع نسيم الصباح بينما ينساب الضباب الفضي بين وديان مرتفعات فيتنام."
       },
+      "sizeBytes": 1400606,
+      "sha256": "bf1600b4098b046065825c53e79925e0c7dc257c2eedff1fed3a5cad2b1a2e4b",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/mu_cang_chai_gold.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_mu_cang_chai_gold.jpg",
       "location": {
+        "name": {
+          "en": "Mù Cang Chải, Yên Bái, Vietnam",
+          "zh": "越南安沛省木江界梯田"
+        },
         "lat": 21.8492,
         "lng": 104.0872,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/mu_cang_chai_gold.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_mu_cang_chai_gold.jpg",
-      "sizeBytes": 1400606,
-      "sha256": "bf1600b4098b046065825c53e79925e0c7dc257c2eedff1fed3a5cad2b1a2e4b"
+      }
     },
     {
       "id": "bruges_rozenhoedkaai",
-      "version": 1,
       "season": "spring",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/bruges_rozenhoedkaai.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Bruges Rozenhoedkaai Spring Canal",
         "en-gb": "Bruges Rozenhoedkaai Spring Canal",
@@ -6877,20 +7352,32 @@
         "tr": "Ortaçağ çan kulesi ve Flaman evlerinin durgun kanala yansıması; salınan salkım söğüt ve süzülen kuğular.",
         "ar": "برج الجرس القروسطي والمنازل الفلمنكية تنعكس في القناة الهادئة تحت صفصافة ربيعية متمايلة وبجعتين سابحتين."
       },
+      "sizeBytes": 750316,
+      "sha256": "b9f642d93b8cb8dbf75c8e993f74934cac9449740caf26fa1ad895092556cd43",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/bruges_rozenhoedkaai.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_bruges_rozenhoedkaai.jpg",
       "location": {
+        "name": {
+          "en": "Rozenhoedkaai, Bruges, Belgium",
+          "zh": "比利时布鲁日玫瑰码头"
+        },
         "lat": 51.2072,
         "lng": 3.2279,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/bruges_rozenhoedkaai.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_bruges_rozenhoedkaai.jpg",
-      "sizeBytes": 750316,
-      "sha256": "b9f642d93b8cb8dbf75c8e993f74934cac9449740caf26fa1ad895092556cd43"
+      }
     },
     {
       "id": "big_sur_bixby_coast",
-      "version": 1,
       "season": "summer",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/big_sur_bixby_coast.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Big Sur Bixby Creek Coast",
         "en-gb": "Big Sur Bixby Creek Coast",
@@ -6929,20 +7416,32 @@
         "tr": "Turkuaz Pasifik dalgaları ve mor sahil acı baklaları üzerinde uzanan Highway 1'in ikonik beyaz kemer köprüsü.",
         "ar": "الجسر المقوس الأبيض الشهير فوق أمواج المحيط الهادئ الفيروزية وأزهار الترمس الساحلية المتمايلة."
       },
+      "sizeBytes": 1406318,
+      "sha256": "3b81b21f0688ebfb91f6c33ffef61b4f1d80b77dcc4ccd342e58a15c2d0bba9f",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/big_sur_bixby_coast.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_big_sur_bixby_coast.jpg",
       "location": {
+        "name": {
+          "en": "Bixby Creek Bridge, Big Sur, California, USA",
+          "zh": "美国加州大瑟尔比克斯比大桥"
+        },
         "lat": 36.3714,
         "lng": -121.9017,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/big_sur_bixby_coast.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_big_sur_bixby_coast.jpg",
-      "sizeBytes": 1406318,
-      "sha256": "3b81b21f0688ebfb91f6c33ffef61b4f1d80b77dcc4ccd342e58a15c2d0bba9f"
+      }
     },
     {
       "id": "manarola_cliff_harbor",
-      "version": 1,
       "season": "summer",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/manarola_cliff_harbor.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": false,
+      "supportsRain": true,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Manarola Cinque Terre Sunset",
         "en-gb": "Manarola Cinque Terre Sunset",
@@ -6981,20 +7480,32 @@
         "tr": "Akdeniz'in parlayan kayalık koyu üzerindeki uçurumda altın saat ışığıyla parlayan pastel Ligurya evleri.",
         "ar": "منازل ملونة بألوان الباستيل فوق الجرف الصخري تتألق عند الغروب فوق خليج البحر المتوسط المتلألئ."
       },
+      "sizeBytes": 1347573,
+      "sha256": "b289c91554e2086d190b8ea3daacc83e90a954f9de4cf5f884dc5631f495102e",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/manarola_cliff_harbor.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_manarola_cliff_harbor.jpg",
       "location": {
+        "name": {
+          "en": "Manarola, Cinque Terre, Liguria, Italy",
+          "zh": "意大利利古里亚五渔村马纳罗拉"
+        },
         "lat": 44.107,
         "lng": 9.7285,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/manarola_cliff_harbor.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_manarola_cliff_harbor.jpg",
-      "sizeBytes": 1347573,
-      "sha256": "b289c91554e2086d190b8ea3daacc83e90a954f9de4cf5f884dc5631f495102e"
+      }
     },
     {
       "id": "edinburgh_winter_oldtown",
-      "version": 1,
       "season": "winter",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/edinburgh_winter_oldtown.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": true,
+      "supportsRain": false,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Edinburgh Winter Old Town & Castle",
         "en-gb": "Edinburgh Winter Old Town & Castle",
@@ -7033,20 +7544,32 @@
         "tr": "Karlı kumtaşı çatılar, tüten şömine bacaları ve alacakaranlıkta Edinburgh Kalesi altında parlayan sıcak pencereler.",
         "ar": "أسطح الحجر الرملي المغطاة بالثلوج ودخان المدافئ ونوافذ دافئة مضاءة أسفل قلعة إدنبرة عند الغسق."
       },
+      "sizeBytes": 1138819,
+      "sha256": "365a3ce2fc39019010dbe48366a47fccdd081bb0464c1289d9ec90ac9fb8b36d",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/edinburgh_winter_oldtown.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_edinburgh_winter_oldtown.jpg",
       "location": {
+        "name": {
+          "en": "Old Town & Castle, Edinburgh, Scotland, UK",
+          "zh": "英国苏格兰爱丁堡老城"
+        },
         "lat": 55.9486,
         "lng": -3.1999,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/edinburgh_winter_oldtown.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_edinburgh_winter_oldtown.jpg",
-      "sizeBytes": 1138819,
-      "sha256": "365a3ce2fc39019010dbe48366a47fccdd081bb0464c1289d9ec90ac9fb8b36d"
+      }
     },
     {
       "id": "quebec_chateau_snow",
-      "version": 1,
       "season": "winter",
+      "version": 1,
+      "minAppVersion": "1.0.0",
+      "fallbackImageEntry": "assets/quebec_chateau_snow.jpg",
+      "defaultPrecipitation": "none",
+      "dryDesktop": false,
+      "supportsSnow": true,
+      "supportsRain": false,
+      "pageOwnsAudio": true,
       "title": {
         "en": "Old Québec Château Frontenac Snow",
         "en-gb": "Old Québec Château Frontenac Snow",
@@ -7085,16 +7608,21 @@
         "tr": "Karlı Eski Québec çatıları ve buzlu St. Lawrence Nehri üzerinde masalsı ışıklarıyla parlayan Château Frontenac.",
         "ar": "قلعة فرونتيناك الساحرة تتوهج بدفء فوق أسطح كيبك القديمة المغطاة بالثلج ونهر سانت لورانس المتجمد."
       },
+      "sizeBytes": 624233,
+      "sha256": "fb31d34d5629110212aec04cd18cd3406075b5c06268da3dcb9150d04ac9bf28",
+      "updatedUtc": "2026-12-28T08:34:48Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/quebec_chateau_snow.v1.scene",
+      "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_quebec_chateau_snow.jpg",
       "location": {
+        "name": {
+          "en": "Old Québec & Château Frontenac, Québec, Canada",
+          "zh": "加拿大魁北克老城芳堤娜城堡"
+        },
         "lat": 46.812,
         "lng": -71.2052,
         "approximate": false
-      },
-      "url": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/quebec_chateau_snow.v1.scene",
-      "thumbnail": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_quebec_chateau_snow.jpg",
-      "sizeBytes": 624233,
-      "sha256": "fb31d34d5629110212aec04cd18cd3406075b5c06268da3dcb9150d04ac9bf28"
+      }
     }
   ],
-  "updatedUtc": "2026-12-28T06:55:23Z"
+  "updatedUtc": "2026-12-28T08:34:48Z"
 }
