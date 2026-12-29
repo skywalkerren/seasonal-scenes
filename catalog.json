@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-29T02:45:33Z",
+  "generatedUtc": "2026-12-29T03:01:15Z",
   "scenes": [
     {
       "id": "fjord",
@@ -5422,7 +5422,7 @@
     {
       "id": "iceland_kirkjufell_winter",
       "season": "winter",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/iceland_kirkjufell_winter.jpg",
       "defaultPrecipitation": "none",
@@ -5468,8 +5468,8 @@
         "zh": "冰岛冬夜被白雪覆盖的教会山与半冰封的层叠瀑布：碧绿极光在繁星夜空中脉动流转，瀑布水雾升腾，北极细雪悄然飘落。",
         "zh-hant": "冰島冬夜被白雪覆蓋的教會山與半冰封的層疊瀑布：碧綠極光在繁星夜空中脈動流轉，瀑布水霧升騰，北極細雪悄然飄落。"
       },
-      "sizeBytes": 1168373,
-      "sha256": "78c4b14d7007c193bb0248a41822b4670bb154d226bc55a49cbdd24e68757cbe",
+      "sizeBytes": 1207546,
+      "sha256": "582f1cceca18ac3855e4f6ce0d4bd3471c4e9e404793f1134bbf02e093bae796",
       "updatedUtc": "2026-12-28T13:33:49Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/iceland_kirkjufell_winter.v1.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_iceland_kirkjufell_winter.jpg",
@@ -6193,7 +6193,7 @@
     {
       "id": "plitvice_emerald_falls",
       "season": "summer",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/plitvice_emerald_falls.jpg",
       "defaultPrecipitation": "none",
@@ -6239,8 +6239,8 @@
         "zh": "夏日繁茂翠林间，层层钙华瀑布飞泻入清澈见底的绿松石矿泉池，水雾轻扬，原木栈道旁清泉中游弋着鳟鱼，蓝绿蜻蜓在水面轻盈盘旋。",
         "zh-hant": "夏日繁茂翠林間，層層鈣華瀑布飛瀉入清澈見底的綠松石礦泉池，水霧輕揚，原木棧道旁清泉中游弋著鱒魚，藍綠蜻蜓在水面輕盈盤旋。"
       },
-      "sizeBytes": 5150651,
-      "sha256": "f945d6b406fd1aab5d706690ce33fd8f44c2f88e139fe81c0e75778d53f551b0",
+      "sizeBytes": 5253746,
+      "sha256": "e7da5d8b1d4fdd1b51c3187cf2eadd44b6c1467429ee85285f650f0fa29c04ed",
       "updatedUtc": "2026-12-28T13:33:49Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/plitvice_emerald_falls.v1.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_plitvice_emerald_falls.jpg",
@@ -6322,7 +6322,7 @@
     {
       "id": "nikko_kegon_autumn",
       "season": "autumn",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/nikko_kegon_autumn.jpg",
       "defaultPrecipitation": "none",
@@ -6368,8 +6368,8 @@
         "zh": "高达97米的日光华严瀑布自柱状节理玄武岩绝壁飞泻而下，两侧红枫如火燃烧，瀑底水雾翻涌升腾，前景红枫枝叶随风轻摇，片片枫叶飘落峡谷。",
         "zh-hant": "高達97公尺的日光華嚴瀑布自柱狀節理玄武岩絕壁飛瀉而下，兩側紅楓如火燃燒，瀑底水霧翻湧升騰，前景紅楓枝葉隨風輕搖，片片楓葉飄落峽谷。"
       },
-      "sizeBytes": 5195130,
-      "sha256": "69ab3220f34390c20d0987dc9d2889d671b1e6ad11b2ab9832c9afaff8711ce8",
+      "sizeBytes": 5229724,
+      "sha256": "c482e5f28bec3f873c9f7bb315fe67775f8bd17435c21894f43bedb801473812",
       "updatedUtc": "2026-12-28T13:33:49Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/nikko_kegon_autumn.v1.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_nikko_kegon_autumn.jpg",
@@ -6451,7 +6451,7 @@
     {
       "id": "faroe_mulafossur",
       "season": "summer",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/faroe_mulafossur.jpg",
       "defaultPrecipitation": "none",
@@ -6497,8 +6497,8 @@
         "zh": "法罗群岛盛夏翠绿的玄武岩断崖上，加萨达鲁瀑布凌空直泻入深蓝北大西洋激起漫天海雾，海鸟盘旋长空，两只法罗绵羊在前景草坡悠然漫步食草。",
         "zh-hant": "法羅群島盛夏翠綠的玄武岩斷崖上，加薩達魯瀑布凌空直瀉入深藍北大西洋激起漫天海霧，海鳥盤旋長空，兩隻法羅綿羊在前景草坡悠然漫步食草。"
       },
-      "sizeBytes": 3333326,
-      "sha256": "a989b6136b6bc6c4b77d9e6adfa3fa153488900bd454bd0f97b8554e0fe61824",
+      "sizeBytes": 3344384,
+      "sha256": "b56faebd19f6633647c7f18373e4f3ff77194d46fc7246dab7655f62f1f55c44",
       "updatedUtc": "2026-12-28T13:33:49Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/faroe_mulafossur.v1.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_faroe_mulafossur.jpg",
@@ -6771,7 +6771,7 @@
     {
       "id": "yosemite_tunnel_view",
       "season": "autumn",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/yosemite_tunnel_view.jpg",
       "defaultPrecipitation": "none",
@@ -6817,8 +6817,8 @@
         "tr": "Altın saat ışığındaki El Capitan ve Half Dome granit duvarları, sonbahar ormanı ve sisli Bridalveil Şelalesi.",
         "ar": "جدران الجرانيت الذهبية لإل كابيتان وهاف دوم ترتفع فوق غابات الخريف وشلال برايدلفيل المحاط بالضباب."
       },
-      "sizeBytes": 3661593,
-      "sha256": "f68013747d6f4c42934ddb1d9dd55645e5b4803db3f2cd0fa18b08d26d84c67a",
+      "sizeBytes": 3668606,
+      "sha256": "9bb919221f61f02fc9f17ef622edc5c662c2f30d1be3f3ff0a7e8cc3aa68c616",
       "updatedUtc": "2026-12-28T08:34:48Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/yosemite_tunnel_view.v1.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_yosemite_tunnel_view.jpg",
@@ -6899,7 +6899,7 @@
     {
       "id": "milford_sound_fiord",
       "season": "summer",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/milford_sound_fiord.jpg",
       "defaultPrecipitation": "none",
@@ -6945,8 +6945,8 @@
         "tr": "Ayna gibi durgun fiyort sularının üzerinde yükselen Mitre Peak ve yağmur ormanı uçurumlarından dökülen şelaleler.",
         "ar": "قمة مايتر الشاهقة فوق مياه المضيق الساكنة بينما تنحدر شلالات فضية من منحدرات الغابات المطيرة."
       },
-      "sizeBytes": 2547577,
-      "sha256": "b9179c7685c212d6b24e9497237bf85620952b384be293107f1891077a387ca2",
+      "sizeBytes": 2563543,
+      "sha256": "05f632ca1df9fd137c659af3d4ebcecff0411af9c13f90d1de32d5c2ffcff1aa",
       "updatedUtc": "2026-12-28T13:33:49Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/milford_sound_fiord.v1.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_milford_sound_fiord.jpg",
@@ -7668,5 +7668,5 @@
       }
     }
   ],
-  "updatedUtc": "2026-12-29T02:45:33Z"
+  "updatedUtc": "2026-12-29T03:01:15Z"
 }
