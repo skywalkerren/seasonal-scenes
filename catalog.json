@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-29T06:29:35Z",
+  "generatedUtc": "2026-12-29T07:02:47Z",
   "scenes": [
     {
       "id": "fjord",
@@ -3939,7 +3939,7 @@
     {
       "id": "mt_fuji_chureito",
       "season": "spring",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/mt_fuji_chureito.jpg",
       "defaultPrecipitation": "none",
@@ -3985,10 +3985,10 @@
         "zh": "朱红五重忠灵塔与积雪富士山遥相呼应，前景粉樱随风摇曳，飘落樱瓣、掠空春燕与24小时山巅霞光交织",
         "zh-hant": "朱紅五重忠靈塔與積雪富士山遙相呼應，前景粉櫻隨風搖曳，飄落櫻瓣、掠空春燕與24小時山巔霞光交織"
       },
-      "sizeBytes": 2423752,
-      "sha256": "90537c9b84041b2c691e390abadc45e86596e9f92f433f93166b63822e6b5f64",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/mt_fuji_chureito.v2.scene",
+      "sizeBytes": 2456585,
+      "sha256": "0ac68bea39743d89be2e97adff0f0d9e1bd88b9305bee5d32f088f02aadbfbba",
+      "updatedUtc": "2026-12-29T07:02:47Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/mt_fuji_chureito.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_mt_fuji_chureito.jpg",
       "location": {
         "name": {
@@ -4134,7 +4134,7 @@
     {
       "id": "shirakawa_go_snow",
       "season": "winter",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/shirakawa_go_snow.jpg",
       "defaultPrecipitation": "snow",
@@ -4180,10 +4180,10 @@
         "zh": "岐阜深山雪谷中厚雪覆盖的合掌造茅草屋在暮色中透出温暖灯火，屋顶炊烟袅袅升起，细雪随微风轻缓飘落",
         "zh-hant": "岐阜深山雪谷中厚雪覆蓋的合掌造茅草屋在暮色中透出溫暖燈火，屋頂炊煙嫋嫋升起，細雪隨微風輕緩飄落"
       },
-      "sizeBytes": 2308754,
-      "sha256": "21a22094f0072924fae6274c2999e45e7232600f275951d1185d9243a9aab225",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/shirakawa_go_snow.v2.scene",
+      "sizeBytes": 2332371,
+      "sha256": "c00c3b50f1ae4a3d8376b2bd82a8d3eb0e14c6d3daf4ae1391c88f999f25e221",
+      "updatedUtc": "2026-12-29T07:02:47Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/shirakawa_go_snow.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_shirakawa_go_snow.jpg",
       "location": {
         "name": {
@@ -4199,7 +4199,7 @@
     {
       "id": "linzhi_peach_valley",
       "season": "spring",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/linzhi_peach_valley.jpg",
       "defaultPrecipitation": "none",
@@ -4245,10 +4245,10 @@
         "zh": "2K画质呈现南迦巴瓦雪峰下的青稞梯田与藏式村落，前景野生粉桃摇曳飘瓣，冰川碧水微光闪烁，高原牦牛在田间悠然漫步觅食",
         "zh-hant": "2K畫質呈現南迦巴瓦雪峰下的青稞梯田與藏式村落，前景野生粉桃搖曳飄瓣，冰川碧水微光閃爍，高原氂牛在田間悠然漫步覓食"
       },
-      "sizeBytes": 3835772,
-      "sha256": "1c3bdef242b8ef37742f9aadd298262c783235354b8f773810164810784467c2",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/linzhi_peach_valley.v3.scene",
+      "sizeBytes": 3948280,
+      "sha256": "fa56e024e054b29dcc12c9837937ed327b0d579306da3f72ed61cd0c1bf29d20",
+      "updatedUtc": "2026-12-29T07:02:47Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/linzhi_peach_valley.v4.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_linzhi_peach_valley.jpg",
       "location": {
         "name": {
@@ -4328,7 +4328,7 @@
     {
       "id": "neuschwanstein_autumn",
       "season": "autumn",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/neuschwanstein_autumn.jpg",
       "defaultPrecipitation": "none",
@@ -4374,10 +4374,10 @@
         "zh": "2K画质呈现矗立于炽烈红黄秋林与阿尔卑斯群峰间的童话白堡，盘旋金雕、飘落金叶与暮色中渐亮的古堡暖窗交相辉映",
         "zh-hant": "2K畫質呈現矗立於熾烈紅黃秋林與阿爾卑斯群峰間的童話白堡，盤旋金雕、飄落金葉與暮色中漸亮的古堡暖窗交相輝映"
       },
-      "sizeBytes": 3536926,
-      "sha256": "10efc5a498380e54ed496495e05c68a3c291fa03b691dddb3e45f8f91e1c33fa",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/neuschwanstein_autumn.v2.scene",
+      "sizeBytes": 3609272,
+      "sha256": "ceb5ce23556c7739e7abe28aa191e755331777f1960c8245fe50a4c79722561d",
+      "updatedUtc": "2026-12-29T07:02:47Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/neuschwanstein_autumn.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_neuschwanstein_autumn.jpg",
       "location": {
         "name": {
@@ -4843,7 +4843,7 @@
     {
       "id": "summer_meadow_sky_gaze",
       "season": "summer",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/summer_meadow_sky_gaze.jpg",
       "defaultPrecipitation": "none",
@@ -4889,10 +4889,10 @@
         "zh": "夏日午后躺在野花草丛中仰望蔚蓝天空：四周雏菊与薰衣草随风轻摇，蝴蝶与蜜蜂在花环间飞舞，远处银色客机缓缓划过留下渐散的白色航迹云。",
         "zh-hant": "夏日午後躺在野花草叢中仰望蔚藍天空：四周雛菊與薰衣草隨風輕搖，蝴蝶與蜜蜂在花環間飛舞，遠處銀色客機緩緩劃過留下漸散的白色航跡雲。"
       },
-      "sizeBytes": 3639848,
-      "sha256": "98a1d5649b193fd96c4801dfba5eeab022f20ba854932183238724e96dd1a96b",
-      "updatedUtc": "2026-12-29T06:29:35Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/summer_meadow_sky_gaze.v3.scene",
+      "sizeBytes": 3851262,
+      "sha256": "0f38f7abbd363f9cf34e8de151a09e143bf34f56bb2c7bb05ccc09ff858d0652",
+      "updatedUtc": "2026-12-29T07:02:47Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/summer_meadow_sky_gaze.v4.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_summer_meadow_sky_gaze.jpg",
       "location": {
         "name": {
@@ -5036,7 +5036,7 @@
     {
       "id": "kanas_moon_bay",
       "season": "autumn",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/kanas_moon_bay.jpg",
       "defaultPrecipitation": "none",
@@ -5082,10 +5082,10 @@
         "zh": "阿尔泰雪峰下金黄白桦与落叶松环抱翡翠般的S形喀纳斯河：山谷晨雾缭绕，白桦金叶飘落，前景草坡上几匹骏马悠然低头食草。",
         "zh-hant": "阿爾泰雪峰下金黃白樺與落葉松環抱翡翠般的S形喀納斯河：山谷晨霧繚繞，白樺金葉飄落，前景草坡上幾匹駿馬悠然低頭食草。"
       },
-      "sizeBytes": 3698874,
-      "sha256": "e3e1c28fa539667b0b36cb4f961ebf133b1bc4abeaf54d2b2213c68dcbff4733",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/kanas_moon_bay.v3.scene",
+      "sizeBytes": 3796285,
+      "sha256": "87e9186669f7b8e81ed788fe6f23948198658b823a8ef2fc497adab92ddda57a",
+      "updatedUtc": "2026-12-29T07:02:47Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/kanas_moon_bay.v4.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kanas_moon_bay.jpg",
       "location": {
         "name": {
@@ -5229,7 +5229,7 @@
     {
       "id": "cherry_blossom_canopy_gaze",
       "season": "spring",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/cherry_blossom_canopy_gaze.jpg",
       "defaultPrecipitation": "none",
@@ -5275,10 +5275,10 @@
         "zh": "春日躺在盛放的染井吉野樱花树下 180° 仰望晴空：花枝在微风中轻摇，阳光穿透花瓣洒落，漫天淡粉落樱缓缓旋落。",
         "zh-hant": "春日躺在盛放的染井吉野櫻花樹下 180° 仰望晴空：花枝在微風中輕搖，陽光穿透花瓣灑落，漫天淡粉落櫻緩緩旋落。"
       },
-      "sizeBytes": 4691397,
-      "sha256": "59b220255271c22deafd7be5083701b9cdcd8aa7efb7bbcd004f68e8a52921dd",
-      "updatedUtc": "2026-12-29T06:29:35Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/cherry_blossom_canopy_gaze.v3.scene",
+      "sizeBytes": 4806049,
+      "sha256": "3fe6bc13fc18dc69fdcbca3ece89d6162cec2de078b623e08e5a9b38a3848225",
+      "updatedUtc": "2026-12-29T07:02:47Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/cherry_blossom_canopy_gaze.v4.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cherry_blossom_canopy_gaze.jpg",
       "location": {
         "name": {
@@ -5294,7 +5294,7 @@
     {
       "id": "kyoto_arashiyama_autumn",
       "season": "autumn",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/kyoto_arashiyama_autumn.jpg",
       "defaultPrecipitation": "none",
@@ -5340,10 +5340,10 @@
         "zh": "层林尽染的京都岚山红枫与横跨桂川的木质渡月桥：挂着暖光提灯的传统屋形船悠然划过翡翠河面，红叶随秋风缓缓飘落。",
         "zh-hant": "層林盡染的京都嵐山紅楓與橫跨桂川的木質渡月橋：掛著暖光提燈的傳統屋形船悠然劃過翡翠河面，紅葉隨秋風緩緩飄落。"
       },
-      "sizeBytes": 3825341,
-      "sha256": "76561e81012820fe4bfef1f4501cfc6d2a73f3e22eaf14231aef8af3d79193f7",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/kyoto_arashiyama_autumn.v2.scene",
+      "sizeBytes": 3853164,
+      "sha256": "a8927a24868a89b85c4d96035a9f1eb0c8616c535bf69b321bc7fd437346cf27",
+      "updatedUtc": "2026-12-29T07:02:47Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/kyoto_arashiyama_autumn.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kyoto_arashiyama_autumn.jpg",
       "location": {
         "name": {
@@ -5487,7 +5487,7 @@
     {
       "id": "ghibli_autumn_windmill_town",
       "season": "autumn",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/ghibli_autumn_windmill_town.jpg",
       "defaultPrecipitation": "none",
@@ -5533,10 +5533,10 @@
         "zh": "宫崎骏手绘水彩风格的金色秋日山城：暖光四溢的石砌面包房烟囱袅袅升起炊烟，山顶古风车与红瓦石阶沐浴夕阳，秋叶飘舞、白鸽掠过暮空。",
         "zh-hant": "宮崎駿手繪水彩風格的金色秋日山城：暖光四溢的石砌麵包房煙囪嫋嫋升起炊煙，山頂古風車與紅瓦石階沐浴夕陽，秋葉飄舞、白鴿掠過暮空。"
       },
-      "sizeBytes": 2842639,
-      "sha256": "fb253a7aedf56f12f58fa56ed490167eaadd4772eadc760600351cf5308323f8",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/ghibli_autumn_windmill_town.v2.scene",
+      "sizeBytes": 2910344,
+      "sha256": "3aa5e99d494275bb81fddf3485462a834e3a5f550acad8f440c6232cc2bf6392",
+      "updatedUtc": "2026-12-29T07:02:47Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/ghibli_autumn_windmill_town.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_ghibli_autumn_windmill_town.jpg",
       "location": {
         "name": {
@@ -5617,7 +5617,7 @@
     {
       "id": "amalfi_positano_summer",
       "season": "summer",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/amalfi_positano_summer.jpg",
       "defaultPrecipitation": "none",
@@ -5663,10 +5663,10 @@
         "zh": "阳光灿烂的阿马尔菲波西塔诺悬崖糖果色小镇：右上角明黄柠檬枝随海风摇曳，碧蓝地中海面波光粼粼，两艘意式彩色木船悠然驶过海湾。",
         "zh-hant": "陽光燦爛的阿馬爾菲波西塔諾懸崖糖果色小鎮：右上角明黃檸檬枝隨海風搖曳，碧藍地中海面波光粼粼，兩艘義式彩色木船悠然駛過海灣。"
       },
-      "sizeBytes": 3285631,
-      "sha256": "16f21c2aaf16646dec458f9c7a9417c05c0b2ab25ee2c3842f137b03de658997",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/amalfi_positano_summer.v2.scene",
+      "sizeBytes": 3325279,
+      "sha256": "77b5719180be74ad72c61d587b6c9675ad653b401fbe0d8182172264d60197bf",
+      "updatedUtc": "2026-12-29T07:02:47Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/amalfi_positano_summer.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_amalfi_positano_summer.jpg",
       "location": {
         "name": {
@@ -5681,7 +5681,7 @@
     {
       "id": "new_england_stowe_autumn",
       "season": "autumn",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/new_england_stowe_autumn.jpg",
       "defaultPrecipitation": "none",
@@ -5727,10 +5727,10 @@
         "zh": "新英格兰秋色最盛的佛蒙特斯托小镇：白色尖顶教堂矗立在火红与金黄的糖枫林中，山谷晨雾袅袅流淌，枫叶随晨风缓缓飘落。",
         "zh-hant": "新英格蘭秋色最盛的佛蒙特斯托小鎮：白色尖頂教堂矗立在火紅與金黃的糖楓林中，山谷晨霧嫋嫋流淌，楓葉隨晨風緩緩飄落。"
       },
-      "sizeBytes": 3902200,
-      "sha256": "b130862dcfeb519807c6faec49907d18b95acb7cc4942e586bfc6bbcd451e565",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/new_england_stowe_autumn.v2.scene",
+      "sizeBytes": 3994945,
+      "sha256": "07f6b750d098e77fe25daffe6c0c06fd80678deaee3942cb86a48c4a6a9cd8db",
+      "updatedUtc": "2026-12-29T07:02:47Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/new_england_stowe_autumn.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_new_england_stowe_autumn.jpg",
       "location": {
         "name": {
@@ -6065,7 +6065,7 @@
     {
       "id": "amsterdam_autumn_canal",
       "season": "autumn",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/amsterdam_autumn_canal.jpg",
       "defaultPrecipitation": "none",
@@ -6111,10 +6111,10 @@
         "zh": "金秋黄昏的阿姆斯特丹布劳沃斯运河，阶梯山墙红砖老宅与三孔砖桥灯串在暮色水面上投下暖金倒影，两岸金黄榆树落叶纷飞，一只白天鹅在静谧运河中悠然划过。",
         "zh-hant": "金秋黃昏的阿姆斯特丹布勞沃斯運河，階梯山牆紅磚老宅與三孔磚橋燈串在暮色水面上投下暖金倒影，兩岸金黃榆樹落葉紛飛，一隻白天鵝在靜謐運河中悠然劃過。"
       },
-      "sizeBytes": 1951990,
-      "sha256": "cc6356877da46ccab1822e6e3b76eff2bc96b1acf3fcae435cbcd18ab29fcacb",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/amsterdam_autumn_canal.v2.scene",
+      "sizeBytes": 1986920,
+      "sha256": "349b81111e57b5c847e3610d6adb350225744f0bcd0a0f29a858e916d17d9d6a",
+      "updatedUtc": "2026-12-29T07:02:47Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/amsterdam_autumn_canal.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_amsterdam_autumn_canal.jpg",
       "location": {
         "name": {
@@ -6258,7 +6258,7 @@
     {
       "id": "alhambra_spring_gardens",
       "season": "spring",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/alhambra_spring_gardens.jpg",
       "defaultPrecipitation": "none",
@@ -6304,10 +6304,10 @@
         "zh": "透过精雕摩尔式三连拱门望向格拉纳达水渠庭院，对称水池中拱形喷泉水珠飞溅、涟漪微漾，两侧春玫瑰花瓣轻舞，燕子掠过雪山晴空，入暮拱廊暖灯点亮。",
         "zh-hant": "透過精雕摩爾式三連拱門望向格拉納達水渠庭院，對稱水池中拱形噴泉水珠飛濺、漣漪微漾，兩側春玫瑰花瓣輕舞，燕子掠過雪山晴空，入暮拱廊暖燈點亮。"
       },
-      "sizeBytes": 3117916,
-      "sha256": "0e857c5a1015549af1d4f823ebf87b68a17ad27fd2aeeda16330b22dc1b88160",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/alhambra_spring_gardens.v2.scene",
+      "sizeBytes": 3151205,
+      "sha256": "49f2faeea666fe0d183f0a214fb8f8206cd9822da0594ae674a515aa58131bdd",
+      "updatedUtc": "2026-12-29T07:02:47Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/alhambra_spring_gardens.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_alhambra_spring_gardens.jpg",
       "location": {
         "name": {
@@ -6322,7 +6322,7 @@
     {
       "id": "nikko_kegon_autumn",
       "season": "autumn",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/nikko_kegon_autumn.jpg",
       "defaultPrecipitation": "none",
@@ -6368,10 +6368,10 @@
         "zh": "高达97米的日光华严瀑布自柱状节理玄武岩绝壁飞泻而下，两侧红枫如火燃烧，瀑底水雾翻涌升腾，前景红枫枝叶随风轻摇，片片枫叶飘落峡谷。",
         "zh-hant": "高達97公尺的日光華嚴瀑布自柱狀節理玄武岩絕壁飛瀉而下，兩側紅楓如火燃燒，瀑底水霧翻湧升騰，前景紅楓枝葉隨風輕搖，片片楓葉飄落峽谷。"
       },
-      "sizeBytes": 4096264,
-      "sha256": "352f785fe2f688e5fa925a7e5eb15c88663c2a1f3330efb02ba941dd02d26d63",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/nikko_kegon_autumn.v2.scene",
+      "sizeBytes": 4161376,
+      "sha256": "8df9dc287ec6d220f1b46fb100e7d98ff701ead2b50d088dc87703bcb35d4178",
+      "updatedUtc": "2026-12-29T07:02:47Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/nikko_kegon_autumn.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_nikko_kegon_autumn.jpg",
       "location": {
         "name": {
@@ -6707,7 +6707,7 @@
     {
       "id": "washington_tidal_basin",
       "season": "spring",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/washington_tidal_basin.jpg",
       "defaultPrecipitation": "none",
@@ -6753,10 +6753,10 @@
         "zh": "粉蓝春晨洒满华盛顿潮汐湖，前景盛放的染井吉野樱花枝随风轻曳、落英缤纷，对岸洁白大理石杰斐逊纪念堂清晰倒映湖面，两只绿头鸭划开细碎晨光水纹。",
         "zh-hant": "粉藍春晨灑滿華盛頓潮汐湖，前景盛放的染井吉野櫻花枝隨風輕曳、落英繽紛，對岸潔白大理石傑佛遜紀念堂清晰倒映湖面，兩隻綠頭鴨劃開細碎晨光水紋。"
       },
-      "sizeBytes": 1838263,
-      "sha256": "c71cae87cc9b7e9a2c24ecf7e248bfd4edfbaae2a32873044aadba592a0e9c6d",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/washington_tidal_basin.v2.scene",
+      "sizeBytes": 1876527,
+      "sha256": "ecbb40b179b8fcacd03e4d9e82471c8d596b8e39d83e66161f90faa482d2cdcb",
+      "updatedUtc": "2026-12-29T07:02:47Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/washington_tidal_basin.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_washington_tidal_basin.jpg",
       "location": {
         "name": {
@@ -7028,7 +7028,7 @@
     {
       "id": "central_park_bow_bridge",
       "season": "autumn",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/central_park_bow_bridge.jpg",
       "defaultPrecipitation": "none",
@@ -7074,10 +7074,10 @@
         "tr": "Kızıl akçaağaçlar ve Manhattan yansımaları arasında ayna gibi gölün üzerinde uzanan dökme demir Bow Bridge.",
         "ar": "جسر القوس الحديدي الأنيق فوق البحيرة الساكنة وسط أشجار القيقب القرمزية وانعكاسات مانهاتن."
       },
-      "sizeBytes": 1827689,
-      "sha256": "16946478bae0f8c7749880768bde001f7e5ee77f7c45b07d651b334bfe8be8bd",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/central_park_bow_bridge.v2.scene",
+      "sizeBytes": 1852664,
+      "sha256": "8ab4db33d3d95d3d9c5122fa286c1ff85cf3ec6b672dcac3db5ec6e56fcdba68",
+      "updatedUtc": "2026-12-29T07:02:47Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/central_park_bow_bridge.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_central_park_bow_bridge.jpg",
       "location": {
         "name": {
