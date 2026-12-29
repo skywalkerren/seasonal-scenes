@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-29T06:18:26Z",
+  "generatedUtc": "2026-12-29T06:29:35Z",
   "scenes": [
     {
       "id": "fjord",
@@ -4843,7 +4843,7 @@
     {
       "id": "summer_meadow_sky_gaze",
       "season": "summer",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/summer_meadow_sky_gaze.jpg",
       "defaultPrecipitation": "none",
@@ -4889,10 +4889,10 @@
         "zh": "夏日午后躺在野花草丛中仰望蔚蓝天空：四周雏菊与薰衣草随风轻摇，蝴蝶与蜜蜂在花环间飞舞，远处银色客机缓缓划过留下渐散的白色航迹云。",
         "zh-hant": "夏日午後躺在野花草叢中仰望蔚藍天空：四周雛菊與薰衣草隨風輕搖，蝴蝶與蜜蜂在花環間飛舞，遠處銀色客機緩緩劃過留下漸散的白色航跡雲。"
       },
-      "sizeBytes": 3637734,
-      "sha256": "a9c510634cbd0e821fcfd6a4483d8f4fb00debcf689bdfd48afc9182a7afb2d4",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/summer_meadow_sky_gaze.v2.scene",
+      "sizeBytes": 3639848,
+      "sha256": "98a1d5649b193fd96c4801dfba5eeab022f20ba854932183238724e96dd1a96b",
+      "updatedUtc": "2026-12-29T06:29:35Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/summer_meadow_sky_gaze.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_summer_meadow_sky_gaze.jpg",
       "location": {
         "name": {
@@ -5229,7 +5229,7 @@
     {
       "id": "cherry_blossom_canopy_gaze",
       "season": "spring",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/cherry_blossom_canopy_gaze.jpg",
       "defaultPrecipitation": "none",
@@ -5275,10 +5275,10 @@
         "zh": "春日躺在盛放的染井吉野樱花树下 180° 仰望晴空：花枝在微风中轻摇，阳光穿透花瓣洒落，漫天淡粉落樱缓缓旋落。",
         "zh-hant": "春日躺在盛放的染井吉野櫻花樹下 180° 仰望晴空：花枝在微風中輕搖，陽光穿透花瓣灑落，漫天淡粉落櫻緩緩旋落。"
       },
-      "sizeBytes": 4688661,
-      "sha256": "6681ccf4777955cfde4ddeb6d9dbf7d0299e0561c9554b5a13326633f780b417",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/cherry_blossom_canopy_gaze.v2.scene",
+      "sizeBytes": 4691397,
+      "sha256": "59b220255271c22deafd7be5083701b9cdcd8aa7efb7bbcd004f68e8a52921dd",
+      "updatedUtc": "2026-12-29T06:29:35Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/cherry_blossom_canopy_gaze.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_cherry_blossom_canopy_gaze.jpg",
       "location": {
         "name": {
