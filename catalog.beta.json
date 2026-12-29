@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-29T03:01:15Z",
+  "generatedUtc": "2026-12-29T05:33:18Z",
   "scenes": [
     {
       "id": "fjord",
@@ -4245,10 +4245,10 @@
         "zh": "2K画质呈现南迦巴瓦雪峰下的青稞梯田与藏式村落，前景野生粉桃摇曳飘瓣，冰川碧水微光闪烁，高原牦牛在田间悠然漫步觅食",
         "zh-hant": "2K畫質呈現南迦巴瓦雪峰下的青稞梯田與藏式村落，前景野生粉桃搖曳飄瓣，冰川碧水微光閃爍，高原氂牛在田間悠然漫步覓食"
       },
-      "sizeBytes": 4757008,
-      "sha256": "0e66afea373f6684890640bb2aeba2c557f3cbd8a1670426211aba22296be744",
-      "updatedUtc": "2026-12-28T03:36:31Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/linzhi_peach_valley.v1.scene",
+      "sizeBytes": 4757715,
+      "sha256": "ad85b19e26f8da7aff730b130e5e83fc55b59699e4eded66da12445c06f94c49",
+      "updatedUtc": "2026-12-29T05:33:18Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/linzhi_peach_valley.v2.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_linzhi_peach_valley.jpg",
       "location": {
         "name": {
@@ -4504,10 +4504,10 @@
         "zh": "非洲金色晨光洒满棕榈岛与蜿蜒湿地水道，象群母子涉水漫步激起涟漪，远岸羚羊悠然觅食，晨鸟掠过朝霞（1080p轻量节能版）",
         "zh-hant": "非洲金色晨光灑滿棕櫚島與蜿蜒濕地水道，象群母子涉水漫步激起漣漪，遠岸羚羊悠然覓食，晨鳥掠過朝霞（1080p輕量節能版）"
       },
-      "sizeBytes": 1541402,
-      "sha256": "c3d9c2f0e45527635a5a103ec15f3c7ddc90d2c2933989649d87a9f2b87cfc36",
-      "updatedUtc": "2026-12-28T13:33:49Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/okavango_delta_dawn.v1.scene",
+      "sizeBytes": 1481402,
+      "sha256": "a766609f29d6f120f9368102da8bb924e8f5d847eed273790c2e53948415ba6c",
+      "updatedUtc": "2026-12-29T05:33:18Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/okavango_delta_dawn.v2.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_okavango_delta_dawn.jpg",
       "location": {
         "name": {
@@ -4761,10 +4761,10 @@
         "zh": "2K画质呈现落基山初雪条纹双峰与漫山金黄白杨林，WebGL镜湖映出斑斓秋影，湖岸草甸上北美麋鹿群（animaJS步态）悠然觅食，金叶飘舞",
         "zh-hant": "2K畫質呈現落基山初雪條紋雙峰與漫山金黃白楊林，WebGL鏡湖映出斑斕秋影，湖岸草甸上北美麋鹿群（animaJS步態）悠然覓食，金葉飄舞"
       },
-      "sizeBytes": 4145374,
-      "sha256": "11b969a09c8375e5ecc1ec9b3ac83eb1dbf6525f73e4b1f642c686fd4bc7d9a4",
-      "updatedUtc": "2026-12-28T13:33:49Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/colorado_maroon_bells.v1.scene",
+      "sizeBytes": 4067571,
+      "sha256": "d16d73b8ea722727c000ebfaeed6ea580fa12b9f93fedf76a7f352a6a1ff812e",
+      "updatedUtc": "2026-12-29T05:33:18Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/colorado_maroon_bells.v2.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_colorado_maroon_bells.jpg",
       "location": {
         "name": {
@@ -4953,10 +4953,10 @@
         "zh": "宫崎骏手绘水彩风格的盛夏海滨山坡：巨大积雨云耸立在蔚蓝海面之上，石屋、木风车与花田相映，红白道口信号灯闪烁，复古绿白单节海滨电车缓缓驶过弯道。",
         "zh-hant": "宮崎駿手繪水彩風格的盛夏海濱山坡：巨大積雨雲聳立在蔚藍海面之上，石屋、木風車與花田相映，紅白道口信號燈閃爍，復古綠白單節海濱電車緩緩駛過彎道。"
       },
-      "sizeBytes": 3106319,
-      "sha256": "fc2b1402d47ece855b6a23a3f3a9597e17b364c9ee9f3b868c0ff1d4082466b2",
-      "updatedUtc": "2026-12-28T13:33:49Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/ghibli_summer_hillside.v1.scene",
+      "sizeBytes": 3039424,
+      "sha256": "c41b8f4faac95170314ce5019b6b05ab2c70ca305e22e616b9cdc97f1726cc50",
+      "updatedUtc": "2026-12-29T05:33:18Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/ghibli_summer_hillside.v2.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_ghibli_summer_hillside.jpg",
       "location": {
         "name": {
@@ -5082,10 +5082,10 @@
         "zh": "阿尔泰雪峰下金黄白桦与落叶松环抱翡翠般的S形喀纳斯河：山谷晨雾缭绕，白桦金叶飘落，前景草坡上几匹骏马悠然低头食草。",
         "zh-hant": "阿爾泰雪峰下金黃白樺與落葉松環抱翡翠般的S形喀納斯河：山谷晨霧繚繞，白樺金葉飄落，前景草坡上幾匹駿馬悠然低頭食草。"
       },
-      "sizeBytes": 4709916,
-      "sha256": "985eb44fb2968acdc545e070992ad0e0086e62032214a45ebfccf5c7d8ddce5b",
-      "updatedUtc": "2026-12-28T13:33:49Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/kanas_moon_bay.v1.scene",
+      "sizeBytes": 4628375,
+      "sha256": "458ea6079777e806aa2636e27887371b49223de8086b60601ba89bc8e142dcb4",
+      "updatedUtc": "2026-12-29T05:33:18Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/kanas_moon_bay.v2.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kanas_moon_bay.jpg",
       "location": {
         "name": {
@@ -6047,10 +6047,10 @@
         "zh": "巴塔哥尼亚清晨日照金山映红菲茨罗伊花岗岩尖峰，倒映于澄澈冰川湖面；漫山深红南美山毛榉随风摇曳，安第斯神鹰盘旋天际，两只原驼在苔藓草岸悠然觅食。",
         "zh-hant": "巴塔哥尼亞清晨日照金山映紅菲茨羅伊花崗岩尖峰，倒映於澄澈冰川湖面；漫山深紅南美山毛櫸隨風搖曳，安第斯神鷹盤旋天際，兩隻原駝在苔蘚草岸悠然覓食。"
       },
-      "sizeBytes": 3592651,
-      "sha256": "9001e848c10fea5bdcb953b2816e4189e0243a89f0d5bb13712795caf570ddc6",
-      "updatedUtc": "2026-12-28T13:33:49Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/patagonia_fitz_roy.v1.scene",
+      "sizeBytes": 3531256,
+      "sha256": "a108d6295e7968059dd747389c60108da344fe5e995a2935d928f2a878d55a72",
+      "updatedUtc": "2026-12-29T05:33:18Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/patagonia_fitz_roy.v2.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_patagonia_fitz_roy.jpg",
       "location": {
         "name": {
@@ -6175,10 +6175,10 @@
         "zh": "冬日清晨玫瑰金朝霞映红采尔马特马特洪峰标志性金字塔雪顶，峰巅旗云雪雾随风飘散，两只弯角阿尔卑斯北山羊在前景雪脊间从容漫步觅食。",
         "zh-hant": "冬日清晨玫瑰金朝霞映紅采爾馬特馬特洪峰標誌性金字塔雪頂，峰巔旗雲雪霧隨風飄散，兩隻彎角阿爾卑斯北山羊在前景雪脊間從容漫步覓食。"
       },
-      "sizeBytes": 2769940,
-      "sha256": "11ab75a3b7fab58acd6ee6f1c8e5e6fa7300bc27ce9e0847f66a040afaab5078",
-      "updatedUtc": "2026-12-28T08:34:48Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/matterhorn_riffelsee.v1.scene",
+      "sizeBytes": 2770594,
+      "sha256": "f1315a4fd64596e2bdd16aeb0adb5f89d30f1befeb31fa452bbf3e3c5bdf022c",
+      "updatedUtc": "2026-12-29T05:33:18Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/matterhorn_riffelsee.v2.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_matterhorn_riffelsee.jpg",
       "location": {
         "name": {
@@ -6451,7 +6451,7 @@
     {
       "id": "faroe_mulafossur",
       "season": "summer",
-      "version": 3,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/faroe_mulafossur.jpg",
       "defaultPrecipitation": "none",
@@ -6497,10 +6497,10 @@
         "zh": "法罗群岛盛夏翠绿的玄武岩断崖上，加萨达鲁瀑布凌空直泻入深蓝北大西洋激起漫天海雾，海鸟盘旋长空，两只法罗绵羊在前景草坡悠然漫步食草。",
         "zh-hant": "法羅群島盛夏翠綠的玄武岩斷崖上，加薩達魯瀑布凌空直瀉入深藍北大西洋激起漫天海霧，海鳥盤旋長空，兩隻法羅綿羊在前景草坡悠然漫步食草。"
       },
-      "sizeBytes": 3344384,
-      "sha256": "b56faebd19f6633647c7f18373e4f3ff77194d46fc7246dab7655f62f1f55c44",
-      "updatedUtc": "2026-12-28T13:33:49Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/faroe_mulafossur.v1.scene",
+      "sizeBytes": 3278773,
+      "sha256": "4e272af9944e3095eeddf8ae5d47792e4a99beceeb2e75075eb2931bbab952e4",
+      "updatedUtc": "2026-12-29T05:33:18Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/faroe_mulafossur.v2.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_faroe_mulafossur.jpg",
       "location": {
         "name": {
@@ -6625,10 +6625,10 @@
         "zh": "严冬朝阳照耀黄石冰火奇观，雾凇松林环抱中蓝绿与赭黄交织的地热温泉腾起滚滚白雾，轻雪纷飞，两头美洲野牛在前景厚雪岸上迈步缓行。",
         "zh-hant": "嚴冬朝陽照耀黃石冰火奇觀，霧淞松林環抱中藍綠與赭黃交織的地熱溫泉騰起滾滾白霧，輕雪紛飛，兩頭美洲野牛在前景厚雪岸上邁步緩行。"
       },
-      "sizeBytes": 2478119,
-      "sha256": "4c41e97093116628b19e9949a451e4bb3452cd24e1071dd5ef0b8685edf9a3ac",
-      "updatedUtc": "2026-12-28T13:33:49Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/yellowstone_geyser_winter.v1.scene",
+      "sizeBytes": 2426666,
+      "sha256": "6baa166adcbd89e967425dc767ebdaa25143997e92e456778a2ce097a5f1bfd0",
+      "updatedUtc": "2026-12-29T05:33:18Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/yellowstone_geyser_winter.v2.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_yellowstone_geyser_winter.jpg",
       "location": {
         "name": {
@@ -6881,10 +6881,10 @@
         "tr": "Nagano'nun karlı sedir kanyonunda buharı tüten doğal kaplıcada kar taneleri altında ısınan kar maymunları.",
         "ar": "ينبوع معدني ساخن يتصاعد منه البخار في وادٍ ثلجي بأشجار الأرز في ناغانو حيث تستجم قردة الثلج."
       },
-      "sizeBytes": 3396022,
-      "sha256": "e49286c737ca0ede888dee23e7c7cb81df9ce1de86f2b327c5e2a929abd04061",
-      "updatedUtc": "2026-12-28T13:33:49Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/jigokudani_snow_monkeys.v1.scene",
+      "sizeBytes": 3312400,
+      "sha256": "2fcd2cb7a70ce137a638c1ee70177fa40c976939c43b4c818e902718453e4086",
+      "updatedUtc": "2026-12-29T05:33:18Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/jigokudani_snow_monkeys.v2.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_jigokudani_snow_monkeys.jpg",
       "location": {
         "name": {
@@ -7202,10 +7202,10 @@
         "tr": "Zümrüt yamaçlar, mor fundalıklar ve bazalt zirveler; parlayan göletler ve otlayan İskoç koyunları.",
         "ar": "تلال زمردية وأزهار خلنج أرجوانية وقمم بازلتية تطل على بحيرات اسكتلندية متلألئة وأغنام ترعى بهدوء."
       },
-      "sizeBytes": 3328365,
-      "sha256": "388805a679dd45c2b70264ba827551ed7d7ee13325c83a7b9ea97a323a0bb7c0",
-      "updatedUtc": "2026-12-28T08:34:48Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/scottish_skye_quiraing.v1.scene",
+      "sizeBytes": 3329115,
+      "sha256": "548409f0981dd581b3f493f48f2e1d0f76c38a20f6244c4279ea4ba5737b44d0",
+      "updatedUtc": "2026-12-29T05:33:18Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/scottish_skye_quiraing.v2.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_scottish_skye_quiraing.jpg",
       "location": {
         "name": {
@@ -7266,10 +7266,10 @@
         "tr": "Laponya karları üzerinde pembe-altın kutup alacakaranlığı, hafif kuzey ışıkları ve sırt boyunca yürüyen ren geyikleri.",
         "ar": "شفق قطبي وردي ذهبي وأضواء شفق خافتة فوق ثلوج لابلاند بينما تعبر حيوانات الرنة القطبية التلال المتجمدة."
       },
-      "sizeBytes": 1946158,
-      "sha256": "4dc23e026090f5634b2b4297f7550e4b2aa06c9a6e13f96e6784c9168b7fd172",
-      "updatedUtc": "2026-12-28T08:34:48Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/kiruna_reindeer_tundra.v1.scene",
+      "sizeBytes": 1946857,
+      "sha256": "55ee13df0ee67f34fd94abfa32972bca3b501d30a80b7373761aef84f5e5bccd",
+      "updatedUtc": "2026-12-29T05:33:18Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/kiruna_reindeer_tundra.v2.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kiruna_reindeer_tundra.jpg",
       "location": {
         "name": {
