@@ -50,7 +50,8 @@
         "lat": 68.2086,
         "lng": 13.8829,
         "approximate": true
-      }
+      },
+      "editorsPick": true
     },
     {
       "id": "alpine",
@@ -150,7 +151,8 @@
         "lat": 44.4969,
         "lng": 128.2575,
         "approximate": true
-      }
+      },
+      "editorsPick": true
     },
     {
       "id": "kyoto",
@@ -783,7 +785,8 @@
         "lng": 114.1577,
         "approximate": false
       },
-      "supports24h": true
+      "supports24h": true,
+      "editorsPick": true
     },
     {
       "id": "amazon_rainforest",
@@ -1050,7 +1053,8 @@
         "lat": 22.2855,
         "lng": 114.1577,
         "approximate": true
-      }
+      },
+      "editorsPick": true
     },
     {
       "id": "conservatory",
@@ -1216,7 +1220,8 @@
         "lat": 48.853,
         "lng": 2.3499,
         "approximate": false
-      }
+      },
+      "editorsPick": true
     },
     {
       "id": "hoi_an",
@@ -1282,7 +1287,8 @@
         "lat": 15.8801,
         "lng": 108.338,
         "approximate": false
-      }
+      },
+      "editorsPick": true
     },
     {
       "id": "seville_courtyard",
@@ -1612,7 +1618,8 @@
         "lat": 46.5935,
         "lng": 7.9091,
         "approximate": false
-      }
+      },
+      "editorsPick": true
     },
     {
       "id": "jiangnan_rain",
@@ -1678,7 +1685,8 @@
         "lat": 30.745,
         "lng": 120.4864,
         "approximate": true
-      }
+      },
+      "editorsPick": true
     },
     {
       "id": "yozakura_canal",
@@ -1744,7 +1752,8 @@
         "lat": 35.6443,
         "lng": 139.6991,
         "approximate": false
-      }
+      },
+      "editorsPick": true
     },
     {
       "id": "waterfall",
@@ -1874,7 +1883,8 @@
         "lat": 35.3067,
         "lng": 139.5005,
         "approximate": true
-      }
+      },
+      "editorsPick": true
     },
     {
       "id": "deep_ocean",
@@ -1940,7 +1950,8 @@
         "lat": 7.25,
         "lng": 134.3833,
         "approximate": true
-      }
+      },
+      "editorsPick": true
     },
     {
       "id": "ginkgo",
@@ -2070,7 +2081,8 @@
         "lat": 38.6431,
         "lng": 34.8289,
         "approximate": false
-      }
+      },
+      "editorsPick": true
     }
   ],
   "updatedUtc": "2026-12-23T22:03:50Z"
