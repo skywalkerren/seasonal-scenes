@@ -718,7 +718,8 @@
         "lat": 31.1497,
         "lng": -3.9722,
         "approximate": false
-      }
+      },
+      "editorsPick": true
     },
     {
       "id": "victoria_harbour",
@@ -852,7 +853,8 @@
         "lat": -3.119,
         "lng": -60.0217,
         "approximate": false
-      }
+      },
+      "editorsPick": true
     },
     {
       "id": "town",
@@ -2149,7 +2151,8 @@
         "lat": 26.9124,
         "lng": 75.7873,
         "approximate": false
-      }
+      },
+      "editorsPick": true
     },
     {
       "id": "cotswold_cottage",
@@ -2215,7 +2218,8 @@
         "lat": 51.758,
         "lng": -1.8327,
         "approximate": false
-      }
+      },
+      "editorsPick": true
     },
     {
       "id": "yozakura_canal",
@@ -2348,7 +2352,8 @@
         "lat": 52.27,
         "lng": 4.5464,
         "approximate": false
-      }
+      },
+      "editorsPick": true
     },
     {
       "id": "lauterbrunnen",
@@ -2614,7 +2619,8 @@
         "lat": 37.3861,
         "lng": -5.9922,
         "approximate": false
-      }
+      },
+      "editorsPick": true
     },
     {
       "id": "waterfall",
@@ -4381,7 +4387,8 @@
         "lat": 47.5576,
         "lng": 10.7498,
         "approximate": false
-      }
+      },
+      "editorsPick": true
     },
     {
       "id": "baikal_shaman_ice",
@@ -6951,7 +6958,8 @@
         "lat": -44.6414,
         "lng": 167.8974,
         "approximate": false
-      }
+      },
+      "editorsPick": true
     },
     {
       "id": "azores_sete_cidades",
@@ -7660,5 +7668,5 @@
       }
     }
   ],
-  "updatedUtc": "2026-12-28T13:33:49Z"
+  "updatedUtc": "2026-12-29T00:37:33Z"
 }
