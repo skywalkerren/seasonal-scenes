@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-30T03:47:02Z",
+  "generatedUtc": "2026-12-30T04:43:55Z",
   "scenes": [
     {
       "id": "fjord",
@@ -6258,7 +6258,7 @@
     {
       "id": "alhambra_spring_gardens",
       "season": "spring",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/alhambra_spring_gardens.jpg",
       "defaultPrecipitation": "none",
@@ -6304,10 +6304,10 @@
         "zh": "透过精雕摩尔式三连拱门望向格拉纳达水渠庭院，对称水池中拱形喷泉水珠飞溅、涟漪微漾，两侧春玫瑰花瓣轻舞，燕子掠过雪山晴空，入暮拱廊暖灯点亮。",
         "zh-hant": "透過精雕摩爾式三連拱門望向格拉納達水渠庭院，對稱水池中拱形噴泉水珠飛濺、漣漪微漾，兩側春玫瑰花瓣輕舞，燕子掠過雪山晴空，入暮拱廊暖燈點亮。"
       },
-      "sizeBytes": 3155457,
-      "sha256": "2298a39ca2c9ab6b379915c93fb8f4bf99f1745653a11f2f01abe7c6c57d8edf",
-      "updatedUtc": "2026-12-30T03:47:02Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/alhambra_spring_gardens.v4.scene",
+      "sizeBytes": 3444789,
+      "sha256": "551a869bbe41563aefe09ba9836032e3fe2405260be38e7e13acb7b2e3c571ae",
+      "updatedUtc": "2026-12-30T04:43:55Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/alhambra_spring_gardens.v5.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_alhambra_spring_gardens.jpg",
       "location": {
         "name": {
@@ -7668,5 +7668,5 @@
       }
     }
   ],
-  "updatedUtc": "2026-12-30T03:47:02Z"
+  "updatedUtc": "2026-12-30T04:43:55Z"
 }
