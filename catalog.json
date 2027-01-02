@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2026-12-29T07:02:47Z",
+  "generatedUtc": "2027-01-02T01:23:12Z",
   "scenes": [
     {
       "id": "fjord",
@@ -4199,7 +4199,7 @@
     {
       "id": "linzhi_peach_valley",
       "season": "spring",
-      "version": 4,
+      "version": 5,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/linzhi_peach_valley.jpg",
       "defaultPrecipitation": "none",
@@ -4245,10 +4245,10 @@
         "zh": "2K画质呈现南迦巴瓦雪峰下的青稞梯田与藏式村落，前景野生粉桃摇曳飘瓣，冰川碧水微光闪烁，高原牦牛在田间悠然漫步觅食",
         "zh-hant": "2K畫質呈現南迦巴瓦雪峰下的青稞梯田與藏式村落，前景野生粉桃搖曳飄瓣，冰川碧水微光閃爍，高原氂牛在田間悠然漫步覓食"
       },
-      "sizeBytes": 3948280,
-      "sha256": "fa56e024e054b29dcc12c9837937ed327b0d579306da3f72ed61cd0c1bf29d20",
-      "updatedUtc": "2026-12-29T07:02:47Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/linzhi_peach_valley.v4.scene",
+      "sizeBytes": 4052863,
+      "sha256": "da051a55e12a1b1bf86714ddff43f264348cbc0f9ed3179a0ce3bd446a65f1d1",
+      "updatedUtc": "2027-01-02T01:23:12Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/linzhi_peach_valley.v5.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_linzhi_peach_valley.jpg",
       "location": {
         "name": {
@@ -4522,7 +4522,7 @@
     {
       "id": "prague_charles_bridge",
       "season": "spring",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/prague_charles_bridge.jpg",
       "defaultPrecipitation": "none",
@@ -4568,10 +4568,10 @@
         "zh": "2K画质呈现粉紫春晨下的布拉格城堡与查理大桥哥特石拱，桥头复古煤气灯暖光倒映伏尔塔瓦河，白天鹅随WebGL水波悠然滑行",
         "zh-hant": "2K畫質呈現粉紫春晨下的布拉格城堡與查理大橋哥德石拱，橋頭復古煤氣燈暖光倒映伏爾塔瓦河，白天鵝隨WebGL水波悠然滑行"
       },
-      "sizeBytes": 2348726,
-      "sha256": "bbe19739207a39ba6166f03fe44f5e3213a7dd5322a6fec5f070f09b4dd16b4a",
-      "updatedUtc": "2026-12-28T13:33:49Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/prague_charles_bridge.v1.scene",
+      "sizeBytes": 2338374,
+      "sha256": "dd8754b9d6ab042509a7bb1bf2bbebe903cde066440bfddbf574a4e52c283913",
+      "updatedUtc": "2027-01-02T01:23:12Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/prague_charles_bridge.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_prague_charles_bridge.jpg",
       "location": {
         "name": {
@@ -4586,7 +4586,7 @@
     {
       "id": "hallstatt_autumn_lake",
       "season": "autumn",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/hallstatt_autumn_lake.jpg",
       "defaultPrecipitation": "none",
@@ -4632,10 +4632,10 @@
         "zh": "2K画质呈现达赫施泰因群峰与红黄秋林环抱的尖顶教堂和湖畔木屋，WebGL镜面湖波轻漾，白天鹅与木舟悠然划过，暮色窗灯温暖点亮",
         "zh-hant": "2K畫質呈現達赫施泰因群峰與紅黃秋林環抱的尖頂教堂和湖畔木屋，WebGL鏡面湖波輕漾，白天鵝與木舟悠然劃過，暮色窗燈溫暖點亮"
       },
-      "sizeBytes": 2773437,
-      "sha256": "b8d56def45f047d96d46a2a2d1e907f62cd5acfb8f7da03f60f841bff34a02c8",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/hallstatt_autumn_lake.v2.scene",
+      "sizeBytes": 2801584,
+      "sha256": "5226268216d7948f04f5a514dbc8bec7211ab7eb462fb8c2f87febb2aaff4ec5",
+      "updatedUtc": "2027-01-02T01:23:12Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/hallstatt_autumn_lake.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_hallstatt_autumn_lake.jpg",
       "location": {
         "name": {
@@ -4715,7 +4715,7 @@
     {
       "id": "colorado_maroon_bells",
       "season": "autumn",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/colorado_maroon_bells.jpg",
       "defaultPrecipitation": "none",
@@ -4761,10 +4761,10 @@
         "zh": "2K画质呈现落基山初雪条纹双峰与漫山金黄白杨林，WebGL镜湖映出斑斓秋影，湖岸草甸上北美麋鹿群（animaJS步态）悠然觅食，金叶飘舞",
         "zh-hant": "2K畫質呈現落基山初雪條紋雙峰與漫山金黃白楊林，WebGL鏡湖映出斑斕秋影，湖岸草甸上北美麋鹿群（animaJS步態）悠然覓食，金葉飄舞"
       },
-      "sizeBytes": 4067469,
-      "sha256": "914e176a3c2b746abbcd1d690c0d63c14d02be898da9b2e2851d57c4d7040630",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/colorado_maroon_bells.v3.scene",
+      "sizeBytes": 4238870,
+      "sha256": "fbba2bc5d8564f3fd61c07122cb1e6bee22f47fc250200e6334d594335ced99d",
+      "updatedUtc": "2027-01-02T01:23:12Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/colorado_maroon_bells.v4.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_colorado_maroon_bells.jpg",
       "location": {
         "name": {
@@ -5809,7 +5809,7 @@
     {
       "id": "underwater_kelp_sunbeams",
       "season": "summer",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/underwater_kelp_sunbeams.jpg",
       "defaultPrecipitation": "none",
@@ -5855,10 +5855,10 @@
         "zh": "潜入夏日澄澈海底仰望高耸的金色巨藻穹顶，粼粼海面洒下摇曳的丁达尔光柱，晶莹气泡缓缓升腾，橙红加里波第鱼与银色鱼群在藻叶间悠然穿梭。",
         "zh-hant": "潛入夏日澄澈海底仰望高聳的金色巨藻穹頂，粼粼海面灑下搖曳的丁達爾光柱，晶瑩氣泡緩緩升騰，橙紅加里波第魚與銀色魚群在藻葉間悠然穿梭。"
       },
-      "sizeBytes": 3700881,
-      "sha256": "9784139cbe38ed4cea924e43b2d82a9f0a034baeb02685479f4fe83f5c5e2a89",
-      "updatedUtc": "2026-12-28T08:34:48Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/underwater_kelp_sunbeams.v1.scene",
+      "sizeBytes": 3738820,
+      "sha256": "c76fb0591540049eb35b0925eb2dfa0a8496cc78f05250b099b93748d512a059",
+      "updatedUtc": "2027-01-02T01:23:12Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/underwater_kelp_sunbeams.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_underwater_kelp_sunbeams.jpg",
       "location": {
         "name": {
@@ -6001,7 +6001,7 @@
     {
       "id": "patagonia_fitz_roy",
       "season": "autumn",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/patagonia_fitz_roy.jpg",
       "defaultPrecipitation": "none",
@@ -6047,10 +6047,10 @@
         "zh": "巴塔哥尼亚清晨日照金山映红菲茨罗伊花岗岩尖峰，倒映于澄澈冰川湖面；漫山深红南美山毛榉随风摇曳，安第斯神鹰盘旋天际，两只原驼在苔藓草岸悠然觅食。",
         "zh-hant": "巴塔哥尼亞清晨日照金山映紅菲茨羅伊花崗岩尖峰，倒映於澄澈冰川湖面；漫山深紅南美山毛櫸隨風搖曳，安第斯神鷹盤旋天際，兩隻原駝在苔蘚草岸悠然覓食。"
       },
-      "sizeBytes": 3531205,
-      "sha256": "2d3eac4731c2d97d1467384459f2f13f0b0b5e0daac4d21a925a1b029f165c33",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/patagonia_fitz_roy.v3.scene",
+      "sizeBytes": 3648446,
+      "sha256": "4f923a44b1c2830872542c21026adf9b9fbc8787acf192e0a138948d3715058a",
+      "updatedUtc": "2027-01-02T01:23:12Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/patagonia_fitz_roy.v4.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_patagonia_fitz_roy.jpg",
       "location": {
         "name": {
@@ -6065,7 +6065,7 @@
     {
       "id": "amsterdam_autumn_canal",
       "season": "autumn",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/amsterdam_autumn_canal.jpg",
       "defaultPrecipitation": "none",
@@ -6111,10 +6111,10 @@
         "zh": "金秋黄昏的阿姆斯特丹布劳沃斯运河，阶梯山墙红砖老宅与三孔砖桥灯串在暮色水面上投下暖金倒影，两岸金黄榆树落叶纷飞，一只白天鹅在静谧运河中悠然划过。",
         "zh-hant": "金秋黃昏的阿姆斯特丹布勞沃斯運河，階梯山牆紅磚老宅與三孔磚橋燈串在暮色水面上投下暖金倒影，兩岸金黃榆樹落葉紛飛，一隻白天鵝在靜謐運河中悠然劃過。"
       },
-      "sizeBytes": 1986920,
-      "sha256": "349b81111e57b5c847e3610d6adb350225744f0bcd0a0f29a858e916d17d9d6a",
-      "updatedUtc": "2026-12-29T07:02:47Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/amsterdam_autumn_canal.v3.scene",
+      "sizeBytes": 2023704,
+      "sha256": "1620a1e05aa526f6468c3a0bbb3d1cd531cc1ac6406922789f9025533632f366",
+      "updatedUtc": "2027-01-02T01:23:12Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/amsterdam_autumn_canal.v4.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_amsterdam_autumn_canal.jpg",
       "location": {
         "name": {
@@ -6129,7 +6129,7 @@
     {
       "id": "matterhorn_riffelsee",
       "season": "winter",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/matterhorn_riffelsee.jpg",
       "defaultPrecipitation": "none",
@@ -6175,10 +6175,10 @@
         "zh": "冬日清晨玫瑰金朝霞映红采尔马特马特洪峰标志性金字塔雪顶，峰巅旗云雪雾随风飘散，两只弯角阿尔卑斯北山羊在前景雪脊间从容漫步觅食。",
         "zh-hant": "冬日清晨玫瑰金朝霞映紅采爾馬特馬特洪峰標誌性金字塔雪頂，峰巔旗雲雪霧隨風飄散，兩隻彎角阿爾卑斯北山羊在前景雪脊間從容漫步覓食。"
       },
-      "sizeBytes": 2770542,
-      "sha256": "37bdec5c52dd8e0560628ec4ab496d75f7513987240d748c5b370332dc981444",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/matterhorn_riffelsee.v3.scene",
+      "sizeBytes": 2926807,
+      "sha256": "df095c7c3cdb2706d5d64e5e63657427b2f733e84879942d651d5814cc44c5d9",
+      "updatedUtc": "2027-01-02T01:23:12Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/matterhorn_riffelsee.v4.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_matterhorn_riffelsee.jpg",
       "location": {
         "name": {
@@ -6193,7 +6193,7 @@
     {
       "id": "plitvice_emerald_falls",
       "season": "summer",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/plitvice_emerald_falls.jpg",
       "defaultPrecipitation": "none",
@@ -6239,10 +6239,10 @@
         "zh": "夏日繁茂翠林间，层层钙华瀑布飞泻入清澈见底的绿松石矿泉池，水雾轻扬，原木栈道旁清泉中游弋着鳟鱼，蓝绿蜻蜓在水面轻盈盘旋。",
         "zh-hant": "夏日繁茂翠林間，層層鈣華瀑布飛瀉入清澈見底的綠松石礦泉池，水霧輕揚，原木棧道旁清泉中游弋著鱒魚，藍綠蜻蜓在水面輕盈盤旋。"
       },
-      "sizeBytes": 5253746,
-      "sha256": "e7da5d8b1d4fdd1b51c3187cf2eadd44b6c1467429ee85285f650f0fa29c04ed",
-      "updatedUtc": "2026-12-28T13:33:49Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/plitvice_emerald_falls.v1.scene",
+      "sizeBytes": 5184976,
+      "sha256": "c8fa7d17b80fb0bd6440df7a695ba95d002ca60a9b67824141a34dd4e796a0ec",
+      "updatedUtc": "2027-01-02T01:23:12Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/plitvice_emerald_falls.v4.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_plitvice_emerald_falls.jpg",
       "location": {
         "name": {
@@ -6451,7 +6451,7 @@
     {
       "id": "faroe_mulafossur",
       "season": "summer",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/faroe_mulafossur.jpg",
       "defaultPrecipitation": "none",
@@ -6497,10 +6497,10 @@
         "zh": "法罗群岛盛夏翠绿的玄武岩断崖上，加萨达鲁瀑布凌空直泻入深蓝北大西洋激起漫天海雾，海鸟盘旋长空，两只法罗绵羊在前景草坡悠然漫步食草。",
         "zh-hant": "法羅群島盛夏翠綠的玄武岩斷崖上，加薩達魯瀑布凌空直瀉入深藍北大西洋激起漫天海霧，海鳥盤旋長空，兩隻法羅綿羊在前景草坡悠然漫步食草。"
       },
-      "sizeBytes": 3278750,
-      "sha256": "6eecce6a5fe9bec37986f57c1f9463e36b1f66281f8dcb97662ea88cf2c77d52",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/faroe_mulafossur.v3.scene",
+      "sizeBytes": 3438048,
+      "sha256": "5cd39633292d60d9fdc60a2479894b9f93c225dbfe17459b0df2bfaa65bdca6e",
+      "updatedUtc": "2027-01-02T01:23:12Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/faroe_mulafossur.v4.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_faroe_mulafossur.jpg",
       "location": {
         "name": {
@@ -6579,7 +6579,7 @@
     {
       "id": "yellowstone_geyser_winter",
       "season": "winter",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/yellowstone_geyser_winter.jpg",
       "defaultPrecipitation": "none",
@@ -6625,10 +6625,10 @@
         "zh": "严冬朝阳照耀黄石冰火奇观，雾凇松林环抱中蓝绿与赭黄交织的地热温泉腾起滚滚白雾，轻雪纷飞，两头美洲野牛在前景厚雪岸上迈步缓行。",
         "zh-hant": "嚴冬朝陽照耀黃石冰火奇觀，霧淞松林環抱中藍綠與赭黃交織的地熱溫泉騰起滾滾白霧，輕雪紛飛，兩頭美洲野牛在前景厚雪岸上邁步緩行。"
       },
-      "sizeBytes": 2426666,
-      "sha256": "6baa166adcbd89e967425dc767ebdaa25143997e92e456778a2ce097a5f1bfd0",
-      "updatedUtc": "2026-12-29T05:33:18Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/yellowstone_geyser_winter.v2.scene",
+      "sizeBytes": 2487595,
+      "sha256": "a180824db3ed7a579e4b93444a64d96f1dab612e0e3552c3254dcf7912998d12",
+      "updatedUtc": "2027-01-02T01:23:12Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/yellowstone_geyser_winter.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_yellowstone_geyser_winter.jpg",
       "location": {
         "name": {
@@ -6707,7 +6707,7 @@
     {
       "id": "washington_tidal_basin",
       "season": "spring",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/washington_tidal_basin.jpg",
       "defaultPrecipitation": "none",
@@ -6753,10 +6753,10 @@
         "zh": "粉蓝春晨洒满华盛顿潮汐湖，前景盛放的染井吉野樱花枝随风轻曳、落英缤纷，对岸洁白大理石杰斐逊纪念堂清晰倒映湖面，两只绿头鸭划开细碎晨光水纹。",
         "zh-hant": "粉藍春晨灑滿華盛頓潮汐湖，前景盛放的染井吉野櫻花枝隨風輕曳、落英繽紛，對岸潔白大理石傑佛遜紀念堂清晰倒映湖面，兩隻綠頭鴨劃開細碎晨光水紋。"
       },
-      "sizeBytes": 1876527,
-      "sha256": "ecbb40b179b8fcacd03e4d9e82471c8d596b8e39d83e66161f90faa482d2cdcb",
-      "updatedUtc": "2026-12-29T07:02:47Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/washington_tidal_basin.v3.scene",
+      "sizeBytes": 1897562,
+      "sha256": "a56219a1de6884d95e3cef3631b0837b8bed9e377b22eae059ef45d3321b9c67",
+      "updatedUtc": "2027-01-02T01:23:12Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/washington_tidal_basin.v4.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_washington_tidal_basin.jpg",
       "location": {
         "name": {
@@ -6835,7 +6835,7 @@
     {
       "id": "jigokudani_snow_monkeys",
       "season": "winter",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/jigokudani_snow_monkeys.jpg",
       "defaultPrecipitation": "none",
@@ -6881,10 +6881,10 @@
         "tr": "Nagano'nun karlı sedir kanyonunda buharı tüten doğal kaplıcada kar taneleri altında ısınan kar maymunları.",
         "ar": "ينبوع معدني ساخن يتصاعد منه البخار في وادٍ ثلجي بأشجار الأرز في ناغانو حيث تستجم قردة الثلج."
       },
-      "sizeBytes": 3312400,
-      "sha256": "2fcd2cb7a70ce137a638c1ee70177fa40c976939c43b4c818e902718453e4086",
-      "updatedUtc": "2026-12-29T05:33:18Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/jigokudani_snow_monkeys.v2.scene",
+      "sizeBytes": 3371868,
+      "sha256": "d14dc72311ee0588184ede03444f3588606dfd1f820aded0f5073b094bff8407",
+      "updatedUtc": "2027-01-02T01:23:12Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/jigokudani_snow_monkeys.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_jigokudani_snow_monkeys.jpg",
       "location": {
         "name": {
@@ -7028,7 +7028,7 @@
     {
       "id": "central_park_bow_bridge",
       "season": "autumn",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/central_park_bow_bridge.jpg",
       "defaultPrecipitation": "none",
@@ -7074,10 +7074,10 @@
         "tr": "Kızıl akçaağaçlar ve Manhattan yansımaları arasında ayna gibi gölün üzerinde uzanan dökme demir Bow Bridge.",
         "ar": "جسر القوس الحديدي الأنيق فوق البحيرة الساكنة وسط أشجار القيقب القرمزية وانعكاسات مانهاتن."
       },
-      "sizeBytes": 1852664,
-      "sha256": "8ab4db33d3d95d3d9c5122fa286c1ff85cf3ec6b672dcac3db5ec6e56fcdba68",
-      "updatedUtc": "2026-12-29T07:02:47Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/central_park_bow_bridge.v3.scene",
+      "sizeBytes": 2314590,
+      "sha256": "48ada4574b889d050012018eca6120aa96c4991663f184d458a548603e0cbd2c",
+      "updatedUtc": "2027-01-02T01:23:12Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/central_park_bow_bridge.v4.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_central_park_bow_bridge.jpg",
       "location": {
         "name": {
@@ -7156,7 +7156,7 @@
     {
       "id": "scottish_skye_quiraing",
       "season": "summer",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/scottish_skye_quiraing.jpg",
       "defaultPrecipitation": "none",
@@ -7202,10 +7202,10 @@
         "tr": "Zümrüt yamaçlar, mor fundalıklar ve bazalt zirveler; parlayan göletler ve otlayan İskoç koyunları.",
         "ar": "تلال زمردية وأزهار خلنج أرجوانية وقمم بازلتية تطل على بحيرات اسكتلندية متلألئة وأغنام ترعى بهدوء."
       },
-      "sizeBytes": 3329115,
-      "sha256": "548409f0981dd581b3f493f48f2e1d0f76c38a20f6244c4279ea4ba5737b44d0",
-      "updatedUtc": "2026-12-29T05:33:18Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/scottish_skye_quiraing.v2.scene",
+      "sizeBytes": 3488171,
+      "sha256": "30292fddfd95a41b74568026bc3c030ac8c7f1c699e8a82d66e878978e915297",
+      "updatedUtc": "2027-01-02T01:23:12Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/scottish_skye_quiraing.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_scottish_skye_quiraing.jpg",
       "location": {
         "name": {
@@ -7220,7 +7220,7 @@
     {
       "id": "kiruna_reindeer_tundra",
       "season": "winter",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/kiruna_reindeer_tundra.jpg",
       "defaultPrecipitation": "none",
@@ -7266,10 +7266,10 @@
         "tr": "Laponya karları üzerinde pembe-altın kutup alacakaranlığı, hafif kuzey ışıkları ve sırt boyunca yürüyen ren geyikleri.",
         "ar": "شفق قطبي وردي ذهبي وأضواء شفق خافتة فوق ثلوج لابلاند بينما تعبر حيوانات الرنة القطبية التلال المتجمدة."
       },
-      "sizeBytes": 1946857,
-      "sha256": "55ee13df0ee67f34fd94abfa32972bca3b501d30a80b7373761aef84f5e5bccd",
-      "updatedUtc": "2026-12-29T05:33:18Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/kiruna_reindeer_tundra.v2.scene",
+      "sizeBytes": 2016198,
+      "sha256": "50af6ec6ecaf9173eab9728a7eeb98cf442f0029ea61954d226df40883b0ddcc",
+      "updatedUtc": "2027-01-02T01:23:12Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/kiruna_reindeer_tundra.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kiruna_reindeer_tundra.jpg",
       "location": {
         "name": {
@@ -7348,7 +7348,7 @@
     {
       "id": "bruges_rozenhoedkaai",
       "season": "spring",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/bruges_rozenhoedkaai.jpg",
       "defaultPrecipitation": "none",
@@ -7394,10 +7394,10 @@
         "tr": "Ortaçağ çan kulesi ve Flaman evlerinin durgun kanala yansıması; salınan salkım söğüt ve süzülen kuğular.",
         "ar": "برج الجرس القروسطي والمنازل الفلمنكية تنعكس في القناة الهادئة تحت صفصافة ربيعية متمايلة وبجعتين سابحتين."
       },
-      "sizeBytes": 1647403,
-      "sha256": "6a7c52d0f1a8dcbf55ee9b96f27c37270183e4fc4e6a4ece864e70c27054a86e",
-      "updatedUtc": "2026-12-29T06:18:26Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/bruges_rozenhoedkaai.v2.scene",
+      "sizeBytes": 1670093,
+      "sha256": "9df2b66aef6d01f6076a0e965c3e2e4fc8b7cea17fd8c7bab38aa4b4030f8ca1",
+      "updatedUtc": "2027-01-02T01:23:12Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/bruges_rozenhoedkaai.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_bruges_rozenhoedkaai.jpg",
       "location": {
         "name": {
@@ -7668,5 +7668,5 @@
       }
     }
   ],
-  "updatedUtc": "2026-12-29T03:01:15Z"
+  "updatedUtc": "2027-01-02T01:23:12Z"
 }
