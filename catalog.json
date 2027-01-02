@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedUtc": "2027-01-02T01:23:12Z",
+  "generatedUtc": "2027-01-02T02:39:31Z",
   "scenes": [
     {
       "id": "fjord",
@@ -3351,7 +3351,7 @@
       "id": "venice_grand_canal",
       "season": "autumn",
       "holidayId": null,
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/venice_grand_canal.jpg",
       "defaultPrecipitation": "none",
@@ -3397,10 +3397,10 @@
         "zh": "24小时光影流转的秋日威尼斯大运河，远眺安康圣母圣殿、灯火璀璨的哥特宫殿、粼粼波光与缓缓划过的贡多拉",
         "zh-hant": "24小時光影流轉的秋日威尼斯大運河，遠眺安康聖母聖殿、燈火璀璨的哥德宮殿、粼粼波光與緩緩划過的貢多拉"
       },
-      "sizeBytes": 31568945,
-      "sha256": "a9d2cbf0d166a3875525916e15cab54499c08b06b4cad8353347e0ab74481843",
-      "updatedUtc": "2026-12-27T02:45:09Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/venice_grand_canal.v1.scene",
+      "sizeBytes": 41721902,
+      "sha256": "eaa0329261eacc944b720f5f7df71b0c6ff74fe82aab3405f3083e044db37181",
+      "updatedUtc": "2027-01-02T02:39:31Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/venice_grand_canal.v2.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_venice_grand_canal.jpg",
       "supports24h": true,
       "location": {
@@ -3874,7 +3874,7 @@
       "id": "li_river_dragon_boat",
       "season": "summer",
       "holidayId": "dragon_boat",
-      "version": 1,
+      "version": 2,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/li_river_dragon_boat.jpg",
       "defaultPrecipitation": "none",
@@ -3920,10 +3920,10 @@
         "zh": "烟雾缭绕的桂林喀斯特山水与翡翠漓江，艾草菖蒲、五色端午香囊与远处轻划的传统龙舟",
         "zh-hant": "煙霧繚繞的桂林喀斯特山水與翡翠灕江，艾草菖蒲、五色端午香囊與遠處輕划的傳統龍舟"
       },
-      "sizeBytes": 16306701,
-      "sha256": "0b8fffa232d7851c05ad5f40438cd8a2a1fe6df9659ae6c50b8bc191df1b2539",
-      "updatedUtc": "2026-12-27T02:45:09Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/li_river_dragon_boat.v1.scene",
+      "sizeBytes": 20231665,
+      "sha256": "6f3d43cd590250fd45a7e4d279c717bca80ef0002ef801ecb410672d4dd60259",
+      "updatedUtc": "2027-01-02T02:39:31Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/li_river_dragon_boat.v2.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_li_river_dragon_boat.jpg",
       "location": {
         "name": {
@@ -4264,7 +4264,7 @@
     {
       "id": "dolomites_lago_di_braies",
       "season": "summer",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/dolomites_lago_di_braies.jpg",
       "defaultPrecipitation": "none",
@@ -4310,10 +4310,10 @@
         "zh": "2K画质呈现多洛米蒂险峻白云岩峰与翡翠高山湖，湖畔原木船屋静立，WebGL湖面波光粼粼，三叶木舟随微风轻晃摇曳",
         "zh-hant": "2K畫質呈現多洛米蒂險峻白雲岩峰與翡翠高山湖，湖畔原木船屋靜立，WebGL湖面波光粼粼，三葉木舟隨微風輕晃搖曳"
       },
-      "sizeBytes": 4120009,
-      "sha256": "d8f5f7b53e03bddbffc7c6d7ee58cbe21236caf4da4940ea6291f9d62d4c9d8a",
-      "updatedUtc": "2026-12-28T13:33:49Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/dolomites_lago_di_braies.v1.scene",
+      "sizeBytes": 3981854,
+      "sha256": "3cf317906fefe9ea155933ab7d441306222e10fecf7b0e905bea0e957d0a0873",
+      "updatedUtc": "2027-01-02T02:39:31Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/dolomites_lago_di_braies.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_dolomites_lago_di_braies.jpg",
       "location": {
         "name": {
@@ -4907,7 +4907,7 @@
     {
       "id": "ghibli_summer_hillside",
       "season": "summer",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/ghibli_summer_hillside.jpg",
       "defaultPrecipitation": "none",
@@ -4953,10 +4953,10 @@
         "zh": "宫崎骏手绘水彩风格的盛夏海滨山坡：巨大积雨云耸立在蔚蓝海面之上，石屋、木风车与花田相映，红白道口信号灯闪烁，复古绿白单节海滨电车缓缓驶过弯道。",
         "zh-hant": "宮崎駿手繪水彩風格的盛夏海濱山坡：巨大積雨雲聳立在蔚藍海面之上，石屋、木風車與花田相映，紅白道口信號燈閃爍，復古綠白單節海濱電車緩緩駛過彎道。"
       },
-      "sizeBytes": 3039424,
-      "sha256": "c41b8f4faac95170314ce5019b6b05ab2c70ca305e22e616b9cdc97f1726cc50",
-      "updatedUtc": "2026-12-29T05:33:18Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/ghibli_summer_hillside.v2.scene",
+      "sizeBytes": 3290576,
+      "sha256": "d1b0112db1e2143e3b5c3e441ab5a6aefd473d5fbba11b13bd9a9e63a06f6f43",
+      "updatedUtc": "2027-01-02T02:39:31Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/ghibli_summer_hillside.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_ghibli_summer_hillside.jpg",
       "location": {
         "name": {
@@ -5294,7 +5294,7 @@
     {
       "id": "kyoto_arashiyama_autumn",
       "season": "autumn",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/kyoto_arashiyama_autumn.jpg",
       "defaultPrecipitation": "none",
@@ -5340,10 +5340,10 @@
         "zh": "层林尽染的京都岚山红枫与横跨桂川的木质渡月桥：挂着暖光提灯的传统屋形船悠然划过翡翠河面，红叶随秋风缓缓飘落。",
         "zh-hant": "層林盡染的京都嵐山紅楓與橫跨桂川的木質渡月橋：掛著暖光提燈的傳統屋形船悠然劃過翡翠河面，紅葉隨秋風緩緩飄落。"
       },
-      "sizeBytes": 3853164,
-      "sha256": "a8927a24868a89b85c4d96035a9f1eb0c8616c535bf69b321bc7fd437346cf27",
-      "updatedUtc": "2026-12-29T07:02:47Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/kyoto_arashiyama_autumn.v3.scene",
+      "sizeBytes": 3877041,
+      "sha256": "1109b83f620d7ba049fc4cacd2b753c8da214e1c35c58f90a053654f09035c4c",
+      "updatedUtc": "2027-01-02T02:39:31Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/kyoto_arashiyama_autumn.v4.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_kyoto_arashiyama_autumn.jpg",
       "location": {
         "name": {
@@ -5358,7 +5358,7 @@
     {
       "id": "santorini_oia_sunset",
       "season": "summer",
-      "version": 2,
+      "version": 3,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/santorini_oia_sunset.jpg",
       "defaultPrecipitation": "none",
@@ -5404,10 +5404,10 @@
         "zh": "爱琴海悬崖之巅圣托里尼伊亚小镇的金色日落：白墙蓝顶教堂与摇曳的三角梅沐浴在余晖中，海面泛起金色碎光，一叶白帆缓缓驶过火山口海湾。",
         "zh-hant": "愛琴海懸崖之巔聖托里尼伊亞小鎮的金色日落：白牆藍頂教堂與搖曳的三角梅沐浴在餘暉中，海面泛起金色碎光，一葉白帆緩緩駛過火山口海灣。"
       },
-      "sizeBytes": 3045588,
-      "sha256": "6ae3b5e515bcafe63496ff1ae2d1e00184cd2c3f6968dce5866ba2bc590a574c",
-      "updatedUtc": "2026-12-28T13:33:49Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/santorini_oia_sunset.v1.scene",
+      "sizeBytes": 3079359,
+      "sha256": "8dbef7d1a49026c42f0bacc7412cb435759e1627006edd09222e9c191203a7e8",
+      "updatedUtc": "2027-01-02T02:39:31Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/santorini_oia_sunset.v3.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_santorini_oia_sunset.jpg",
       "location": {
         "name": {
@@ -5487,7 +5487,7 @@
     {
       "id": "ghibli_autumn_windmill_town",
       "season": "autumn",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/ghibli_autumn_windmill_town.jpg",
       "defaultPrecipitation": "none",
@@ -5533,10 +5533,10 @@
         "zh": "宫崎骏手绘水彩风格的金色秋日山城：暖光四溢的石砌面包房烟囱袅袅升起炊烟，山顶古风车与红瓦石阶沐浴夕阳，秋叶飘舞、白鸽掠过暮空。",
         "zh-hant": "宮崎駿手繪水彩風格的金色秋日山城：暖光四溢的石砌麵包房煙囪嫋嫋升起炊煙，山頂古風車與紅瓦石階沐浴夕陽，秋葉飄舞、白鴿掠過暮空。"
       },
-      "sizeBytes": 2910344,
-      "sha256": "3aa5e99d494275bb81fddf3485462a834e3a5f550acad8f440c6232cc2bf6392",
-      "updatedUtc": "2026-12-29T07:02:47Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/ghibli_autumn_windmill_town.v3.scene",
+      "sizeBytes": 2993236,
+      "sha256": "13c487eb8480e2d70819def406caedc6812d50a252c4ccfb7a70c0271295878d",
+      "updatedUtc": "2027-01-02T02:39:31Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/ghibli_autumn_windmill_town.v4.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_ghibli_autumn_windmill_town.jpg",
       "location": {
         "name": {
@@ -5617,7 +5617,7 @@
     {
       "id": "amalfi_positano_summer",
       "season": "summer",
-      "version": 3,
+      "version": 4,
       "minAppVersion": "1.0.0",
       "fallbackImageEntry": "assets/amalfi_positano_summer.jpg",
       "defaultPrecipitation": "none",
@@ -5663,10 +5663,10 @@
         "zh": "阳光灿烂的阿马尔菲波西塔诺悬崖糖果色小镇：右上角明黄柠檬枝随海风摇曳，碧蓝地中海面波光粼粼，两艘意式彩色木船悠然驶过海湾。",
         "zh-hant": "陽光燦爛的阿馬爾菲波西塔諾懸崖糖果色小鎮：右上角明黃檸檬枝隨海風搖曳，碧藍地中海面波光粼粼，兩艘義式彩色木船悠然駛過海灣。"
       },
-      "sizeBytes": 3325279,
-      "sha256": "77b5719180be74ad72c61d587b6c9675ad653b401fbe0d8182172264d60197bf",
-      "updatedUtc": "2026-12-29T07:02:47Z",
-      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/amalfi_positano_summer.v3.scene",
+      "sizeBytes": 3362070,
+      "sha256": "db0bdca06f93040c1719aa9f764abf4b6a611c803dd9ec0073bbdabb96a367bf",
+      "updatedUtc": "2027-01-02T02:39:31Z",
+      "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/amalfi_positano_summer.v4.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_amalfi_positano_summer.jpg",
       "location": {
         "name": {
@@ -6432,8 +6432,8 @@
         "zh": "严冬星夜下的哈尔滨冰雪大世界，晶莹剔透的冰雕城堡与重檐冰塔绽放宝石蓝、紫罗兰与琥珀金彩光，雪花与钻石尘冰晶漫天飞舞，夜空不时绽放绚丽烟花。",
         "zh-hant": "嚴冬星夜下的哈爾濱冰雪大世界，晶瑩剔透的冰雕城堡與重簷冰塔綻放寶石藍、紫羅蘭與琥珀金彩光，雪花與鑽石塵冰晶漫天飛舞，夜空不時綻放絢麗煙花。"
       },
-      "sizeBytes": 1357659,
-      "sha256": "4b935da391712c68f54e8b5ca187311d1eaad6e5929fad5a163e70ea27550ed7",
+      "sizeBytes": 1361724,
+      "sha256": "d88d2059aaa0a671c12cced8c2668bb0d62669867e2d65ca7d2460455bb7baf9",
       "updatedUtc": "2026-12-28T08:34:48Z",
       "sceneUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/scenes/harbin_ice_lanterns.v1.scene",
       "thumbUrl": "https://raw.githubusercontent.com/skywalkerren/seasonal-scenes/main/thumbs/thumb_harbin_ice_lanterns.jpg",
@@ -7668,5 +7668,6 @@
       }
     }
   ],
-  "updatedUtc": "2027-01-02T01:23:12Z"
+  "updatedUtc": "2027-01-02T02:39:31Z",
+  "updatedAt": "2027-01-02T02:47:01Z"
 }
